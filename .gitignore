@@ -1,5 +1,8 @@
 .venv/
+.venv-ragas/
 .env
+.env.*
+!.env.example
 .idea/
 __pycache__/
 *.pyc

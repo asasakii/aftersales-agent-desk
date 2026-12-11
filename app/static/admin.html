@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>售后管理后台</title>
+  <style>
+    body { max-width: 76rem; margin: 2rem auto; padding: 0 1rem; color: #182335;
+           background: #f5f7fb; font: 16px/1.6 system-ui, sans-serif; }
+    nav a { margin-right: 1rem; }
+    section { background: white; padding: 1.25rem; margin: 1rem 0;
+              border: 1px solid #d7dfeb; border-radius: .75rem; }
+    fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+    button, input, select { font: inherit; margin: .25rem; padding: .25rem .5rem; }
+    li { margin: .4rem 0; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f2f5f9;
+          padding: .75rem; max-height: 28rem; overflow: auto; }
+    .detail { border-top: 1px solid #d7dfeb; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>售后管理后台</h1>
+  <nav aria-label="管理导航">
+    <a href="#tickets">工单工作台</a>
+    <a href="#knowledge">知识库管理</a>
+    <a href="#traces">请求追踪</a>
+  </nav>
+
+  <section id="tickets">
+    <h2>工单工作台</h2>
+    <fieldset id="ticket-controls">
+      <label>工单状态
+        <select id="ticket-filter">
+          <option value="">全部状态</option>
+          <option value="open">待处理</option>
+          <option value="in_progress">处理中</option>
+          <option value="resolved">已解决</option>
+          <option value="closed">已关闭</option>
+        </select>
+      </label>
+      <button id="ticket-prev" type="button">上一页</button>
+      <button id="ticket-next" type="button">下一页</button>
+      <p id="ticket-message" role="status"></p>
+      <ul id="ticket-list"></ul>
+    </fieldset>
+    <div id="ticket-detail" class="detail"></div>
+  </section>
+
+  <section id="knowledge">
+    <h2>知识库管理</h2>
+    <fieldset id="document-controls">
+      <label>文档状态
+        <select id="document-filter">
+          <option value="">全部状态</option>
+          <option value="active">已启用</option>
+          <option value="inactive">未启用</option>
+        </select>
+      </label>
+      <button id="document-prev" type="button">上一页</button>
+      <button id="document-next" type="button">下一页</button>
+      <p id="document-message" role="status"></p>
+      <ul id="document-list"></ul>
+    </fieldset>
+    <div id="document-detail" class="detail"></div>
+  </section>
+
+  <section id="traces">
+    <h2>请求追踪</h2>
+    <form id="trace-form">
+      <label>追踪编号 <input id="trace-id" required placeholder="X-Trace-Id"></label>
+      <button id="trace-submit" type="submit">查询</button>
+    </form>
+    <div id="trace-result" aria-live="polite"></div>
+  </section>
+
+  <script>
+    const API = "/api/v1";
+    const PAGE_SIZE = 20;
+    const byId = (id) => document.getElementById(id);
+    const ticketStatuses = {
+      open: "待处理", in_progress: "处理中", resolved: "已解决", closed: "已关闭",
+    };
+
+    function element(tag, text = "") {
+      const node = document.createElement(tag);
+      node.textContent = text;
+      return node;
+    }
+
+    function button(text, onClick) {
+      const node = element("button", text);
+      node.type = "button";
+      node.addEventListener("click", onClick);
+      return node;
+    }
+
+    function newDetail(id) {
+      const view = element("div", "加载中…");
+      byId(id).replaceChildren(view);
+      return view;
+    }
+
+    async function api(path, { method = "GET", body } = {}) {
+      const options = { method };
+      if (body !== undefined) {
+        options.headers = { "Content-Type": "application/json" };
+        options.body = JSON.stringify(body);
+      }
+      const response = await fetch(`${API}${path}`, options);
+      const payload = await response.json().catch(() => null);
+      if (!response.ok || payload?.code !== 0) {
+        const message = payload?.message ?? payload?.detail;
+        throw new Error(typeof message === "string" ? message : `HTTP ${response.status}`);
+      }
+      return payload.data;
+    }
+
+    function mountList(prefix, path, label, openDetail) {
+      let offset = 0;
+      const controls = byId(`${prefix}-controls`);
+      const filter = byId(`${prefix}-filter`);
+      const previous = byId(`${prefix}-prev`);
+      const next = byId(`${prefix}-next`);
+      const message = byId(`${prefix}-message`);
+      const list = byId(`${prefix}-list`);
+
+      async function load(target = offset) {
+        controls.disabled = true;
+        message.textContent = "加载中…";
+
+        try {
+          const params = new URLSearchParams({ limit: PAGE_SIZE + 1, offset: target });
+          if (filter.value) params.set("status", filter.value);
+          const rows = await api(`${path}?${params}`);
+          const visible = rows.slice(0, PAGE_SIZE);
+
+          offset = target;
+          list.replaceChildren(...visible.map((row) => {
+            const item = element("li");
+            item.append(button(label(row), () => openDetail(row, () => load())));
+            return item;
+          }));
+          previous.disabled = offset === 0;
+          next.disabled = rows.length <= PAGE_SIZE;
+          message.textContent = visible.length
+            ? `第 ${Math.floor(offset / PAGE_SIZE) + 1} 页`
+            : "当前页没有记录";
+        } catch (error) {
+          list.replaceChildren();
+          previous.disabled = true;
+          next.disabled = true;
+          message.textContent = `加载失败：${error.message}`;
+        } finally {
+          controls.disabled = false;
+        }
+      }
+
+      filter.addEventListener("change", () => load(0));
+      previous.addEventListener("click", () => load(Math.max(0, offset - PAGE_SIZE)));
+      next.addEventListener("click", () => load(offset + PAGE_SIZE));
+      load(0);
+    }
+
+    async function openTicket(row, reloadList) {
+      const view = newDetail("ticket-detail");
+      const path = `/tickets/${encodeURIComponent(row.ticket_no)}`;
+
+      try {
+        const ticket = await api(path);
+        const status = element("select");
+        status.setAttribute("aria-label", "新工单状态");
+        for (const [value, label] of Object.entries(ticketStatuses)) {
+          const option = element("option", label);
+          option.value = value;
+          status.append(option);
+        }
+        status.value = ticket.status;
+
+        const remark = element("input");
+        remark.placeholder = "处理备注";
+        remark.setAttribute("aria-label", "处理备注");
+        const current = element("p", `当前状态：${ticketStatuses[ticket.status]}`);
+        const feedback = element("p");
+        feedback.setAttribute("role", "status");
+        const logs = element("pre");
+        const conversation = element("ol");
+        const conversationNote = element("p");
+        conversationNote.setAttribute("role", "status");
+        const conversationPageSize = 20;
+        let beforeId = null;
+
+        const older = button("加载更早消息", loadConversation);
+        older.hidden = true;
+
+        async function loadConversation() {
+          if (!ticket.session_id) {
+            conversationNote.textContent = "该工单未关联会话";
+            return;
+          }
+
+          older.disabled = true;
+          conversationNote.textContent = "正在读取对话…";
+
+          try {
+            const params = new URLSearchParams({ limit: conversationPageSize + 1 });
+            if (beforeId !== null) params.set("before_id", beforeId);
+
+            const rows = await api(`${path}/conversation?${params}`);
+            const page = rows.slice(0, conversationPageSize);
+
+            const items = [...page].reverse().map((message) => {
+              const role = message.role === "user" ? "客户"
+                : message.role === "assistant" ? "助手" : message.role;
+              const item = element("li");
+              item.append(
+                element("strong", `${role} · ${message.created_at}`),
+                element("pre", message.content),
+              );
+              return item;
+            });
+
+            conversation.prepend(...items);
+            if (page.length) beforeId = page[page.length - 1].id;
+
+            older.textContent = "加载更早消息";
+            older.hidden = rows.length <= conversationPageSize;
+            conversationNote.textContent = conversation.children.length ? "" : "暂无聊天消息";
+          } catch (error) {
+            conversationNote.textContent = `对话加载失败：${error.message}`;
+            older.textContent = "重试加载";
+            older.hidden = false;
+          } finally {
+            older.disabled = false;
+          }
+        }
+        async function loadLogs() {
+          try {
+            const entries = await api(`${path}/logs`);
+            logs.textContent = entries.map((log) =>
+              `${log.created_at}  ${log.from_status ?? "—"} → ${log.to_status ?? "—"}`
+              + `  ${log.remark ?? ""}`
+            ).join("\n") || "暂无操作记录";
+          } catch (error) {
+            logs.textContent = `日志加载失败：${error.message}`;
+          }
+        }
+
+        const save = button("保存状态", async () => {
+          if (status.value === ticket.status) {
+            feedback.textContent = "请选择一个不同的状态";
+            return;
+          }
+          save.disabled = true;
+          feedback.textContent = "保存中…";
+
+          try {
+            const updated = await api(`${path}/status`, {
+              method: "PATCH",
+              body: { status: status.value, remark: remark.value.trim() || null },
+            });
+            ticket.status = updated.status;
+            status.value = updated.status;
+            current.textContent = `当前状态：${ticketStatuses[updated.status]}`;
+            remark.value = "";
+            feedback.textContent = "状态已保存";
+            await Promise.all([loadLogs(), reloadList()]);
+          } catch (error) {
+            feedback.textContent = `保存请求失败：${error.message}。可重新打开工单核对状态。`;
+          } finally {
+            save.disabled = false;
+          }
+        });
+
+        view.replaceChildren(
+          element("h3", ticket.title),
+          element("p", `工单号：${ticket.ticket_no}`),
+          element("p", `关联订单：${ticket.order_no ?? "无"}`),
+          element("p", `会话号：${ticket.session_id ?? "未关联"}`),
+          element("p", `建单追踪编号：${ticket.trace_id ?? "无"}`),
+          current, element("p", ticket.description), status, remark, save, feedback,
+          element("h4", "历史对话"), conversationNote, older, conversation,
+          element("h4", "操作历史"), logs,
+        );
+
+        await Promise.all([loadLogs(), loadConversation()]);
+      } catch (error) {
+        view.textContent = `工单加载失败：${error.message}`;
+      }
+    }
+
+
+    async function openDocument(row, reloadList) {
+      const view = newDetail("document-detail");
+      const path = `/knowledge/documents/${encodeURIComponent(row.document_id)}`;
+      const feedback = element("p");
+      feedback.setAttribute("role", "status");
+
+      function render(documentRecord) {
+        const { document_id, title, index_status, index_error, chunks } = documentRecord;
+        view.replaceChildren(
+          element("h3", `${document_id} ${title}`),
+          element("p", `索引状态：${index_status}，切片数：${chunks.length}`),
+          feedback,
+        );
+        if (index_error) view.append(element("pre", index_error));
+
+        if (index_status === "failed" && chunks.length > 0) {
+          const retry = button("重试索引", async () => {
+            retry.disabled = true;
+            feedback.textContent = "正在重试索引…";
+            try {
+              const updated = await api(`${path}/retry-index`, { method: "POST" });
+              feedback.textContent = `重试结束，索引状态：${updated.index_status}`;
+              render(updated);
+            } catch (error) {
+              feedback.textContent = `重试请求失败：${error.message}`;
+              try {
+                render(await api(path));
+              } catch (refreshError) {
+                feedback.textContent += `。详情刷新失败：${refreshError.message}`;
+              }
+            } finally {
+              retry.disabled = false;
+              await reloadList();
+            }
+          });
+          view.append(retry);
+        }
+
+        for (const chunk of chunks) {
+          const detail = element("details");
+          detail.append(
+            element("summary", chunk.heading_path || chunk.chunk_id),
+            element("pre", chunk.content),
+          );
+          view.append(detail);
+        }
+      }
+
+      try {
+        render(await api(path));
+      } catch (error) {
+        view.textContent = `文档加载失败：${error.message}`;
+      }
+    }
+
+    byId("trace-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const traceId = byId("trace-id").value.trim();
+      const result = byId("trace-result");
+      const submit = byId("trace-submit");
+      if (!traceId) return;
+
+      submit.disabled = true;
+      result.textContent = "查询中…";
+      try {
+        const trace = await api(`/admin/logs/traces/${encodeURIComponent(traceId)}`);
+        const groups = [
+          ["Agent 节点", trace.agent_node_logs],
+          ["Agent 运行记录", trace.agent_run_logs],
+          ["RAG 日志及来源", trace.rag_logs],
+          ["聊天消息", trace.chat_messages],
+        ];
+        result.replaceChildren();
+        if (groups.every(([, records]) => records.length === 0)) {
+          result.textContent = "这个追踪编号没有相关记录";
+        }
+        for (const [label, records] of groups) {
+          if (!records.length) continue;
+          const detail = element("details");
+          detail.open = label === "Agent 节点";
+          detail.append(
+            element("summary", `${label}（${records.length}）`),
+            element("pre", JSON.stringify(records, null, 2)),
+          );
+          result.append(detail);
+        }
+      } catch (error) {
+        result.textContent = `查询失败：${error.message}`;
+      } finally {
+        submit.disabled = false;
+      }
+    });
+
+    mountList("ticket", "/tickets",
+      (row) => `${row.ticket_no} · ${row.title} · ${ticketStatuses[row.status] ?? row.status}`,
+      openTicket);
+    mountList("document", "/knowledge/documents",
+      (row) => `${row.title} · ${row.index_status} · ${row.chunk_count} 个切片`,
+      openDocument);
+  </script>
+</body>
+</html>
