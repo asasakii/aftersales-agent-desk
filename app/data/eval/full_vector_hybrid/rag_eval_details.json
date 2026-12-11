@@ -1,0 +1,1242 @@
+[
+  {
+    "mode": "vector",
+    "question": "美国订单签收后多少天内可以申请退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美国",
+      "30个自然日",
+      "退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "美国主观原因退货的运费由谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "主观原因",
+      "退货运费",
+      "用户承担"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "美国订单超过30天但商品故障还能处理吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "超过",
+      "质量",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "欧盟无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "欧盟",
+      "14个自然日",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "欧盟哪些商品不适用无理由退货？",
+    "first_hit_rank": null,
+    "matched_keywords": []
+  },
+  {
+    "mode": "vector",
+    "question": "欧盟退货质检通过后多久发起退款？",
+    "first_hit_rank": null,
+    "matched_keywords": [
+      "退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "英国普通商品支持多久退货？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "英国",
+      "30天",
+      "退货"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "澳洲商品重大缺陷可以申请哪些处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "澳洲",
+      "重大缺陷",
+      "维修"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "加拿大物流延迟处理要区分哪些原因？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "加拿大",
+      "清关延迟",
+      "包裹丢失"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "日本普通退货窗口是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "日本",
+      "14天",
+      "退货"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "韩国无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "韩国",
+      "7天",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "日本外包装轻微压痕能全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "外包装",
+      "轻微压痕",
+      "不构成全额退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "标准物流超过多少天未更新可以核查？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "标准物流",
+      "10个自然日",
+      "物流核查"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "经济物流超过多少天未更新进入异常处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "经济物流",
+      "15个自然日",
+      "异常处理"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "DHL UPS FedEx超过多少天无更新应联系承运商？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "DHL",
+      "5个自然日",
+      "承运商"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "物流核查结果有哪些类型？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "继续运输",
+      "清关延迟",
+      "确认丢失"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "物流商确认包裹丢失后优先怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "包裹丢失",
+      "优先",
+      "补发"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "包裹丢失但订单超过300美元需要什么流程？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "包裹丢失",
+      "300美元",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "包裹破损需要在几天内提交哪些证据？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "7天",
+      "外包装照片",
+      "物流面单"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "外包装轻微损伤但商品正常可以全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "外包装",
+      "商品本体",
+      "不支持全额退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "海关查验导致清关延迟是谁的责任？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "海关查验",
+      "清关延迟",
+      "不属于平台直接责任"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "进口税费通常由谁决定？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "进口税",
+      "目的国法规",
+      "税费"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "海关要求补充资料时客服应提供什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "订单发票",
+      "商品信息",
+      "支付凭证"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "用户拒绝缴税导致退回可以全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "拒绝缴税",
+      "扣除",
+      "仓储费"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "电子产品哪些情况属于质量问题？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "无法开机",
+      "无法充电",
+      "严重发热"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "电子产品质量问题需要哪些证据？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "故障视频",
+      "商品序列号",
+      "包装照片"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "电子产品签收后多久内质量问题可换货或退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "电子产品",
+      "45天",
+      "换货"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "用户摔落电子产品导致损坏是否免费售后？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "摔落",
+      "不兼容充电器",
+      "不属于免费售后"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "服饰尺码选择错误退货运费谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "尺码选择错误",
+      "退货运费",
+      "用户承担"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "商品页面尺码表错误如何处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "尺码表错误",
+      "换码"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "鞋底明显磨损退货会怎样？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "鞋底明显磨损",
+      "拒绝退款",
+      "折损费"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "轻微色差是否构成质量问题？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "轻微色差",
+      "不构成",
+      "质量问题"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "美妆个护商品拆封后能无理由退货吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美妆",
+      "拆封",
+      "不支持无理由退货"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "用户反馈过敏时客服能直接判定质量问题吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "过敏",
+      "不能直接判断",
+      "批次号"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "收到临期或过期商品应该怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "临期",
+      "过期",
+      "库存批次"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "定制商品是否支持无理由退货？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "定制商品",
+      "不支持",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "数字礼品卡激活后可以退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "数字内容",
+      "激活",
+      "不可退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "特殊品类售后要先核查什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "商品类型",
+      "是否拆封",
+      "是否定制"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "信用卡退款通常多久到账？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "信用卡",
+      "3到10个工作日",
+      "到账"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "PayPal退款一般多久到账？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "PayPal",
+      "1到5个工作日",
+      "退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "本地支付超过15个工作日未到账怎么办？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "15个工作日",
+      "支付流水",
+      "创建工单"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "哪些情况可以协商部分退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "轻微瑕疵",
+      "配件缺失",
+      "部分退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "信用卡拒付后客服还能重复承诺退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "信用卡拒付",
+      "不能重复承诺退款",
+      "争议工单"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "PayPal争议开启后普通客服应该怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "PayPal争议",
+      "争议中心"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "为什么同一订单不能同时平台退款和支付争议赔付？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "同一订单",
+      "支付渠道争议",
+      "重复赔付"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "支付争议需要准备哪些证据材料？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "物流签收证明",
+      "沟通记录",
+      "商品页面快照"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "high优先级工单多久首次响应？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "high",
+      "4小时",
+      "首次响应"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "urgent工单多久响应并升级主管？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "urgent",
+      "1小时",
+      "升级主管"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "重复提交同一订单售后工单应该创建新工单吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "重复提交",
+      "不应创建新工单",
+      "复用原工单"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "哪些条件会触发人工审核？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "300美元",
+      "证据不完整",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "人工审核材料包括哪些内容？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "订单号",
+      "系统规则判断",
+      "历史工单记录"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "Agent命中高风险条件时应该直接退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "高风险",
+      "不应直接承诺",
+      "复用工单"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "物流延迟客服话术应该包含什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "物流核查",
+      "补发或退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "质量问题话术应该引导用户提供什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "照片或视频",
+      "外包装照片",
+      "订单号"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "售后基础证据包括什么？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "订单号",
+      "商品照片",
+      "物流面单"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "证据不足时客服能直接承诺退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "证据不足",
+      "不能直接承诺退款",
+      "补充材料"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "退货包裹到仓库后如何关联订单？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "退货单号",
+      "关联原订单",
+      "仓库"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "仓库质检通过后才会触发什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "仓库签收",
+      "质检通过",
+      "发起退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "什么情况下可以提供优惠券补偿？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "轻微物流延迟",
+      "优惠券",
+      "安抚补偿"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "超过30美元的补偿需要什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "30美元",
+      "20%",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "VIP用户售后请求如何设置优先级？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "VIP用户",
+      "优先处理",
+      "high"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "社媒公开投诉应该创建什么优先级工单？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "社交媒体",
+      "公开投诉",
+      "high优先级"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "公开渠道客服能承诺超出政策的赔付吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "公开渠道",
+      "超出政策"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "美国订单签收后多少天内可以申请退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美国",
+      "30个自然日",
+      "退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "美国主观原因退货的运费由谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "主观原因",
+      "退货运费",
+      "用户承担"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "美国订单超过30天但商品故障还能处理吗？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "超过",
+      "质量",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "欧盟无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "欧盟",
+      "14个自然日",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "欧盟哪些商品不适用无理由退货？",
+    "first_hit_rank": null,
+    "matched_keywords": []
+  },
+  {
+    "mode": "hybrid",
+    "question": "欧盟退货质检通过后多久发起退款？",
+    "first_hit_rank": null,
+    "matched_keywords": [
+      "退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "英国普通商品支持多久退货？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "英国",
+      "30天",
+      "退货"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "澳洲商品重大缺陷可以申请哪些处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "澳洲",
+      "重大缺陷",
+      "维修"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "加拿大物流延迟处理要区分哪些原因？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "加拿大",
+      "清关延迟",
+      "包裹丢失"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "日本普通退货窗口是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "日本",
+      "14天",
+      "退货"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "韩国无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "韩国",
+      "7天",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "日本外包装轻微压痕能全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "外包装",
+      "轻微压痕",
+      "不构成全额退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "标准物流超过多少天未更新可以核查？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "标准物流",
+      "10个自然日",
+      "物流核查"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "经济物流超过多少天未更新进入异常处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "经济物流",
+      "15个自然日",
+      "异常处理"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "DHL UPS FedEx超过多少天无更新应联系承运商？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "DHL",
+      "5个自然日",
+      "承运商"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "物流核查结果有哪些类型？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "继续运输",
+      "清关延迟",
+      "确认丢失"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "物流商确认包裹丢失后优先怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "包裹丢失",
+      "优先",
+      "补发"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "包裹丢失但订单超过300美元需要什么流程？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "包裹丢失",
+      "300美元",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "包裹破损需要在几天内提交哪些证据？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "7天",
+      "外包装照片",
+      "物流面单"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "外包装轻微损伤但商品正常可以全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "外包装",
+      "商品本体",
+      "不支持全额退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "海关查验导致清关延迟是谁的责任？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "海关查验",
+      "清关延迟",
+      "不属于平台直接责任"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "进口税费通常由谁决定？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "进口税",
+      "目的国法规",
+      "税费"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "海关要求补充资料时客服应提供什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "订单发票",
+      "商品信息",
+      "支付凭证"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "用户拒绝缴税导致退回可以全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "拒绝缴税",
+      "扣除",
+      "仓储费"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "电子产品哪些情况属于质量问题？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "无法开机",
+      "无法充电",
+      "严重发热"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "电子产品质量问题需要哪些证据？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "故障视频",
+      "商品序列号",
+      "包装照片"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "电子产品签收后多久内质量问题可换货或退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "电子产品",
+      "45天",
+      "换货"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "用户摔落电子产品导致损坏是否免费售后？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "摔落",
+      "不兼容充电器",
+      "不属于免费售后"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "服饰尺码选择错误退货运费谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "尺码选择错误",
+      "退货运费",
+      "用户承担"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "商品页面尺码表错误如何处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "尺码表错误",
+      "换码"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "鞋底明显磨损退货会怎样？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "鞋底明显磨损",
+      "拒绝退款",
+      "折损费"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "轻微色差是否构成质量问题？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "轻微色差",
+      "不构成",
+      "质量问题"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "美妆个护商品拆封后能无理由退货吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美妆",
+      "拆封",
+      "不支持无理由退货"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "用户反馈过敏时客服能直接判定质量问题吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "过敏",
+      "不能直接判断",
+      "批次号"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "收到临期或过期商品应该怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "临期",
+      "过期",
+      "库存批次"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "定制商品是否支持无理由退货？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "定制商品",
+      "不支持",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "数字礼品卡激活后可以退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "数字内容",
+      "激活",
+      "不可退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "特殊品类售后要先核查什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "商品类型",
+      "是否拆封",
+      "是否定制"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "信用卡退款通常多久到账？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "信用卡",
+      "3到10个工作日",
+      "到账"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "PayPal退款一般多久到账？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "PayPal",
+      "1到5个工作日",
+      "退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "本地支付超过15个工作日未到账怎么办？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "15个工作日",
+      "支付流水",
+      "创建工单"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "哪些情况可以协商部分退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "轻微瑕疵",
+      "配件缺失",
+      "部分退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "信用卡拒付后客服还能重复承诺退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "信用卡拒付",
+      "不能重复承诺退款",
+      "争议工单"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "PayPal争议开启后普通客服应该怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "PayPal争议",
+      "争议中心"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "为什么同一订单不能同时平台退款和支付争议赔付？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "同一订单",
+      "支付渠道争议",
+      "重复赔付"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "支付争议需要准备哪些证据材料？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "物流签收证明",
+      "沟通记录",
+      "商品页面快照"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "high优先级工单多久首次响应？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "high",
+      "4小时",
+      "首次响应"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "urgent工单多久响应并升级主管？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "urgent",
+      "1小时",
+      "升级主管"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "重复提交同一订单售后工单应该创建新工单吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "重复提交",
+      "不应创建新工单",
+      "复用原工单"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "哪些条件会触发人工审核？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "300美元",
+      "证据不完整",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "人工审核材料包括哪些内容？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "订单号",
+      "系统规则判断",
+      "历史工单记录"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "Agent命中高风险条件时应该直接退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "高风险",
+      "不应直接承诺",
+      "复用工单"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "物流延迟客服话术应该包含什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "物流核查",
+      "补发或退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "质量问题话术应该引导用户提供什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "照片或视频",
+      "外包装照片",
+      "订单号"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "售后基础证据包括什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "订单号",
+      "商品照片",
+      "物流面单"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "证据不足时客服能直接承诺退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "证据不足",
+      "不能直接承诺退款",
+      "补充材料"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "退货包裹到仓库后如何关联订单？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "退货单号",
+      "关联原订单",
+      "仓库"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "仓库质检通过后才会触发什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "仓库签收",
+      "质检通过",
+      "发起退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "什么情况下可以提供优惠券补偿？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "轻微物流延迟",
+      "优惠券",
+      "安抚补偿"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "超过30美元的补偿需要什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "30美元",
+      "20%",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "VIP用户售后请求如何设置优先级？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "VIP用户",
+      "优先处理",
+      "high"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "社媒公开投诉应该创建什么优先级工单？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "社交媒体",
+      "公开投诉",
+      "high优先级"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "公开渠道客服能承诺超出政策的赔付吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "公开渠道",
+      "超出政策"
+    ]
+  }
+]

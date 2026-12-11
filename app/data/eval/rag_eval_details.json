@@ -1,0 +1,578 @@
+[
+  {
+    "mode": "vector",
+    "question": "美国订单签收后多少天内可以申请退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美国",
+      "30个自然日",
+      "退款"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "美国主观原因退货的运费由谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "主观原因",
+      "退货运费",
+      "用户承担"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "美国订单超过30天但商品故障还能处理吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "超过",
+      "质量",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "欧盟无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "欧盟",
+      "14个自然日",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "vector",
+    "question": "欧盟哪些商品不适用无理由退货？",
+    "first_hit_rank": null,
+    "matched_keywords": []
+  },
+  {
+    "mode": "vector",
+    "question": "欧盟退货质检通过后多久发起退款？",
+    "first_hit_rank": null,
+    "matched_keywords": [
+      "退款"
+    ]
+  },
+  {
+    "mode": "bm25",
+    "question": "美国订单签收后多少天内可以申请退款？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "美国",
+      "30个自然日",
+      "退款"
+    ]
+  },
+  {
+    "mode": "bm25",
+    "question": "美国主观原因退货的运费由谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "主观原因",
+      "退货运费",
+      "用户承担"
+    ]
+  },
+  {
+    "mode": "bm25",
+    "question": "美国订单超过30天但商品故障还能处理吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "超过",
+      "质量",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "bm25",
+    "question": "欧盟无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "欧盟",
+      "14个自然日",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "bm25",
+    "question": "欧盟哪些商品不适用无理由退货？",
+    "first_hit_rank": 4,
+    "matched_keywords": [
+      "定制商品",
+      "贴身卫生用品",
+      "数字内容"
+    ]
+  },
+  {
+    "mode": "bm25",
+    "question": "欧盟退货质检通过后多久发起退款？",
+    "first_hit_rank": 4,
+    "matched_keywords": [
+      "质检通过",
+      "5到10个工作日",
+      "退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "美国订单签收后多少天内可以申请退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美国",
+      "30个自然日",
+      "退款"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "美国主观原因退货的运费由谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "主观原因",
+      "退货运费",
+      "用户承担"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "美国订单超过30天但商品故障还能处理吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "超过",
+      "质量",
+      "人工审核"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "欧盟无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "欧盟",
+      "14个自然日",
+      "无理由退货"
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "question": "欧盟哪些商品不适用无理由退货？",
+    "first_hit_rank": null,
+    "matched_keywords": []
+  },
+  {
+    "mode": "hybrid",
+    "question": "欧盟退货质检通过后多久发起退款？",
+    "first_hit_rank": null,
+    "matched_keywords": [
+      "退款"
+    ]
+  },
+  {
+    "mode": "rag",
+    "question": "美国订单签收后多少天内可以申请退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美国",
+      "30个自然日",
+      "退款"
+    ],
+    "answer": "美国订单在物流显示**签收后30个自然日内**可以申请退款或退货退款。申请时请确保商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件；若商品影响二次销售，平台可能拒绝全额退款或改为部分退款。",
+    "sources": [
+      {
+        "chunk_id": "CHK92D284D6D7CE460D",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>30天退款窗口",
+        "content": "## 30天退款窗口\n美国地区订单在物流显示签收后30个自然日内可以申请退款或退货退款。用户需要保证商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件。若商品影响二次销售，平台可以拒绝全额退款或改为部分退款。",
+        "score": 0.8399161696434021,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK585EB6765FEC4C98",
+        "document_id": "DOC68BE52A9F74A4F09",
+        "heading_path": "美国退款政策（验收样例）",
+        "content": "# 美国退款政策（验收样例）",
+        "score": 0.7070297002792358,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK7A39D1DD1D364749",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7062475085258484,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC05D9C77CF4248F3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7062475085258484,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6489D7D3631F4320",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7062475085258484,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "美国主观原因退货的运费由谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "主观原因",
+      "退货运费",
+      "用户承担"
+    ],
+    "answer": "美国市场主观原因退货（如不喜欢、买错颜色、尺码选择错误），退货运费通常由用户承担。若是卖家发错货、运输破损或页面描述严重不符，则由卖家承担，必要时可提供预付退货标签。",
+    "sources": [
+      {
+        "chunk_id": "CHK79BE5EF25D8A4AC8",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.8432092070579529,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5F8D61CCE0C4436B",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.8432092070579529,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6008D96C1AD64CC4",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.8432092070579529,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKFA0B0009BE6749C5",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>运费承担",
+        "content": "## 运费承担\n用户主观原因退货，例如不喜欢、买错颜色、尺码选择错误，退货运费通常由用户承担。若卖家发错货、商品运输破损、页面描述严重不符，退货运费由卖家承担，必要时可提供预付退货标签。",
+        "score": 0.8207966685295105,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKED9D8BF8CD9141D2",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策",
+        "content": "# 美国市场退款与退货政策",
+        "score": 0.640770673751831,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "美国订单超过30天但商品故障还能处理吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "超过",
+      "质量",
+      "人工审核"
+    ],
+    "answer": "您好，美国订单即使超过30天，若商品存在无法正常使用、功能失效、严重破损、配件缺失或明显发错货等质量问题，仍可提交人工审核处理。\n\n请您提供以下材料，以便我们尽快核实：\n1. 订单号\n2. 商品照片\n3. 故障视频\n4. 外包装照片\n5. 物流面单\n\n需要说明：超过30天不属于普通退货窗口，最终处理方案需以人工审核结果为准，我们不会在审核前直接承诺退款或退货。",
+    "sources": [
+      {
+        "chunk_id": "CHK6485C96C2D1C4047",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>质量问题例外",
+        "content": "## 质量问题例外\n若商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题，即使超过普通退货窗口，也可以进入人工审核。客服应要求用户提供订单号、商品照片、故障视频、外包装照片和物流面单。",
+        "score": 0.6975734829902649,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK92D284D6D7CE460D",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>30天退款窗口",
+        "content": "## 30天退款窗口\n美国地区订单在物流显示签收后30个自然日内可以申请退款或退货退款。用户需要保证商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件。若商品影响二次销售，平台可以拒绝全额退款或改为部分退款。",
+        "score": 0.6873564124107361,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC78FBBFCE12046C7",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>适用范围",
+        "content": "## 适用范围\n本政策适用于发往美国地区的跨境电商订单，覆盖普通商品、电子产品、服饰鞋包、家居用品和轻小件配件。定制商品、一次性卫生用品、数字内容、礼品卡等特殊商品可能不适用普通退货规则。",
+        "score": 0.6181827783584595,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3E2FE918B7614408",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.6046072840690613,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE85CB71EB476449C",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.6046072840690613,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "欧盟无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "欧盟",
+      "14个自然日",
+      "无理由退货"
+    ],
+    "answer": "欧盟地区消费者享有**签收后14个自然日内**的无理由退货权利。您需要在期限内提交退货申请，并按平台指引寄回商品；商品退回后需通过仓库质检，确认不影响二次销售后才会发起退款。",
+    "sources": [
+      {
+        "chunk_id": "CHK3029F8AC76BE4940",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7984232306480408,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK9A8F0F1EDE0C45E2",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7984232306480408,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF4C20C49EE0A4B42",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7984232306480408,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE72A542287174741",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7404073476791382,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0B95EE6CDED44ED3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7404073476791382,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "欧盟哪些商品不适用无理由退货？",
+    "first_hit_rank": null,
+    "matched_keywords": [],
+    "answer": "您好，关于欧盟无理由退货的适用范围，目前知识库仅说明消费者享有签收后14个自然日内无理由退货的权利，并要求商品通过质检、不影响二次销售；但**未列出哪些商品不适用无理由退货**。为避免误导，具体除外品类需进一步确认政策细则后再答复您。",
+    "sources": [
+      {
+        "chunk_id": "CHKE72A542287174741",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7769172787666321,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0B95EE6CDED44ED3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7769172787666321,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKFD4B686E5C5A4612",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7769172787666321,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3029F8AC76BE4940",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7587782144546509,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK9A8F0F1EDE0C45E2",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7587782144546509,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "欧盟退货质检通过后多久发起退款？",
+    "first_hit_rank": null,
+    "matched_keywords": [
+      "退款"
+    ],
+    "answer": "您好，关于欧盟退货质检通过后的退款时效，目前知识库中仅说明：商品退回后需通过仓库质检，确认不影响二次销售后发起退款；**未明确质检通过后具体多久发起退款**。这一时效需要进一步向平台/仓库确认，暂无法给出准确时限。建议您保留退货单号，我们会协助跟进退款进度。",
+    "sources": [
+      {
+        "chunk_id": "CHK3029F8AC76BE4940",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7202008366584778,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK9A8F0F1EDE0C45E2",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7202008366584778,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF4C20C49EE0A4B42",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7202008366584778,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE72A542287174741",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.708267331123352,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0B95EE6CDED44ED3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.708267331123352,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  }
+]

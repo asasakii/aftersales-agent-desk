@@ -10,7 +10,7 @@ from langgraph.checkpoint.base import BaseCheckpointSaver
 from app.agents.graph import build_agent_graph, stream_agent_graph #构建一张使用当前数据库会话的图
 from app.core.request_context import get_trace_id #读取当前请求的追踪编号
 from app.schemas.chat import CreateChatSessionRequest, SendMessageRequest
-from app.agents.state import AgentState
+from app.agents.state import AgentContext, AgentState
 
 from collections.abc import AsyncIterator
 from app.services.rag_service import RagService
@@ -144,11 +144,13 @@ class ChatService:
         request: SendMessageRequest,
         *,
         checkpointer: BaseCheckpointSaver | None = None,
+        agent_context: AgentContext | None = None,
     ) -> tuple[ChatMessage, ChatMessage, dict]:
         session_db_id, state = await self._prepare_agent_turn(request)
         graph = build_agent_graph(self.db, checkpointer=checkpointer)
         config = {"configurable": {"thread_id": str(session_db_id)}}
-        result = await graph.ainvoke(state, config=config)
+        # 应用服务只在本轮运行时传给节点。
+        result = await graph.ainvoke(state, config=config, context=agent_context)
 
         question, reply = await self._save_agent_turn(
             session_db_id, request.content, result
@@ -163,12 +165,14 @@ class ChatService:
         request: SendMessageRequest,
         *,
         checkpointer: BaseCheckpointSaver | None = None,
+        agent_context: AgentContext | None = None,
     ) -> AsyncIterator[dict]:
         session_db_id, state = await self._prepare_agent_turn(request)
         graph = build_agent_graph(self.db, checkpointer=checkpointer)
         config = {"configurable": {"thread_id": str(session_db_id)}}
 
-        async for event in stream_agent_graph(graph, state, config):
+        # 流式与普通问答共用同一份应用上下文。
+        async for event in stream_agent_graph(graph, state, config, context=agent_context):
             event_type = event["type"]
             if event_type in {"intent", "sources", "token"}:
                 yield event
@@ -189,6 +193,9 @@ class ChatService:
                     "actions": result.get("actions") or [],
                     "order_no": result.get("order_no"),
                     "ticket_no": result.get("ticket_no"),
+                    "requires_human_review": bool(
+                        (result.get("aftersales_result") or {}).get("requires_human_review")
+                    ),
                     "answer": reply.content,
                     "sources": result.get("sources") or [],
                 }

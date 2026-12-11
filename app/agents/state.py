@@ -1,6 +1,21 @@
 """	节点之间传递的数据，比如用户问题、订单号、意图和售后判断结果。"""
 from typing import TypedDict
 
+from app.services.fulfillment_availability_service import FulfillmentAvailabilityService
+
+
+# 保存图运行期间可访问的服务对象，供节点从 Runtime 中读取。
+class AgentContext(TypedDict, total=False):
+    fulfillment_service: FulfillmentAvailabilityService
+
+
+# 保存经过售后校验的补发参数，由履约节点用来限定工具调用。
+class ResendInventoryRequest(TypedDict):
+    order_no: str
+    sku: str | None
+    line_id: str | None
+    quantity: int
+
 #total=False 表示这些键可以暂时缺席
 class AgentState(TypedDict, total=False):
     user_message: str
@@ -15,6 +30,8 @@ class AgentState(TypedDict, total=False):
     original_answer: str | None # 改写前的客服草稿
     
     aftersales_result: dict[str, object] | None
+    resend_inventory_request: ResendInventoryRequest | None
+    aftersales_ticket_request: dict[str, object] | None
     session_id: str | None # 客服会话编号
     ticket_no: str | None # 关联的售后工单编号
     sources: list[dict[str, object]] # 问答引用的政策切片列表

@@ -4,7 +4,7 @@ from langgraph.graph import StateGraph #图构建类，`StateGraph(AgentState)` 
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.agents.nodes import AgentNodes
-from app.agents.state import AgentState
+from app.agents.state import AgentContext, AgentState
 from langgraph.checkpoint.base import BaseCheckpointSaver
 #检查点基类，这里用来标注 checkpointer 参数
 
@@ -20,6 +20,13 @@ def route_by_intent(state: AgentState) -> str:
     return state.get("intent", "clarify")
     # clarify写在 .get() 的第二个参数位置，作用是提供一个默认值
 
+# 已获得合格的补发请求时才进入独立履约节点。
+def route_after_aftersales(state: AgentState) -> str:
+    if state.get("resend_inventory_request") is not None:
+        return "fulfillment_availability_node"
+    return "complete_aftersales_node"
+
+
 #三个节点连成一条可运行的流程。 入口先判断用户意图，再根据意图去查订单或请用户补充信息。
 def build_agent_graph(
     db: AsyncSession,
@@ -27,13 +34,16 @@ def build_agent_graph(
     checkpointer: BaseCheckpointSaver | None = None,
 ):
     nodes = AgentNodes(db)
-    workflow = StateGraph(AgentState)
+    # 应用依赖通过运行上下文进入节点，业务状态仍单独写入检查点。
+    workflow = StateGraph(AgentState, context_schema=AgentContext)
     
     workflow.add_node("build_context", nodes.build_context_node)
     workflow.add_node("classify_intent", nodes.classify_intent)
     workflow.add_node("order_node", nodes.order_node)
     workflow.add_node("clarify_node", nodes.clarify_node)
     workflow.add_node("aftersales_node", nodes.aftersales_node)
+    workflow.add_node("fulfillment_availability_node", nodes.fulfillment_availability_node)
+    workflow.add_node("complete_aftersales_node", nodes.complete_aftersales_node)
     workflow.add_node("rag_node", nodes.rag_node)
     workflow.add_node("ticket_node", nodes.ticket_node)
     workflow.add_node("response_guard_node", nodes.response_guard_node)
@@ -54,7 +64,17 @@ def build_agent_graph(
         },
     )
     workflow.add_edge("ticket_node", "response_guard_node")
-    workflow.add_edge("aftersales_node", "response_guard_node")
+    workflow.add_conditional_edges(
+        "aftersales_node",
+        route_after_aftersales,
+        {
+            "fulfillment_availability_node": "fulfillment_availability_node",
+            "complete_aftersales_node": "complete_aftersales_node",
+        },
+    )
+    # 两条售后路径共用原有的人工工单处理方式。
+    workflow.add_edge("fulfillment_availability_node", "complete_aftersales_node")
+    workflow.add_edge("complete_aftersales_node", "response_guard_node")
     workflow.add_edge("rag_node", "response_guard_node")
     workflow.add_edge("order_node", "response_guard_node")
     workflow.add_edge("clarify_node", "response_guard_node")
@@ -76,6 +96,8 @@ async def stream_agent_graph(
     graph: CompiledStateGraph,
     state: AgentState,
     config: RunnableConfig | None = None,
+    *,
+    context: AgentContext | None = None,
 ) -> AsyncIterator[dict]:
     latest_state = state
     stream_config = dict(config or {})
@@ -92,6 +114,7 @@ async def stream_agent_graph(
     async for mode,data in graph.astream(
         state,
         config=stream_config,
+        context=context,
         stream_mode=["updates", "values", "custom"], 
         #LangGraph 预先定义的流式模式名
     ):

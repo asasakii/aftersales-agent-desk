@@ -45,5 +45,6 @@ class ChatMessageResponse(BaseModel):
     intent_classifier: str | None = None
     order_no: str | None = None
     ticket_no: str | None = None
+    requires_human_review: bool = False
     sources: list[RagSource] = Field(default_factory=list)
     actions: list[AgentActionResponse] = Field(default_factory=list)

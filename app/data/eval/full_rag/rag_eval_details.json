@@ -1,0 +1,4339 @@
+[
+  {
+    "mode": "rag",
+    "question": "美国订单签收后多少天内可以申请退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美国",
+      "30个自然日",
+      "退款"
+    ],
+    "answer": "您好，美国订单在物流显示签收后 **30个自然日内** 可以申请退款或退货退款。申请时请确保商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件；若商品影响二次销售，平台可能拒绝全额退款或改为部分退款。",
+    "sources": [
+      {
+        "chunk_id": "CHK92D284D6D7CE460D",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>30天退款窗口",
+        "content": "## 30天退款窗口\n美国地区订单在物流显示签收后30个自然日内可以申请退款或退货退款。用户需要保证商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件。若商品影响二次销售，平台可以拒绝全额退款或改为部分退款。",
+        "score": 0.8399161696434021,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK585EB6765FEC4C98",
+        "document_id": "DOC68BE52A9F74A4F09",
+        "heading_path": "美国退款政策（验收样例）",
+        "content": "# 美国退款政策（验收样例）",
+        "score": 0.7070297002792358,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK7A39D1DD1D364749",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7062475085258484,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC05D9C77CF4248F3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7062475085258484,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6489D7D3631F4320",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7062475085258484,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "美国主观原因退货的运费由谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "主观原因",
+      "退货运费",
+      "用户承担"
+    ],
+    "answer": "美国市场主观原因退货（如不喜欢、买错颜色、尺码选择错误）的退货运费通常由用户承担。若为卖家发错货、商品运输破损或页面描述严重不符，则由卖家承担，必要时可提供预付退货标签。",
+    "sources": [
+      {
+        "chunk_id": "CHK79BE5EF25D8A4AC8",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.8432092070579529,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5F8D61CCE0C4436B",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.8432092070579529,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6008D96C1AD64CC4",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.8432092070579529,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKFA0B0009BE6749C5",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>运费承担",
+        "content": "## 运费承担\n用户主观原因退货，例如不喜欢、买错颜色、尺码选择错误，退货运费通常由用户承担。若卖家发错货、商品运输破损、页面描述严重不符，退货运费由卖家承担，必要时可提供预付退货标签。",
+        "score": 0.8207966685295105,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF37E0613F92B4107",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>尺码选择错误",
+        "content": "## 尺码选择错误\n用户因个人尺码选择错误申请退货，通常属于主观原因退货，退货运费由用户承担。商品需保持未穿着、无污渍、吊牌完整。",
+        "score": 0.6988921165466309,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "美国订单超过30天但商品故障还能处理吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "超过",
+      "质量",
+      "人工审核"
+    ],
+    "answer": "可以处理，但需要走人工审核，不能直接承诺退款或换货。\n\n请您提供以下材料，以便我们核实：\n1. 订单号\n2. 商品故障照片或视频\n3. 商品外包装照片\n4. 物流面单照片\n\n说明：美国订单超过30天普通退货窗口后，若属于无法正常使用、功能失效等质量问题，仍可提交人工审核；是否能退款、换货或维修，需根据商品类型、保修状态和审核结果确认。若是电子产品且签收未超过45天，可按质量售后申请换货或退款；超过45天但仍在保修期内，可转维修或人工审核。",
+    "sources": [
+      {
+        "chunk_id": "CHK6485C96C2D1C4047",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>质量问题例外",
+        "content": "## 质量问题例外\n若商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题，即使超过普通退货窗口，也可以进入人工审核。客服应要求用户提供订单号、商品照片、故障视频、外包装照片和物流面单。",
+        "score": 0.6975734829902649,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK92D284D6D7CE460D",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>30天退款窗口",
+        "content": "## 30天退款窗口\n美国地区订单在物流显示签收后30个自然日内可以申请退款或退货退款。用户需要保证商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件。若商品影响二次销售，平台可以拒绝全额退款或改为部分退款。",
+        "score": 0.6873564124107361,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK003CE8364D454FDA",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>售后周期",
+        "content": "## 售后周期\n电子产品签收后45天内发现质量问题，可以申请换货或退款。超过45天但仍在保修期内的，可转维修或人工审核。",
+        "score": 0.6643935441970825,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD6DA09FC8571469C",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>证据不足处理",
+        "content": "## 证据不足处理\n证据不足时，客服不能直接承诺退款，应要求用户补充材料。若用户拒绝补充且订单高风险，需要人工审核。",
+        "score": 0.6527454853057861,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0A40C0CFD94B4BFE",
+        "document_id": "DOCA4F4736892C54E2D",
+        "heading_path": "英国澳洲加拿大售后差异政策>英国市场",
+        "content": "## 英国市场\n英国地区普通商品支持签收后30天内退货。若商品存在质量问题，用户可以在更长周期内提交售后申请，但需要提供证据并通过人工审核。",
+        "score": 0.6428632140159607,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "欧盟无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "欧盟",
+      "14个自然日",
+      "无理由退货"
+    ],
+    "answer": "您好，欧盟地区消费者享有签收后**14个自然日内**的无理由退货权利。您需要在期限内提交退货申请，并按平台指引寄回商品；商品退回后需通过仓库质检，确认不影响二次销售后我们会为您发起退款。如需办理，请尽快在期限内提交申请。",
+    "sources": [
+      {
+        "chunk_id": "CHK3029F8AC76BE4940",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7984232306480408,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK9A8F0F1EDE0C45E2",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7984232306480408,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF4C20C49EE0A4B42",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7984232306480408,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE72A542287174741",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7404073476791382,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0B95EE6CDED44ED3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7404073476791382,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "欧盟哪些商品不适用无理由退货？",
+    "first_hit_rank": null,
+    "matched_keywords": [],
+    "answer": "您好，感谢您的咨询。关于欧盟地区无理由退货的适用范围，目前知识库中仅能确认：欧盟消费者享有签收后14个自然日内无理由退货的权利，且商品需通过仓库质检、不影响二次销售后方可退款。\n\n但知识库中**未提供“哪些商品不适用无理由退货”的具体排除清单**，因此我无法在此准确告知您具体品类。建议您提供商品类别或订单信息，我们进一步为您核实确认，以免给您错误指引。感谢理解。",
+    "sources": [
+      {
+        "chunk_id": "CHKE72A542287174741",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7769172787666321,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0B95EE6CDED44ED3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7769172787666321,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKFD4B686E5C5A4612",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.7769172787666321,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3029F8AC76BE4940",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7587782144546509,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK9A8F0F1EDE0C45E2",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7587782144546509,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "欧盟退货质检通过后多久发起退款？",
+    "first_hit_rank": null,
+    "matched_keywords": [
+      "退款"
+    ],
+    "answer": "您好，关于欧盟退货质检通过后的退款时效，目前知识库中仅说明：商品退回后需通过仓库质检，确认不影响二次销售后发起退款；但**未明确质检通过后具体多久发起退款**。该时效需进一步确认，建议您提供订单号，我们为您核实具体退款进度。",
+    "sources": [
+      {
+        "chunk_id": "CHK3029F8AC76BE4940",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7202008366584778,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK9A8F0F1EDE0C45E2",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7202008366584778,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF4C20C49EE0A4B42",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.7202008366584778,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE72A542287174741",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.708267331123352,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0B95EE6CDED44ED3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策",
+        "content": "# 欧盟消费者退货与退款政策",
+        "score": 0.708267331123352,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "英国普通商品支持多久退货？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "英国",
+      "30天",
+      "退货"
+    ],
+    "answer": "英国地区普通商品支持签收后30天内退货。若商品存在质量问题，可在更长周期内提交售后申请，但需提供证据并通过人工审核。",
+    "sources": [
+      {
+        "chunk_id": "CHK0A40C0CFD94B4BFE",
+        "document_id": "DOCA4F4736892C54E2D",
+        "heading_path": "英国澳洲加拿大售后差异政策>英国市场",
+        "content": "## 英国市场\n英国地区普通商品支持签收后30天内退货。若商品存在质量问题，用户可以在更长周期内提交售后申请，但需要提供证据并通过人工审核。",
+        "score": 0.8667141795158386,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK824EB008B2E144BF",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>日本市场",
+        "content": "## 日本市场\n日本地区用户对包装完整性和配送时效要求较高。普通退货窗口为14天，质量问题可在30天内申请处理。若外包装轻微压痕但商品本体完好，通常不构成全额退款理由。",
+        "score": 0.7255927920341492,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKBD548AC1CCC948E9",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>韩国市场",
+        "content": "## 韩国市场\n韩国地区普通商品支持签收后7天内无理由退货。商品质量问题可在30天内申请换货或退款。贴身用品、化妆品拆封后通常不支持无理由退货。",
+        "score": 0.6828266382217407,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3029F8AC76BE4940",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.6789337396621704,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK9A8F0F1EDE0C45E2",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.6789337396621704,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "澳洲商品重大缺陷可以申请哪些处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "澳洲",
+      "重大缺陷",
+      "维修"
+    ],
+    "answer": "根据澳洲市场政策，商品存在重大缺陷、无法正常使用或与描述严重不符时，用户可以申请**退款、换货或维修**。\n\n为便于审核，请提供：订单号、商品照片或故障视频、外包装照片；如涉及物流破损，也请提供物流面单。收到材料后我们会进一步确认处理方案。",
+    "sources": [
+      {
+        "chunk_id": "CHK463C27EEBAE14370",
+        "document_id": "DOCA4F4736892C54E2D",
+        "heading_path": "英国澳洲加拿大售后差异政策>澳洲市场",
+        "content": "## 澳洲市场\n澳洲地区对质量问题较为敏感。若商品存在重大缺陷、无法正常使用或与描述严重不符，用户可以申请退款、换货或维修。非质量问题退货需遵循平台30天退货窗口。",
+        "score": 0.7220861911773682,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6485C96C2D1C4047",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>质量问题例外",
+        "content": "## 质量问题例外\n若商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题，即使超过普通退货窗口，也可以进入人工审核。客服应要求用户提供订单号、商品照片、故障视频、外包装照片和物流面单。",
+        "score": 0.6261231899261475,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKEB2600C65014424D",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>处理建议",
+        "content": "## 处理建议\n客服需要保持措辞谨慎，先确认商品状态和证据，再给出退款、换货、补发或人工审核建议。",
+        "score": 0.6020186543464661,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.5938900709152222,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK86C0C8E40DE64A19",
+        "document_id": "DOCA4F4736892C54E2D",
+        "heading_path": "英国澳洲加拿大售后差异政策",
+        "content": "# 英国澳洲加拿大售后差异政策",
+        "score": 0.5927658081054688,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "加拿大物流延迟处理要区分哪些原因？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "加拿大",
+      "清关延迟",
+      "包裹丢失"
+    ],
+    "answer": "加拿大物流延迟处理时，需要区分以下三类原因：\n\n1. **清关延迟**：由目的国海关查验导致，不属于平台直接责任；需向用户说明清关可能需要额外时间，并建议关注物流更新。\n2. **承运商延误**：属于运输环节延误，需按物流延迟流程跟进核查。\n3. **包裹丢失**：如确认丢失，按政策为用户提供补发或退款方案。\n\n补充说明：加拿大偏远地区物流时效较长；经济物流包裹超过15个自然日无轨迹更新才进入异常处理。如遇旺季拥堵或海关查验，应优先解释原因并持续跟进。",
+    "sources": [
+      {
+        "chunk_id": "CHK143B7A2973D74633",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>清关延迟",
+        "content": "## 清关延迟\n目的国海关查验导致的清关延迟不属于平台直接责任。客服应说明清关可能需要额外时间，并建议用户关注物流更新。",
+        "score": 0.6919977068901062,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKAAC6F80C5BAE43E7",
+        "document_id": "DOCA4F4736892C54E2D",
+        "heading_path": "英国澳洲加拿大售后差异政策>加拿大市场",
+        "content": "## 加拿大市场\n加拿大地区普通退货窗口为30天。偏远地区物流时效较长，客服处理物流延迟时需要区分清关延迟、承运商延误和包裹丢失。",
+        "score": 0.6791226267814636,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5C23D3A19A584D7E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>经济物流未更新",
+        "content": "## 经济物流未更新\n经济物流包裹运输周期更长，超过15个自然日没有轨迹更新才进入异常处理。若目的国旺季拥堵或海关查验，客服应优先解释原因并持续跟进。",
+        "score": 0.6284464597702026,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK2C377AE367E94553",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策",
+        "content": "# 物流延迟与轨迹异常处理政策",
+        "score": 0.5883768200874329,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK50B1EF1C1CE84E2A",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>物流延迟话术",
+        "content": "## 物流延迟话术\n我们已经看到您的包裹物流存在延迟，会为您发起物流核查。核查期间请您继续关注轨迹更新，如确认包裹丢失，我们会根据政策为您提供补发或退款方案。",
+        "score": 0.5875420570373535,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "日本普通退货窗口是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "日本",
+      "14天",
+      "退货"
+    ],
+    "answer": "日本普通退货窗口为14天；如属于质量问题，可在30天内申请处理。",
+    "sources": [
+      {
+        "chunk_id": "CHK824EB008B2E144BF",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>日本市场",
+        "content": "## 日本市场\n日本地区用户对包装完整性和配送时效要求较高。普通退货窗口为14天，质量问题可在30天内申请处理。若外包装轻微压痕但商品本体完好，通常不构成全额退款理由。",
+        "score": 0.856753408908844,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKAAC6F80C5BAE43E7",
+        "document_id": "DOCA4F4736892C54E2D",
+        "heading_path": "英国澳洲加拿大售后差异政策>加拿大市场",
+        "content": "## 加拿大市场\n加拿大地区普通退货窗口为30天。偏远地区物流时效较长，客服处理物流延迟时需要区分清关延迟、承运商延误和包裹丢失。",
+        "score": 0.7410584092140198,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK92D284D6D7CE460D",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>30天退款窗口",
+        "content": "## 30天退款窗口\n美国地区订单在物流显示签收后30个自然日内可以申请退款或退货退款。用户需要保证商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件。若商品影响二次销售，平台可以拒绝全额退款或改为部分退款。",
+        "score": 0.6961070895195007,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0A40C0CFD94B4BFE",
+        "document_id": "DOCA4F4736892C54E2D",
+        "heading_path": "英国澳洲加拿大售后差异政策>英国市场",
+        "content": "## 英国市场\n英国地区普通商品支持签收后30天内退货。若商品存在质量问题，用户可以在更长周期内提交售后申请，但需要提供证据并通过人工审核。",
+        "score": 0.6959975957870483,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKBD548AC1CCC948E9",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>韩国市场",
+        "content": "## 韩国市场\n韩国地区普通商品支持签收后7天内无理由退货。商品质量问题可在30天内申请换货或退款。贴身用品、化妆品拆封后通常不支持无理由退货。",
+        "score": 0.6733550429344177,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "韩国无理由退货期限是多久？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "韩国",
+      "7天",
+      "无理由退货"
+    ],
+    "answer": "韩国地区普通商品支持签收后 **7天内** 无理由退货。商品如有质量问题，可在 **30天内** 申请换货或退款。贴身用品、化妆品拆封后通常不支持无理由退货。",
+    "sources": [
+      {
+        "chunk_id": "CHKBD548AC1CCC948E9",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>韩国市场",
+        "content": "## 韩国市场\n韩国地区普通商品支持签收后7天内无理由退货。商品质量问题可在30天内申请换货或退款。贴身用品、化妆品拆封后通常不支持无理由退货。",
+        "score": 0.8427395224571228,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK824EB008B2E144BF",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>日本市场",
+        "content": "## 日本市场\n日本地区用户对包装完整性和配送时效要求较高。普通退货窗口为14天，质量问题可在30天内申请处理。若外包装轻微压痕但商品本体完好，通常不构成全额退款理由。",
+        "score": 0.6908894777297974,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3029F8AC76BE4940",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.6866888999938965,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK9A8F0F1EDE0C45E2",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.6866888999938965,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF4C20C49EE0A4B42",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>14天无理由退货",
+        "content": "## 14天无理由退货\n欧盟地区消费者享有签收后14个自然日内无理由退货权利。用户需要在期限内提交退货申请，并按照平台指引寄回商品。商品退回后需要通过仓库质检，确认不影响二次销售后发起退款。",
+        "score": 0.6866888999938965,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "日本外包装轻微压痕能全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "外包装",
+      "轻微压痕",
+      "不构成全额退款"
+    ],
+    "answer": "您好，很抱歉给您带来不便。关于日本订单外包装轻微压痕的情况：如果只是外包装有轻微压痕、商品本体功能和外观均正常，通常不构成全额退款理由。我们可以根据您的体验为您申请小额优惠券或安抚性补偿，也可以进一步协商部分退款方案。若商品本体存在破损或功能异常，请提供商品照片，我们会按质量问题进一步核实处理。",
+    "sources": [
+      {
+        "chunk_id": "CHKE8F0AAA165414497",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>外包装轻微损伤",
+        "content": "## 外包装轻微损伤\n如果只是外包装轻微压痕，商品本体功能和外观正常，通常不支持全额退款。客服可根据用户体验提供小额优惠券或安抚补偿。",
+        "score": 0.8386414647102356,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK824EB008B2E144BF",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>日本市场",
+        "content": "## 日本市场\n日本地区用户对包装完整性和配送时效要求较高。普通退货窗口为14天，质量问题可在30天内申请处理。若外包装轻微压痕但商品本体完好，通常不构成全额退款理由。",
+        "score": 0.8169418573379517,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK861FC4465F6749BC",
+        "document_id": "DOC50321BD3E7A64BBA",
+        "heading_path": "支付方式与退款到账政策>部分退款",
+        "content": "## 部分退款\n轻微瑕疵、配件缺失但不影响主体使用、物流延迟但用户仍愿意保留商品，可以协商部分退款。部分退款需要符合平台补偿上限。",
+        "score": 0.6754543781280518,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK585EB6765FEC4C98",
+        "document_id": "DOC68BE52A9F74A4F09",
+        "heading_path": "美国退款政策（验收样例）",
+        "content": "# 美国退款政策（验收样例）",
+        "score": 0.652230441570282,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDF0B1B3E392C4DF2",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策>易耗品和易腐品",
+        "content": "## 易耗品和易腐品\n食品、鲜花、一次性耗材等易耗或易腐商品，不适用普通退货规则。运输破损或发错货仍可申请补偿。",
+        "score": 0.6475763916969299,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "标准物流超过多少天未更新可以核查？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "标准物流",
+      "10个自然日",
+      "物流核查"
+    ],
+    "answer": "标准物流包裹超过 **10个自然日** 没有轨迹更新，可以发起物流核查。核查期间请告知用户预计等待时间，暂不立即承诺退款。",
+    "sources": [
+      {
+        "chunk_id": "CHKD028A5B3EB414B9E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>标准物流未更新",
+        "content": "## 标准物流未更新\n标准物流包裹超过10个自然日没有轨迹更新，可以发起物流核查。核查期间客服应告知用户预计等待时间，不应立即承诺退款。",
+        "score": 0.7793699502944946,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5C23D3A19A584D7E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>经济物流未更新",
+        "content": "## 经济物流未更新\n经济物流包裹运输周期更长，超过15个自然日没有轨迹更新才进入异常处理。若目的国旺季拥堵或海关查验，客服应优先解释原因并持续跟进。",
+        "score": 0.7449955940246582,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK739124E50D2446D3",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>异常结论",
+        "content": "## 异常结论\n物流核查结果分为继续运输、清关延迟、派送失败、退回发件地、确认丢失。不同结论对应不同客服动作。",
+        "score": 0.6896386742591858,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK908227581A3A44F2",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>快递物流未更新",
+        "content": "## 快递物流未更新\nDHL、UPS、FedEx等商业快递超过5个自然日无更新，应联系承运商确认原因。若承运商确认丢失，可进入补发或退款流程。",
+        "score": 0.6864566206932068,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK2C377AE367E94553",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策",
+        "content": "# 物流延迟与轨迹异常处理政策",
+        "score": 0.6349397301673889,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "经济物流超过多少天未更新进入异常处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "经济物流",
+      "15个自然日",
+      "异常处理"
+    ],
+    "answer": "经济物流包裹超过 **15个自然日** 没有轨迹更新，才进入异常处理。\n\n如遇目的国旺季拥堵或海关查验，会优先向您解释原因并持续跟进。",
+    "sources": [
+      {
+        "chunk_id": "CHK5C23D3A19A584D7E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>经济物流未更新",
+        "content": "## 经济物流未更新\n经济物流包裹运输周期更长，超过15个自然日没有轨迹更新才进入异常处理。若目的国旺季拥堵或海关查验，客服应优先解释原因并持续跟进。",
+        "score": 0.7634056210517883,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD028A5B3EB414B9E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>标准物流未更新",
+        "content": "## 标准物流未更新\n标准物流包裹超过10个自然日没有轨迹更新，可以发起物流核查。核查期间客服应告知用户预计等待时间，不应立即承诺退款。",
+        "score": 0.6031637191772461,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK908227581A3A44F2",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>快递物流未更新",
+        "content": "## 快递物流未更新\nDHL、UPS、FedEx等商业快递超过5个自然日无更新，应联系承运商确认原因。若承运商确认丢失，可进入补发或退款流程。",
+        "score": 0.5915206670761108,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK2C377AE367E94553",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策",
+        "content": "# 物流延迟与轨迹异常处理政策",
+        "score": 0.5906577706336975,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC94A54DE806748C2",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>高风险处理",
+        "content": "## 高风险处理\n高金额订单、重复丢件地址、同一用户多次破损索赔，需要升级人工审核并记录风险原因。",
+        "score": 0.5893175601959229,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "DHL UPS FedEx超过多少天无更新应联系承运商？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "DHL",
+      "5个自然日",
+      "承运商"
+    ],
+    "answer": "DHL、UPS、FedEx等商业快递超过 **5个自然日** 无物流更新，应联系承运商确认原因。若承运商确认丢失，可进入补发或退款流程。",
+    "sources": [
+      {
+        "chunk_id": "CHK908227581A3A44F2",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>快递物流未更新",
+        "content": "## 快递物流未更新\nDHL、UPS、FedEx等商业快递超过5个自然日无更新，应联系承运商确认原因。若承运商确认丢失，可进入补发或退款流程。",
+        "score": 0.8397175073623657,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5C23D3A19A584D7E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>经济物流未更新",
+        "content": "## 经济物流未更新\n经济物流包裹运输周期更长，超过15个自然日没有轨迹更新才进入异常处理。若目的国旺季拥堵或海关查验，客服应优先解释原因并持续跟进。",
+        "score": 0.7186198830604553,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD028A5B3EB414B9E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>标准物流未更新",
+        "content": "## 标准物流未更新\n标准物流包裹超过10个自然日没有轨迹更新，可以发起物流核查。核查期间客服应告知用户预计等待时间，不应立即承诺退款。",
+        "score": 0.6637037396430969,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK143B7A2973D74633",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>清关延迟",
+        "content": "## 清关延迟\n目的国海关查验导致的清关延迟不属于平台直接责任。客服应说明清关可能需要额外时间，并建议用户关注物流更新。",
+        "score": 0.613132655620575,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK2C377AE367E94553",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策",
+        "content": "# 物流延迟与轨迹异常处理政策",
+        "score": 0.5990164875984192,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "物流核查结果有哪些类型？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "继续运输",
+      "清关延迟",
+      "确认丢失"
+    ],
+    "answer": "物流核查结果分为以下五类：\n\n1. 继续运输\n2. 清关延迟\n3. 派送失败\n4. 退回发件地\n5. 确认丢失\n\n不同核查结论对应不同的客服处理动作。如您有具体包裹需要核查，请提供订单号，我们帮您进一步确认。",
+    "sources": [
+      {
+        "chunk_id": "CHK739124E50D2446D3",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>异常结论",
+        "content": "## 异常结论\n物流核查结果分为继续运输、清关延迟、派送失败、退回发件地、确认丢失。不同结论对应不同客服动作。",
+        "score": 0.7258737683296204,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK2201A785D74D4E50",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>审核结论",
+        "content": "## 审核结论\n审核结论可以是同意退款、同意补发、要求补充证据、拒绝售后、升级主管或转支付争议专员。",
+        "score": 0.5834318995475769,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD028A5B3EB414B9E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>标准物流未更新",
+        "content": "## 标准物流未更新\n标准物流包裹超过10个自然日没有轨迹更新，可以发起物流核查。核查期间客服应告知用户预计等待时间，不应立即承诺退款。",
+        "score": 0.5801172852516174,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0EB288D6F6314523",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>审核材料",
+        "content": "## 审核材料\n审核材料包括订单号、用户诉求、商品信息、金额、物流状态、证据链接、系统规则判断、客服建议方案和历史工单记录。",
+        "score": 0.5586169958114624,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK281ECC247F834A30",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策>审核要求",
+        "content": "## 审核要求\n特殊品类售后要优先核查商品类型、是否拆封、是否激活、是否定制，再决定是否进入人工审核。",
+        "score": 0.5301636457443237,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "物流商确认包裹丢失后优先怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "包裹丢失",
+      "优先",
+      "补发"
+    ],
+    "answer": "物流商确认包裹丢失后，平台**优先安排补发**。如遇商品缺货、用户拒绝补发或订单已超出承诺时效，可转为退款；订单金额超过300美元需人工审核。",
+    "sources": [
+      {
+        "chunk_id": "CHK18EDC458DE784DF2",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>包裹丢失",
+        "content": "## 包裹丢失\n物流商确认包裹丢失后，平台优先安排补发。若商品缺货、用户拒绝补发或订单已超出承诺时效，可以转为退款。订单金额超过300美元时需要人工审核。",
+        "score": 0.739904522895813,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKA67A91CC35534895",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策",
+        "content": "# 包裹丢失破损补偿政策",
+        "score": 0.7265752553939819,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF59C88D349A74EDA",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>物流问题证据",
+        "content": "## 物流问题证据\n包裹破损需要外包装照片、面单照片和商品破损照片。包裹丢失需要物流商核查结论或长期无轨迹记录。",
+        "score": 0.6949572563171387,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK908227581A3A44F2",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>快递物流未更新",
+        "content": "## 快递物流未更新\nDHL、UPS、FedEx等商业快递超过5个自然日无更新，应联系承运商确认原因。若承运商确认丢失，可进入补发或退款流程。",
+        "score": 0.6890085339546204,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD028A5B3EB414B9E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>标准物流未更新",
+        "content": "## 标准物流未更新\n标准物流包裹超过10个自然日没有轨迹更新，可以发起物流核查。核查期间客服应告知用户预计等待时间，不应立即承诺退款。",
+        "score": 0.6661525964736938,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "包裹丢失但订单超过300美元需要什么流程？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "包裹丢失",
+      "300美元",
+      "人工审核"
+    ],
+    "answer": "您好，关于包裹丢失且订单超过300美元的处理流程，根据平台政策：\n\n1. **先确认丢失**：需由物流商确认包裹丢失。商业快递（DHL/UPS/FedEx等）超过5个自然日无更新，应先联系承运商确认原因；经济物流需超过15个自然日无轨迹更新才进入异常处理。\n2. **优先补发**：物流商确认丢失后，平台优先安排补发；若商品缺货、您拒绝补发或订单已超出承诺时效，可转为退款。\n3. **人工审核**：因订单金额超过300美元，属于高金额订单，需升级人工审核，并记录风险原因。\n\n建议您先提供物流单号，我们协助向承运商确认丢失情况，再按上述流程推进。具体审核时效和补发/退款安排需以人工审核结果为准。",
+    "sources": [
+      {
+        "chunk_id": "CHK18EDC458DE784DF2",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>包裹丢失",
+        "content": "## 包裹丢失\n物流商确认包裹丢失后，平台优先安排补发。若商品缺货、用户拒绝补发或订单已超出承诺时效，可以转为退款。订单金额超过300美元时需要人工审核。",
+        "score": 0.7809140086174011,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKA67A91CC35534895",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策",
+        "content": "# 包裹丢失破损补偿政策",
+        "score": 0.706443727016449,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK908227581A3A44F2",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>快递物流未更新",
+        "content": "## 快递物流未更新\nDHL、UPS、FedEx等商业快递超过5个自然日无更新，应联系承运商确认原因。若承运商确认丢失，可进入补发或退款流程。",
+        "score": 0.66533362865448,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC94A54DE806748C2",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>高风险处理",
+        "content": "## 高风险处理\n高金额订单、重复丢件地址、同一用户多次破损索赔，需要升级人工审核并记录风险原因。",
+        "score": 0.6594016551971436,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5C23D3A19A584D7E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>经济物流未更新",
+        "content": "## 经济物流未更新\n经济物流包裹运输周期更长，超过15个自然日没有轨迹更新才进入异常处理。若目的国旺季拥堵或海关查验，客服应优先解释原因并持续跟进。",
+        "score": 0.6441316604614258,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "包裹破损需要在几天内提交哪些证据？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "7天",
+      "外包装照片",
+      "物流面单"
+    ],
+    "answer": "您好，关于包裹破损，请在**签收后7天内**提交以下证据：\n\n1. **外包装照片**\n2. **商品破损照片**\n3. **物流面单照片**\n\n证据完整后，我们会根据破损程度为您提供补发配件、部分退款、换货或退货退款等处理方案。如有其他问题，欢迎随时联系我们。",
+    "sources": [
+      {
+        "chunk_id": "CHKFF17999DD24E4D03",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>包裹破损",
+        "content": "## 包裹破损\n用户收到包裹破损后，需要在签收后7天内提供外包装照片、商品破损照片和物流面单照片。证据完整时，可根据破损程度提供补发配件、部分退款、换货或退货退款。",
+        "score": 0.7916624546051025,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF59C88D349A74EDA",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>物流问题证据",
+        "content": "## 物流问题证据\n包裹破损需要外包装照片、面单照片和商品破损照片。包裹丢失需要物流商核查结论或长期无轨迹记录。",
+        "score": 0.7693641185760498,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKA67A91CC35534895",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策",
+        "content": "# 包裹丢失破损补偿政策",
+        "score": 0.725722074508667,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.6838434934616089,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK18EDC458DE784DF2",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>包裹丢失",
+        "content": "## 包裹丢失\n物流商确认包裹丢失后，平台优先安排补发。若商品缺货、用户拒绝补发或订单已超出承诺时效，可以转为退款。订单金额超过300美元时需要人工审核。",
+        "score": 0.6561406254768372,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "外包装轻微损伤但商品正常可以全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "外包装",
+      "商品本体",
+      "不支持全额退款"
+    ],
+    "answer": "您好，外包装轻微损伤但商品本体功能和外观正常的情况，通常不支持全额退款。我们可以根据您的体验提供小额优惠券或安抚补偿；如您愿意保留商品，也可协商部分退款（需符合平台补偿上限）。如商品本体存在破损、漏液等质量问题，请提供外包装和商品照片，我们会进一步核实处理。",
+    "sources": [
+      {
+        "chunk_id": "CHKE8F0AAA165414497",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>外包装轻微损伤",
+        "content": "## 外包装轻微损伤\n如果只是外包装轻微压痕，商品本体功能和外观正常，通常不支持全额退款。客服可根据用户体验提供小额优惠券或安抚补偿。",
+        "score": 0.8899608254432678,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK861FC4465F6749BC",
+        "document_id": "DOC50321BD3E7A64BBA",
+        "heading_path": "支付方式与退款到账政策>部分退款",
+        "content": "## 部分退款\n轻微瑕疵、配件缺失但不影响主体使用、物流延迟但用户仍愿意保留商品，可以协商部分退款。部分退款需要符合平台补偿上限。",
+        "score": 0.7382431030273438,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK824EB008B2E144BF",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>日本市场",
+        "content": "## 日本市场\n日本地区用户对包装完整性和配送时效要求较高。普通退货窗口为14天，质量问题可在30天内申请处理。若外包装轻微压痕但商品本体完好，通常不构成全额退款理由。",
+        "score": 0.7157283425331116,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK4CC22D8443BA4349",
+        "document_id": "DOCF0D6696E86004C42",
+        "heading_path": "美妆个护与卫生类商品政策>破损漏液",
+        "content": "## 破损漏液\n运输导致瓶体破损、漏液、泵头损坏，需要用户提供外包装和商品照片。证据完整时可补发、部分退款或整单退款。",
+        "score": 0.7109499573707581,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDF0B1B3E392C4DF2",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策>易耗品和易腐品",
+        "content": "## 易耗品和易腐品\n食品、鲜花、一次性耗材等易耗或易腐商品，不适用普通退货规则。运输破损或发错货仍可申请补偿。",
+        "score": 0.7054821848869324,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "海关查验导致清关延迟是谁的责任？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "海关查验",
+      "清关延迟",
+      "不属于平台直接责任"
+    ],
+    "answer": "海关查验属于目的国海关的执法行为，由此导致的清关延迟**不属于平台直接责任**。\n\n建议您：\n1. 关注物流轨迹更新，清关通常需要额外时间；\n2. 如长时间无更新，可联系客服，我们会持续为您跟进。\n\n如因平台申报错误导致清关失败，则由平台承担责任；具体个案情况需进一步核实确认。",
+    "sources": [
+      {
+        "chunk_id": "CHK143B7A2973D74633",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>清关延迟",
+        "content": "## 清关延迟\n目的国海关查验导致的清关延迟不属于平台直接责任。客服应说明清关可能需要额外时间，并建议用户关注物流更新。",
+        "score": 0.8196337223052979,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5CE52A2EF12D4701",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策",
+        "content": "# 海关清关与税费处理政策",
+        "score": 0.6135947108268738,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5F6158171B414A1C",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>退回处理",
+        "content": "## 退回处理\n若用户拒绝缴税导致包裹退回，退款需要扣除已产生的运费、税费或仓储费。若平台申报错误导致清关失败，则由平台承担责任。",
+        "score": 0.6039730310440063,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK739124E50D2446D3",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>异常结论",
+        "content": "## 异常结论\n物流核查结果分为继续运输、清关延迟、派送失败、退回发件地、确认丢失。不同结论对应不同客服动作。",
+        "score": 0.5869624614715576,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5C23D3A19A584D7E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>经济物流未更新",
+        "content": "## 经济物流未更新\n经济物流包裹运输周期更长，超过15个自然日没有轨迹更新才进入异常处理。若目的国旺季拥堵或海关查验，客服应优先解释原因并持续跟进。",
+        "score": 0.5863966941833496,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "进口税费通常由谁决定？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "进口税",
+      "目的国法规",
+      "税费"
+    ],
+    "answer": "进口税费通常由**目的国法规**决定，具体包括进口税、关税、增值税或地方税费。是否由买家承担，需以商品页面是否明确说明为准；如页面已注明由买家承担，客服无法承诺平台报销。",
+    "sources": [
+      {
+        "chunk_id": "CHK6AF6389DA25B42C7",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>税费责任",
+        "content": "## 税费责任\n进口税、关税、增值税或地方税费通常由目的国法规决定。若商品页面已明确说明税费由买家承担，客服不能承诺平台报销。",
+        "score": 0.7236726880073547,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5CE52A2EF12D4701",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策",
+        "content": "# 海关清关与税费处理政策",
+        "score": 0.5743319392204285,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5F6158171B414A1C",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>退回处理",
+        "content": "## 退回处理\n若用户拒绝缴税导致包裹退回，退款需要扣除已产生的运费、税费或仓储费。若平台申报错误导致清关失败，则由平台承担责任。",
+        "score": 0.5453508496284485,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK79BE5EF25D8A4AC8",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.45969894528388977,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5F8D61CCE0C4436B",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.45969894528388977,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "海关要求补充资料时客服应提供什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "订单发票",
+      "商品信息",
+      "支付凭证"
+    ],
+    "answer": "当海关要求补充资料时，客服应提供订单发票、商品信息和支付凭证的下载方式，协助用户完成身份证明、税号或购买凭证等资料的补充。",
+    "sources": [
+      {
+        "chunk_id": "CHK9B7045210D13401C",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>资料补充",
+        "content": "## 资料补充\n若海关要求用户补充身份证明、税号或购买凭证，客服应提供订单发票、商品信息和支付凭证下载方式。",
+        "score": 0.8073197603225708,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK143B7A2973D74633",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>清关延迟",
+        "content": "## 清关延迟\n目的国海关查验导致的清关延迟不属于平台直接责任。客服应说明清关可能需要额外时间，并建议用户关注物流更新。",
+        "score": 0.6425794363021851,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD53E979E9CEF495E",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>证据要求",
+        "content": "## 证据要求\n日本和韩国用户申请质量问题售后时，需要提供商品照片、包装照片、订单号和问题描述。电子产品故障建议补充短视频，减少误判。",
+        "score": 0.5968701243400574,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5CE52A2EF12D4701",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策",
+        "content": "# 海关清关与税费处理政策",
+        "score": 0.5877688527107239,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK83B61F8066874E8B",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>基础证据",
+        "content": "## 基础证据\n所有售后请求都应尽量收集订单号、商品照片、问题描述和物流面单。没有订单号时，客服需要先引导用户提供订单号或邮箱。",
+        "score": 0.5831648111343384,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "用户拒绝缴税导致退回可以全额退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "拒绝缴税",
+      "扣除",
+      "仓储费"
+    ],
+    "answer": "根据知识库，用户拒绝缴税导致包裹退回的，**不能全额退款**。退款需扣除已产生的运费、税费或仓储费。只有因平台申报错误导致清关失败时，才由平台承担责任。\n\n建议您先核对订单实际产生的费用明细，再向用户说明可退金额。如涉及具体扣费金额或责任认定，需要进一步确认订单信息后处理。",
+    "sources": [
+      {
+        "chunk_id": "CHK5F6158171B414A1C",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>退回处理",
+        "content": "## 退回处理\n若用户拒绝缴税导致包裹退回，退款需要扣除已产生的运费、税费或仓储费。若平台申报错误导致清关失败，则由平台承担责任。",
+        "score": 0.8386925458908081,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK585EB6765FEC4C98",
+        "document_id": "DOC68BE52A9F74A4F09",
+        "heading_path": "美国退款政策（验收样例）",
+        "content": "# 美国退款政策（验收样例）",
+        "score": 0.6425434350967407,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKCCC131D3323D4C34",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策>退款触发",
+        "content": "## 退款触发\n只有仓库签收并质检通过后，系统才应发起退款。若商品与退货申请不一致，需要创建异常工单。",
+        "score": 0.6402994990348816,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD6DA09FC8571469C",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>证据不足处理",
+        "content": "## 证据不足处理\n证据不足时，客服不能直接承诺退款，应要求用户补充材料。若用户拒绝补充且订单高风险，需要人工审核。",
+        "score": 0.6369478702545166,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKA54F918009254BCD",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>高额补偿审核",
+        "content": "## 高额补偿审核\n超过30美元的补偿、超过订单金额20%的部分退款、重复补偿用户，需要人工审核。",
+        "score": 0.6215123534202576,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "电子产品哪些情况属于质量问题？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "无法开机",
+      "无法充电",
+      "严重发热"
+    ],
+    "answer": "您好，关于电子产品的质量问题，按售后政策，以下情况可视为质量问题：无法开机、无法充电、蓝牙无法连接、屏幕异常、按键失灵、严重发热、配件缺失。\n\n另外提醒两点：\n1. 申请售后时需提供照片或视频证明，电子产品建议提供故障视频；\n2. 如果是因使用不兼容充电器、进水、摔落或私自拆修导致的损坏，不属于免费售后范围。\n\n如您方便，可以描述具体故障并附上故障视频，我帮您进一步确认处理方式。",
+    "sources": [
+      {
+        "chunk_id": "CHK19BBEEDC711540FA",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>故障定义",
+        "content": "## 故障定义\n无法开机、无法充电、蓝牙无法连接、屏幕异常、按键失灵、严重发热、配件缺失等情况可视为电子产品质量问题。",
+        "score": 0.7940957546234131,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF9098AADD69D4313",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策",
+        "content": "# 电子产品质量售后政策",
+        "score": 0.7089996933937073,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.6709835529327393,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK1DCEEA43C5F9422C",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>电池和适配器",
+        "content": "## 电池和适配器\n因用户使用不兼容充电器、进水、摔落或私自拆修导致损坏，不属于免费售后范围。",
+        "score": 0.6692658066749573,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK003CE8364D454FDA",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>售后周期",
+        "content": "## 售后周期\n电子产品签收后45天内发现质量问题，可以申请换货或退款。超过45天但仍在保修期内的，可转维修或人工审核。",
+        "score": 0.6685643792152405,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "电子产品质量问题需要哪些证据？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "故障视频",
+      "商品序列号",
+      "包装照片"
+    ],
+    "answer": "您好，电子产品质量问题建议提供以下证据：\n\n1. **订单号**；\n2. **故障视频**（建议拍摄电子产品故障表现）；\n3. **充电或连接过程视频**（如涉及无法充电、蓝牙连接等问题）；\n4. **商品序列号或包装照片**；\n5. 若为破损，还需提供**商品和外包装照片**。\n\n如您目前只有文字描述，也可以先说明具体故障情况，我们会引导您补充相应证据。",
+    "sources": [
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.7448756098747253,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF9098AADD69D4313",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策",
+        "content": "# 电子产品质量售后政策",
+        "score": 0.7028307318687439,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF1477BE85393428A",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>证据要求",
+        "content": "## 证据要求\n用户需要提供订单号、故障视频、充电或连接过程视频、商品序列号或包装照片。只有文字描述时，客服应先引导补充证据。",
+        "score": 0.697648823261261,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD53E979E9CEF495E",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>证据要求",
+        "content": "## 证据要求\n日本和韩国用户申请质量问题售后时，需要提供商品照片、包装照片、订单号和问题描述。电子产品故障建议补充短视频，减少误判。",
+        "score": 0.6940910220146179,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK19BBEEDC711540FA",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>故障定义",
+        "content": "## 故障定义\n无法开机、无法充电、蓝牙无法连接、屏幕异常、按键失灵、严重发热、配件缺失等情况可视为电子产品质量问题。",
+        "score": 0.6788788437843323,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "电子产品签收后多久内质量问题可换货或退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "电子产品",
+      "45天",
+      "换货"
+    ],
+    "answer": "您好，关于电子产品质量问题的换货或退款时限，需根据订单所在市场确认：\n\n- **通用电子产品质量政策**：签收后 **45天内** 发现质量问题，可申请换货或退款；超过45天但仍在保修期内，可转维修或人工审核。\n- **美国地区订单**：签收后 **30个自然日内** 可申请退款或退货退款，需保证商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件。\n- **日本地区**：普通退货窗口为14天，质量问题可在 **30天内** 申请处理。\n- **英国地区**：普通商品支持签收后30天内退货；质量问题可在更长周期内提交申请，但需提供证据并通过人工审核。\n\n由于不同市场规则不同，建议您提供**订单所在国家/地区及签收时间**，我再帮您准确确认适用时限。",
+    "sources": [
+      {
+        "chunk_id": "CHK003CE8364D454FDA",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>售后周期",
+        "content": "## 售后周期\n电子产品签收后45天内发现质量问题，可以申请换货或退款。超过45天但仍在保修期内的，可转维修或人工审核。",
+        "score": 0.818270742893219,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF9098AADD69D4313",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策",
+        "content": "# 电子产品质量售后政策",
+        "score": 0.6995254158973694,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK92D284D6D7CE460D",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>30天退款窗口",
+        "content": "## 30天退款窗口\n美国地区订单在物流显示签收后30个自然日内可以申请退款或退货退款。用户需要保证商品未明显使用、未人为损坏，并尽量保留原包装、吊牌、说明书和配件。若商品影响二次销售，平台可以拒绝全额退款或改为部分退款。",
+        "score": 0.6389035582542419,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK824EB008B2E144BF",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>日本市场",
+        "content": "## 日本市场\n日本地区用户对包装完整性和配送时效要求较高。普通退货窗口为14天，质量问题可在30天内申请处理。若外包装轻微压痕但商品本体完好，通常不构成全额退款理由。",
+        "score": 0.6383669972419739,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK0A40C0CFD94B4BFE",
+        "document_id": "DOCA4F4736892C54E2D",
+        "heading_path": "英国澳洲加拿大售后差异政策>英国市场",
+        "content": "## 英国市场\n英国地区普通商品支持签收后30天内退货。若商品存在质量问题，用户可以在更长周期内提交售后申请，但需要提供证据并通过人工审核。",
+        "score": 0.6350387930870056,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "用户摔落电子产品导致损坏是否免费售后？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "摔落",
+      "不兼容充电器",
+      "不属于免费售后"
+    ],
+    "answer": "您好，用户摔落导致电子产品损坏，**不属于免费售后范围**。根据售后政策，因摔落、进水、使用不兼容充电器或私自拆修造成的损坏，均不在免费售后范围内。\n\n如仍需维修，建议您联系人工客服进一步确认是否可提供付费维修方案。",
+    "sources": [
+      {
+        "chunk_id": "CHK1DCEEA43C5F9422C",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>电池和适配器",
+        "content": "## 电池和适配器\n因用户使用不兼容充电器、进水、摔落或私自拆修导致损坏，不属于免费售后范围。",
+        "score": 0.7945689558982849,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF9098AADD69D4313",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策",
+        "content": "# 电子产品质量售后政策",
+        "score": 0.6824901103973389,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK003CE8364D454FDA",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>售后周期",
+        "content": "## 售后周期\n电子产品签收后45天内发现质量问题，可以申请换货或退款。超过45天但仍在保修期内的，可转维修或人工审核。",
+        "score": 0.6607760190963745,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK8D3099F59EEE4E20",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策",
+        "content": "# 定制商品与特殊品类售后政策",
+        "score": 0.6235069036483765,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDF0B1B3E392C4DF2",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策>易耗品和易腐品",
+        "content": "## 易耗品和易腐品\n食品、鲜花、一次性耗材等易耗或易腐商品，不适用普通退货规则。运输破损或发错货仍可申请补偿。",
+        "score": 0.6151999235153198,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "服饰尺码选择错误退货运费谁承担？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "尺码选择错误",
+      "退货运费",
+      "用户承担"
+    ],
+    "answer": "您好，因个人尺码选择错误申请退货，属于主观原因退货，退货运费通常由您承担；跨境订单退回仓库的国际运费也可能由您承担。商品需保持未穿着、无污渍、吊牌完整。若实际是卖家发错货、商品破损或描述严重不符，则由卖家承担退货运费。具体运费金额和退货方式建议以订单页面或售后审核结果为准。",
+    "sources": [
+      {
+        "chunk_id": "CHKF37E0613F92B4107",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>尺码选择错误",
+        "content": "## 尺码选择错误\n用户因个人尺码选择错误申请退货，通常属于主观原因退货，退货运费由用户承担。商品需保持未穿着、无污渍、吊牌完整。",
+        "score": 0.8432207107543945,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKFA0B0009BE6749C5",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>运费承担",
+        "content": "## 运费承担\n用户主观原因退货，例如不喜欢、买错颜色、尺码选择错误，退货运费通常由用户承担。若卖家发错货、商品运输破损、页面描述严重不符，退货运费由卖家承担，必要时可提供预付退货标签。",
+        "score": 0.7824222445487976,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK79BE5EF25D8A4AC8",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.7705115079879761,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5F8D61CCE0C4436B",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.7705115079879761,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6008D96C1AD64CC4",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>跨境运费说明",
+        "content": "## 跨境运费说明\n如果是消费者主观原因退货，退回仓库的国际运费可能由用户承担。如果是商品质量问题、错发、漏发或页面描述错误，则平台承担合理退货成本。",
+        "score": 0.7705115079879761,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "商品页面尺码表错误如何处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "尺码表错误",
+      "换码"
+    ],
+    "answer": "您好，关于商品页面尺码表错误的情况，处理方式如下：\n\n若确认商品页面尺码表错误，或实物尺寸与页面标注明显不符，平台承担责任，可为您提供**免费退货、换码或退款**。\n\n为便于核实，请提供**实物测量照片**（如平铺测量衣长、胸围等关键尺寸），我们会据此与页面标注比对确认。\n\n如核实为尺码表错误，退换货运费由平台承担；如仅为个人尺码选择错误，则属于主观原因退货，运费需由您承担，且商品需保持未穿着、无污渍、吊牌完整。\n\n请先上传测量照片，我们会尽快为您跟进处理。",
+    "sources": [
+      {
+        "chunk_id": "CHKDDA96C42F18A40E9",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>尺码表错误",
+        "content": "## 尺码表错误\n如果商品页面尺码表错误、实物尺寸与页面标注明显不符，平台应承担责任，可提供免费退货、换码或退款。",
+        "score": 0.8293589353561401,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF37E0613F92B4107",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>尺码选择错误",
+        "content": "## 尺码选择错误\n用户因个人尺码选择错误申请退货，通常属于主观原因退货，退货运费由用户承担。商品需保持未穿着、无污渍、吊牌完整。",
+        "score": 0.6974995732307434,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF75DBABE369E4FD0",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>颜色差异",
+        "content": "## 颜色差异\n轻微色差通常不构成质量问题。若颜色与页面主图严重不符，可按照描述不符处理。",
+        "score": 0.6446348428726196,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6469D00BE0254A3D",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策",
+        "content": "# 服饰鞋包尺码退货政策",
+        "score": 0.6245097517967224,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.618127167224884,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "鞋底明显磨损退货会怎样？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "鞋底明显磨损",
+      "拒绝退款",
+      "折损费"
+    ],
+    "answer": "如果鞋底已明显磨损，仓库在验收时可能拒绝退款，或根据磨损情况扣除一定折损费。建议您退货前先拍照确认鞋底状态，并在退货申请中备注说明，以便仓库复核。具体是否退款或扣费，需以仓库验收结果为准；如您愿意，也可提供磨损照片，我帮您进一步确认。",
+    "sources": [
+      {
+        "chunk_id": "CHKF6BF9599569142CB",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>试穿痕迹",
+        "content": "## 试穿痕迹\n鞋类商品若鞋底明显磨损，服饰若有香水味、洗涤痕迹或污渍，仓库可能拒绝退款或扣除折损费。",
+        "score": 0.7690452337265015,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6469D00BE0254A3D",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策",
+        "content": "# 服饰鞋包尺码退货政策",
+        "score": 0.723098874092102,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF37E0613F92B4107",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>尺码选择错误",
+        "content": "## 尺码选择错误\n用户因个人尺码选择错误申请退货，通常属于主观原因退货，退货运费由用户承担。商品需保持未穿着、无污渍、吊牌完整。",
+        "score": 0.6960497498512268,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDDA96C42F18A40E9",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>尺码表错误",
+        "content": "## 尺码表错误\n如果商品页面尺码表错误、实物尺寸与页面标注明显不符，平台应承担责任，可提供免费退货、换码或退款。",
+        "score": 0.6702755093574524,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE8F0AAA165414497",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>外包装轻微损伤",
+        "content": "## 外包装轻微损伤\n如果只是外包装轻微压痕，商品本体功能和外观正常，通常不支持全额退款。客服可根据用户体验提供小额优惠券或安抚补偿。",
+        "score": 0.650020182132721,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "轻微色差是否构成质量问题？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "轻微色差",
+      "不构成",
+      "质量问题"
+    ],
+    "answer": "根据知识库，**轻微色差通常不构成质量问题**；只有颜色与页面主图严重不符时，才可按“描述不符”处理。\n\n如您方便，请提供订单号和商品实拍照片，我们可以进一步帮您核实是否属于严重不符情形。",
+    "sources": [
+      {
+        "chunk_id": "CHKF75DBABE369E4FD0",
+        "document_id": "DOCBC466C47900A40BD",
+        "heading_path": "服饰鞋包尺码退货政策>颜色差异",
+        "content": "## 颜色差异\n轻微色差通常不构成质量问题。若颜色与页面主图严重不符，可按照描述不符处理。",
+        "score": 0.8146429061889648,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.5892213582992554,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6485C96C2D1C4047",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>质量问题例外",
+        "content": "## 质量问题例外\n若商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题，即使超过普通退货窗口，也可以进入人工审核。客服应要求用户提供订单号、商品照片、故障视频、外包装照片和物流面单。",
+        "score": 0.5782903432846069,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKA007B0B51A4F41BC",
+        "document_id": "DOCF0D6696E86004C42",
+        "heading_path": "美妆个护与卫生类商品政策>过敏反馈",
+        "content": "## 过敏反馈\n用户反馈过敏或不适时，客服不能直接判断产品有质量问题，应建议停止使用，并收集批次号、照片、使用时间和症状描述，必要时升级人工审核。",
+        "score": 0.565134584903717,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK8CCEDD70D5474018",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策>质检标准",
+        "content": "## 质检标准\n质检需要检查商品是否使用、是否损坏、配件是否齐全、包装是否完整。影响二次销售的商品可能扣除折损费或拒绝退款。",
+        "score": 0.5526411533355713,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "美妆个护商品拆封后能无理由退货吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "美妆",
+      "拆封",
+      "不支持无理由退货"
+    ],
+    "answer": "您好，关于美妆个护商品拆封后的退货问题：美妆、护肤、贴身护理等卫生类商品一旦拆封，通常不支持无理由退货；如商品未拆封且在退货窗口内，可按普通退货流程处理。此类商品因涉及个人卫生，属于无理由退货的例外情形，请您理解。如您有具体订单或商品情况，我可以帮您进一步确认。",
+    "sources": [
+      {
+        "chunk_id": "CHKF23C330AD1714D9F",
+        "document_id": "DOCF0D6696E86004C42",
+        "heading_path": "美妆个护与卫生类商品政策>拆封限制",
+        "content": "## 拆封限制\n美妆、护肤、贴身护理、耳机耳塞类卫生商品一旦拆封，通常不支持无理由退货。若商品未拆封且在退货窗口内，可以按普通退货处理。",
+        "score": 0.8279516696929932,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3E2FE918B7614408",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.7490131258964539,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE85CB71EB476449C",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.7490131258964539,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK4112B0F94446421F",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.7490131258964539,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE8F0AAA165414497",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>外包装轻微损伤",
+        "content": "## 外包装轻微损伤\n如果只是外包装轻微压痕，商品本体功能和外观正常，通常不支持全额退款。客服可根据用户体验提供小额优惠券或安抚补偿。",
+        "score": 0.6599153876304626,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "用户反馈过敏时客服能直接判定质量问题吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "过敏",
+      "不能直接判断",
+      "批次号"
+    ],
+    "answer": "不能直接判定为质量问题。用户反馈过敏或不适时，客服应建议立即停止使用，并收集批次号、照片、使用时间和症状描述，必要时升级人工审核。不要自行认定产品存在质量问题或承诺退换赔付。",
+    "sources": [
+      {
+        "chunk_id": "CHKA007B0B51A4F41BC",
+        "document_id": "DOCF0D6696E86004C42",
+        "heading_path": "美妆个护与卫生类商品政策>过敏反馈",
+        "content": "## 过敏反馈\n用户反馈过敏或不适时，客服不能直接判断产品有质量问题，应建议停止使用，并收集批次号、照片、使用时间和症状描述，必要时升级人工审核。",
+        "score": 0.9018743634223938,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6485C96C2D1C4047",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>质量问题例外",
+        "content": "## 质量问题例外\n若商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题，即使超过普通退货窗口，也可以进入人工审核。客服应要求用户提供订单号、商品照片、故障视频、外包装照片和物流面单。",
+        "score": 0.7043188810348511,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK645BA701C7D14AC0",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>质量问题话术",
+        "content": "## 质量问题话术\n很抱歉给您带来不便。为了更快处理，请您提供商品问题照片或视频、外包装照片和订单号。收到证据后，我们会为您判断是否可以换货、补发或退款。",
+        "score": 0.667021632194519,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.6518114805221558,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD53E979E9CEF495E",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>证据要求",
+        "content": "## 证据要求\n日本和韩国用户申请质量问题售后时，需要提供商品照片、包装照片、订单号和问题描述。电子产品故障建议补充短视频，减少误判。",
+        "score": 0.6418530344963074,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "收到临期或过期商品应该怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "临期",
+      "过期",
+      "库存批次"
+    ],
+    "answer": "您好，很抱歉您收到临期或过期商品。根据平台政策，此类情况我们会优先为您安排退款或补发，并同步记录库存批次问题以便核查改进。\n\n请您提供订单号及商品批次/保质期照片，我们核实后尽快为您处理。感谢您的理解与配合。",
+    "sources": [
+      {
+        "chunk_id": "CHK9821B56AF9E04601",
+        "document_id": "DOCF0D6696E86004C42",
+        "heading_path": "美妆个护与卫生类商品政策>保质期问题",
+        "content": "## 保质期问题\n若用户收到临期或过期商品，平台应优先退款或补发，并记录库存批次问题。",
+        "score": 0.7596558332443237,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3E2FE918B7614408",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.5958582162857056,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE85CB71EB476449C",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.5958582162857056,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK4112B0F94446421F",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.5958582162857056,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDF0B1B3E392C4DF2",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策>易耗品和易腐品",
+        "content": "## 易耗品和易腐品\n食品、鲜花、一次性耗材等易耗或易腐商品，不适用普通退货规则。运输破损或发错货仍可申请补偿。",
+        "score": 0.5895230770111084,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "定制商品是否支持无理由退货？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "定制商品",
+      "不支持",
+      "无理由退货"
+    ],
+    "answer": "您好，定制商品（如刻字、定制尺寸、个性化图案、按您要求生产的商品）通常不支持无理由退货。若商品存在质量问题，或定制内容与您提交的信息不一致，可以申请售后处理。感谢您的理解。",
+    "sources": [
+      {
+        "chunk_id": "CHK0E580380291B48D1",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策>定制商品",
+        "content": "## 定制商品\n刻字、定制尺寸、个性化图案、按用户要求生产的商品，通常不支持无理由退货。若商品存在质量问题或定制内容与用户提交信息不一致，可以申请售后。",
+        "score": 0.7952834367752075,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3E2FE918B7614408",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.7871453762054443,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE85CB71EB476449C",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.7871453762054443,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK4112B0F94446421F",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.7871453762054443,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK8D3099F59EEE4E20",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策",
+        "content": "# 定制商品与特殊品类售后政策",
+        "score": 0.761040210723877,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "数字礼品卡激活后可以退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "数字内容",
+      "激活",
+      "不可退款"
+    ],
+    "answer": "您好，数字礼品卡属于数字内容，一经发送或激活通常不可退款。若您遇到未发放或发放错误的情况，可提供订单信息，我们会为您核查后处理。",
+    "sources": [
+      {
+        "chunk_id": "CHK2C4E5067309440E2",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策>数字内容",
+        "content": "## 数字内容\n电子礼品卡、下载码、数字课程、软件授权等数字内容，一经发送或激活通常不可退款。若未发放或发放错误，应由客服核查后处理。",
+        "score": 0.8028727769851685,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDC09FE115E7D42FE",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>不可叠加",
+        "content": "## 不可叠加\n同一问题通常不能同时提供优惠券、部分退款和补发。客服需要选择最合适的补偿方式，并记录原因。",
+        "score": 0.602375328540802,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE8F0AAA165414497",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>外包装轻微损伤",
+        "content": "## 外包装轻微损伤\n如果只是外包装轻微压痕，商品本体功能和外观正常，通常不支持全额退款。客服可根据用户体验提供小额优惠券或安抚补偿。",
+        "score": 0.6001778244972229,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3E2FE918B7614408",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.5796834826469421,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE85CB71EB476449C",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.5796834826469421,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "特殊品类售后要先核查什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "商品类型",
+      "是否拆封",
+      "是否定制"
+    ],
+    "answer": "特殊品类售后应先核查以下四项，再决定是否进入人工审核：\n\n1. **商品类型**是否属于特殊品类；\n2. **是否拆封**；\n3. **是否激活**；\n4. **是否定制**。\n\n如涉及质量问题（如无法正常使用、功能失效、严重破损、配件缺失、明显发错货），还需请用户提供订单号、商品照片、故障视频、外包装照片和物流面单，再进入人工审核。",
+    "sources": [
+      {
+        "chunk_id": "CHK281ECC247F834A30",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策>审核要求",
+        "content": "## 审核要求\n特殊品类售后要优先核查商品类型、是否拆封、是否激活、是否定制，再决定是否进入人工审核。",
+        "score": 0.8605960011482239,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK8D3099F59EEE4E20",
+        "document_id": "DOCBAA8CE38549E4ABB",
+        "heading_path": "定制商品与特殊品类售后政策",
+        "content": "# 定制商品与特殊品类售后政策",
+        "score": 0.7747153043746948,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6485C96C2D1C4047",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>质量问题例外",
+        "content": "## 质量问题例外\n若商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题，即使超过普通退货窗口，也可以进入人工审核。客服应要求用户提供订单号、商品照片、故障视频、外包装照片和物流面单。",
+        "score": 0.6679360866546631,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3E2FE918B7614408",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.6567829251289368,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE85CB71EB476449C",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.6567829251289368,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "信用卡退款通常多久到账？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "信用卡",
+      "3到10个工作日",
+      "到账"
+    ],
+    "answer": "您好，信用卡退款通常在平台发起后 **3到10个工作日** 到账。实际到账时间取决于支付渠道和发卡银行的处理速度，部分银行可能稍慢一些，我们无法承诺具体到账日期。如超过上述时间仍未到账，建议您联系发卡银行查询，或提供订单信息，我们帮您核实退款状态。",
+    "sources": [
+      {
+        "chunk_id": "CHKBD04B3E554584D50",
+        "document_id": "DOC50321BD3E7A64BBA",
+        "heading_path": "支付方式与退款到账政策>信用卡退款",
+        "content": "## 信用卡退款\n信用卡退款通常在平台发起后3到10个工作日到账。部分发卡银行处理较慢，可能需要更长时间。客服不得承诺具体到账日期。",
+        "score": 0.8319542407989502,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK8F59713D7B3946BB",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>退款到账话术",
+        "content": "## 退款到账话术\n退款发起后，到账时间取决于支付渠道和银行处理速度。信用卡通常需要3到10个工作日，PayPal通常需要1到5个工作日。",
+        "score": 0.8108981847763062,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK7A39D1DD1D364749",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.791313111782074,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC05D9C77CF4248F3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.791313111782074,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6489D7D3631F4320",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.791313111782074,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "PayPal退款一般多久到账？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "PayPal",
+      "1到5个工作日",
+      "退款"
+    ],
+    "answer": "您好，PayPal退款一般在**1到5个工作日**内到账。具体时间会受支付方式影响：使用PayPal余额通常更快，绑定银行卡则可能受银行处理速度影响。实际到账时间以支付渠道和银行为准，我们无法承诺精确到账日期，请您留意账户变动。",
+    "sources": [
+      {
+        "chunk_id": "CHK7FB8825BCC9A40E1",
+        "document_id": "DOC50321BD3E7A64BBA",
+        "heading_path": "支付方式与退款到账政策>PayPal退款",
+        "content": "## PayPal退款\nPayPal退款通常在1到5个工作日内完成。若用户使用PayPal余额支付，到账通常更快；若绑定银行卡，到账可能受银行影响。",
+        "score": 0.8941607475280762,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK8F59713D7B3946BB",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>退款到账话术",
+        "content": "## 退款到账话术\n退款发起后，到账时间取决于支付渠道和银行处理速度。信用卡通常需要3到10个工作日，PayPal通常需要1到5个工作日。",
+        "score": 0.8179728984832764,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK7A39D1DD1D364749",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7436111569404602,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC05D9C77CF4248F3",
+        "document_id": "DOCC74447C0695C46DF",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7436111569404602,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6489D7D3631F4320",
+        "document_id": "DOC50DEA277B910460D",
+        "heading_path": "欧盟消费者退货与退款政策>退款时效",
+        "content": "## 退款时效\n退货包裹完成仓库签收并质检通过后，平台通常在5到10个工作日内发起退款。实际到账时间取决于支付渠道和发卡银行，客服不得承诺精确到账日期。",
+        "score": 0.7436111569404602,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "本地支付超过15个工作日未到账怎么办？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "15个工作日",
+      "支付流水",
+      "创建工单"
+    ],
+    "answer": "您好，关于本地支付退款超过15个工作日仍未到账的情况，请您提供该笔支付的**支付流水凭证**，我们会为您创建工单并进一步核实处理。\n\n到账时间会受支付渠道和银行处理速度影响，感谢您的耐心等待。",
+    "sources": [
+      {
+        "chunk_id": "CHK92CB7D415CD94193",
+        "document_id": "DOC50321BD3E7A64BBA",
+        "heading_path": "支付方式与退款到账政策>本地支付",
+        "content": "## 本地支付\n部分国家本地支付方式退款周期为5到15个工作日。超过15个工作日仍未到账时，客服需要引导用户提供支付流水并创建工单。",
+        "score": 0.7510608434677124,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK8F59713D7B3946BB",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>退款到账话术",
+        "content": "## 退款到账话术\n退款发起后，到账时间取决于支付渠道和银行处理速度。信用卡通常需要3到10个工作日，PayPal通常需要1到5个工作日。",
+        "score": 0.6131778955459595,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK143B7A2973D74633",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>清关延迟",
+        "content": "## 清关延迟\n目的国海关查验导致的清关延迟不属于平台直接责任。客服应说明清关可能需要额外时间，并建议用户关注物流更新。",
+        "score": 0.6060213446617126,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD028A5B3EB414B9E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>标准物流未更新",
+        "content": "## 标准物流未更新\n标准物流包裹超过10个自然日没有轨迹更新，可以发起物流核查。核查期间客服应告知用户预计等待时间，不应立即承诺退款。",
+        "score": 0.6040709018707275,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5C23D3A19A584D7E",
+        "document_id": "DOCCA80FB1A44E04DDA",
+        "heading_path": "物流延迟与轨迹异常处理政策>经济物流未更新",
+        "content": "## 经济物流未更新\n经济物流包裹运输周期更长，超过15个自然日没有轨迹更新才进入异常处理。若目的国旺季拥堵或海关查验，客服应优先解释原因并持续跟进。",
+        "score": 0.5828598737716675,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "哪些情况可以协商部分退款？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "轻微瑕疵",
+      "配件缺失",
+      "部分退款"
+    ],
+    "answer": "您好，可以协商部分退款的常见情况包括：\n\n1. 商品存在轻微瑕疵；\n2. 配件缺失，但不影响主体使用，且您愿意保留商品；\n3. 物流延迟，但您仍愿意保留商品。\n\n需要说明的是，部分退款金额需符合平台规定的补偿上限。如涉及证据不足，客服需先请您补充材料后再进一步处理。",
+    "sources": [
+      {
+        "chunk_id": "CHK861FC4465F6749BC",
+        "document_id": "DOC50321BD3E7A64BBA",
+        "heading_path": "支付方式与退款到账政策>部分退款",
+        "content": "## 部分退款\n轻微瑕疵、配件缺失但不影响主体使用、物流延迟但用户仍愿意保留商品，可以协商部分退款。部分退款需要符合平台补偿上限。",
+        "score": 0.8289522528648376,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK912D43C9EC4D4F0E",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>部分退款补偿",
+        "content": "## 部分退款补偿\n商品轻微瑕疵、配件缺失但用户愿意保留商品、物流延迟造成体验损失时，可以协商部分退款。部分退款金额不得超过平台规定上限。",
+        "score": 0.7924461364746094,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD6DA09FC8571469C",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>证据不足处理",
+        "content": "## 证据不足处理\n证据不足时，客服不能直接承诺退款，应要求用户补充材料。若用户拒绝补充且订单高风险，需要人工审核。",
+        "score": 0.6847344040870667,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE8F0AAA165414497",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>外包装轻微损伤",
+        "content": "## 外包装轻微损伤\n如果只是外包装轻微压痕，商品本体功能和外观正常，通常不支持全额退款。客服可根据用户体验提供小额优惠券或安抚补偿。",
+        "score": 0.6779196262359619,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK3E2FE918B7614408",
+        "document_id": "DOC2E0E7288F8CA4EEB",
+        "heading_path": "欧盟消费者退货与退款政策>例外商品",
+        "content": "## 例外商品\n定制商品、贴身卫生用品、已拆封个人护理用品、数字内容、易腐商品不适用无理由退货。客服在回复中需要说明例外原因，避免直接承诺退货。",
+        "score": 0.6721839904785156,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "信用卡拒付后客服还能重复承诺退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "信用卡拒付",
+      "不能重复承诺退款",
+      "争议工单"
+    ],
+    "answer": "不能。用户已发起信用卡拒付后，客服不能重复承诺退款；该订单应升级为支付争议工单，由专员统一处理证据提交和争议响应。",
+    "sources": [
+      {
+        "chunk_id": "CHK687B68398511477A",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>信用卡拒付",
+        "content": "## 信用卡拒付\n用户已经发起信用卡拒付后，客服不能重复承诺退款。订单需要升级为支付争议工单，由专员统一处理证据提交和争议响应。",
+        "score": 0.8219980001449585,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD6DA09FC8571469C",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>证据不足处理",
+        "content": "## 证据不足处理\n证据不足时，客服不能直接承诺退款，应要求用户补充材料。若用户拒绝补充且订单高风险，需要人工审核。",
+        "score": 0.726211428642273,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKB4813BAFC23849F8",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策",
+        "content": "# 拒付争议与支付风控政策",
+        "score": 0.6533488035202026,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK43333BC2BDEF4D1D",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>PayPal争议",
+        "content": "## PayPal争议\nPayPal争议开启后，客服应避免在普通聊天中承诺额外退款。需要引导用户在争议中心查看进度，同时内部创建争议处理记录。",
+        "score": 0.6441325545310974,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKBD04B3E554584D50",
+        "document_id": "DOC50321BD3E7A64BBA",
+        "heading_path": "支付方式与退款到账政策>信用卡退款",
+        "content": "## 信用卡退款\n信用卡退款通常在平台发起后3到10个工作日到账。部分发卡银行处理较慢，可能需要更长时间。客服不得承诺具体到账日期。",
+        "score": 0.6433594822883606,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "PayPal争议开启后普通客服应该怎么处理？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "PayPal争议",
+      "争议中心"
+    ],
+    "answer": "PayPal争议开启后，普通客服建议按以下方式处理：\n\n1. **避免在普通聊天中承诺额外退款**，也不要重复承诺退款。\n2. **引导用户到PayPal争议中心查看进度**，说明后续以争议中心状态为准。\n3. **内部创建争议处理记录**，并升级为支付争议工单，由专员统一处理证据提交和争议响应。\n4. 沟通时保持措辞谨慎；如涉及商品状态或证据，先确认后再给出处理建议，证据不足时请用户补充材料。\n\n以上基于当前知识库；如需确认具体升级路径或时限，建议进一步核实内部争议工单流程。",
+    "sources": [
+      {
+        "chunk_id": "CHK43333BC2BDEF4D1D",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>PayPal争议",
+        "content": "## PayPal争议\nPayPal争议开启后，客服应避免在普通聊天中承诺额外退款。需要引导用户在争议中心查看进度，同时内部创建争议处理记录。",
+        "score": 0.8293445110321045,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKEB2600C65014424D",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>处理建议",
+        "content": "## 处理建议\n客服需要保持措辞谨慎，先确认商品状态和证据，再给出退款、换货、补发或人工审核建议。",
+        "score": 0.6057304739952087,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD6DA09FC8571469C",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>证据不足处理",
+        "content": "## 证据不足处理\n证据不足时，客服不能直接承诺退款，应要求用户补充材料。若用户拒绝补充且订单高风险，需要人工审核。",
+        "score": 0.5952197313308716,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK687B68398511477A",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>信用卡拒付",
+        "content": "## 信用卡拒付\n用户已经发起信用卡拒付后，客服不能重复承诺退款。订单需要升级为支付争议工单，由专员统一处理证据提交和争议响应。",
+        "score": 0.5913357138633728,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKADEB7AEEC7B647B5",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>优先级定义",
+        "content": "## 优先级定义\n普通咨询为low，订单查询和一般售后为medium，高金额退款、物流丢失、重复投诉、VIP用户、社媒公开投诉为high。疑似欺诈、支付争议、批量投诉为urgent。",
+        "score": 0.5859705209732056,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "为什么同一订单不能同时平台退款和支付争议赔付？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "同一订单",
+      "支付渠道争议",
+      "重复赔付"
+    ],
+    "answer": "同一订单不能同时走平台退款和支付渠道争议赔付，主要是为了避免**重复赔付**。系统需要核查订单的退款状态、争议状态和工单状态，确保同一笔订单不会被重复退款或赔付。\n\n如果用户已经发起支付争议（如信用卡拒付或 PayPal 争议），建议引导用户在争议中心查看进度，同时内部创建争议处理记录，由专员统一处理，避免在普通聊天中额外承诺退款。",
+    "sources": [
+      {
+        "chunk_id": "CHKBBFCEB599EDB4564",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>重复赔付风险",
+        "content": "## 重复赔付风险\n同一订单不能同时走平台退款和支付渠道争议赔付。系统需要检查订单退款状态、争议状态和工单状态，避免重复赔付。",
+        "score": 0.873023271560669,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDC09FE115E7D42FE",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>不可叠加",
+        "content": "## 不可叠加\n同一问题通常不能同时提供优惠券、部分退款和补发。客服需要选择最合适的补偿方式，并记录原因。",
+        "score": 0.7214620113372803,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK43333BC2BDEF4D1D",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>PayPal争议",
+        "content": "## PayPal争议\nPayPal争议开启后，客服应避免在普通聊天中承诺额外退款。需要引导用户在争议中心查看进度，同时内部创建争议处理记录。",
+        "score": 0.6751438975334167,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKB4813BAFC23849F8",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策",
+        "content": "# 拒付争议与支付风控政策",
+        "score": 0.6606485247612,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK687B68398511477A",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>信用卡拒付",
+        "content": "## 信用卡拒付\n用户已经发起信用卡拒付后，客服不能重复承诺退款。订单需要升级为支付争议工单，由专员统一处理证据提交和争议响应。",
+        "score": 0.6536197662353516,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "支付争议需要准备哪些证据材料？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "物流签收证明",
+      "沟通记录",
+      "商品页面快照"
+    ],
+    "answer": "支付争议需要准备以下证据材料：物流签收证明、沟通记录、商品页面快照、退款记录，以及用户提交的证据。建议同时保留订单号等基础信息，便于核查。",
+    "sources": [
+      {
+        "chunk_id": "CHKE958F4ED316E4147",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>证据材料",
+        "content": "## 证据材料\n支付争议需要准备物流签收证明、沟通记录、商品页面快照、退款记录和用户提交证据。",
+        "score": 0.7718942165374756,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK1D10EBC075B64B69",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范",
+        "content": "# 售后证据收集规范",
+        "score": 0.5535701513290405,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.552872896194458,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK83B61F8066874E8B",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>基础证据",
+        "content": "## 基础证据\n所有售后请求都应尽量收集订单号、商品照片、问题描述和物流面单。没有订单号时，客服需要先引导用户提供订单号或邮箱。",
+        "score": 0.5356897115707397,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKB4813BAFC23849F8",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策",
+        "content": "# 拒付争议与支付风控政策",
+        "score": 0.5339808464050293,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "high优先级工单多久首次响应？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "high",
+      "4小时",
+      "首次响应"
+    ],
+    "answer": "High 优先级工单需要在 **4 小时内**首次响应。",
+    "sources": [
+      {
+        "chunk_id": "CHK63D114DEEC8A4963",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>首次响应时间",
+        "content": "## 首次响应时间\nlow工单需要在24小时内首次响应，medium需要在12小时内首次响应，high需要在4小时内首次响应，urgent需要在1小时内响应并升级主管。",
+        "score": 0.8553222417831421,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD2D808BB8ED9477C",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策",
+        "content": "# 工单优先级与SLA政策",
+        "score": 0.7129911184310913,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKADEB7AEEC7B647B5",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>优先级定义",
+        "content": "## 优先级定义\n普通咨询为low，订单查询和一般售后为medium，高金额退款、物流丢失、重复投诉、VIP用户、社媒公开投诉为high。疑似欺诈、支付争议、批量投诉为urgent。",
+        "score": 0.7021687030792236,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK554307519B154DD5",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>社媒公开投诉",
+        "content": "## 社媒公开投诉\n用户在社交媒体公开投诉时，客服需要创建high优先级工单，记录投诉链接、订单号、用户诉求和当前处理状态。",
+        "score": 0.6371563076972961,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK22BBA82A70B74B84",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>VIP用户",
+        "content": "## VIP用户\nVIP用户的售后请求应优先处理。普通售后可以提升为high优先级工单，但仍需遵守退款和证据规则。",
+        "score": 0.5956083536148071,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "urgent工单多久响应并升级主管？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "urgent",
+      "1小时",
+      "升级主管"
+    ],
+    "answer": "根据知识库：urgent 工单需在 **1小时内首次响应，并升级主管**。  \n如您指的是具体某一工单，请提供工单号，我可进一步协助确认。",
+    "sources": [
+      {
+        "chunk_id": "CHK63D114DEEC8A4963",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>首次响应时间",
+        "content": "## 首次响应时间\nlow工单需要在24小时内首次响应，medium需要在12小时内首次响应，high需要在4小时内首次响应，urgent需要在1小时内响应并升级主管。",
+        "score": 0.8315779566764832,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK200675E49DDB45F3",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>主管升级",
+        "content": "## 主管升级\n涉及品牌声誉、高金额订单、媒体传播风险或多次升级失败的投诉，需要主管介入。",
+        "score": 0.6994367837905884,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD2D808BB8ED9477C",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策",
+        "content": "# 工单优先级与SLA政策",
+        "score": 0.6262397766113281,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKADEB7AEEC7B647B5",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>优先级定义",
+        "content": "## 优先级定义\n普通咨询为low，订单查询和一般售后为medium，高金额退款、物流丢失、重复投诉、VIP用户、社媒公开投诉为high。疑似欺诈、支付争议、批量投诉为urgent。",
+        "score": 0.6129409074783325,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK554307519B154DD5",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>社媒公开投诉",
+        "content": "## 社媒公开投诉\n用户在社交媒体公开投诉时，客服需要创建high优先级工单，记录投诉链接、订单号、用户诉求和当前处理状态。",
+        "score": 0.5942193865776062,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "重复提交同一订单售后工单应该创建新工单吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "重复提交",
+      "不应创建新工单",
+      "复用原工单"
+    ],
+    "answer": "不需要创建新工单。同一用户、同一订单、同一售后类型在未关闭状态下重复提交时，应复用原工单并追加操作日志。",
+    "sources": [
+      {
+        "chunk_id": "CHKA51C09A9108A4239",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>工单去重",
+        "content": "## 工单去重\n同一用户、同一订单、同一售后类型在未关闭状态下重复提交时，不应创建新工单，应复用原工单并追加操作日志。",
+        "score": 0.8724150657653809,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC94A54DE806748C2",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>高风险处理",
+        "content": "## 高风险处理\n高金额订单、重复丢件地址、同一用户多次破损索赔，需要升级人工审核并记录风险原因。",
+        "score": 0.6492002010345459,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKBBFCEB599EDB4564",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>重复赔付风险",
+        "content": "## 重复赔付风险\n同一订单不能同时走平台退款和支付渠道争议赔付。系统需要检查订单退款状态、争议状态和工单状态，避免重复赔付。",
+        "score": 0.6444457769393921,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKCCC131D3323D4C34",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策>退款触发",
+        "content": "## 退款触发\n只有仓库签收并质检通过后，系统才应发起退款。若商品与退货申请不一致，需要创建异常工单。",
+        "score": 0.6382147073745728,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDC09FE115E7D42FE",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>不可叠加",
+        "content": "## 不可叠加\n同一问题通常不能同时提供优惠券、部分退款和补发。客服需要选择最合适的补偿方式，并记录原因。",
+        "score": 0.6342944502830505,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "哪些条件会触发人工审核？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "300美元",
+      "证据不完整",
+      "人工审核"
+    ],
+    "answer": "以下情况会触发人工审核：\n\n- 订单金额超过 300 美元\n- 证据不完整但用户要求退款\n- 物流商未确认丢失\n- 高频退款用户\n- 地址风险\n- 支付争议\n- 客服无法判断责任归属\n- 商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题（即使超过普通退货窗口，也可进入人工审核）\n\n如命中上述情况，客服不会直接承诺退款或补发，会说明需要人工审核并创建或复用工单跟进。",
+    "sources": [
+      {
+        "chunk_id": "CHKC96B5F1563E54B50",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>触发条件",
+        "content": "## 触发条件\n订单金额超过300美元、证据不完整但用户要求退款、物流商未确认丢失、高频退款用户、地址风险、支付争议、客服无法判断责任归属时，需要人工审核。",
+        "score": 0.7986605167388916,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK00B803957AE14396",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>人工审核话术",
+        "content": "## 人工审核话术\n由于该订单涉及高金额、证据不足或物流异常，我们需要提交人工审核。审核完成后客服会通过工单继续跟进。",
+        "score": 0.7715891003608704,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK84D8F88B19BF46CD",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP",
+        "content": "# 人工审核与高风险售后SOP",
+        "score": 0.6875089406967163,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6485C96C2D1C4047",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>质量问题例外",
+        "content": "## 质量问题例外\n若商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题，即使超过普通退货窗口，也可以进入人工审核。客服应要求用户提供订单号、商品照片、故障视频、外包装照片和物流面单。",
+        "score": 0.687437891960144,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE0D76B045B444511",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>Agent策略",
+        "content": "## Agent策略\nAgent在命中高风险条件时，不应直接承诺退款或补发，应说明需要人工审核，并创建或复用工单。",
+        "score": 0.6690112352371216,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "人工审核材料包括哪些内容？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "订单号",
+      "系统规则判断",
+      "历史工单记录"
+    ],
+    "answer": "人工审核材料包括：订单号、用户诉求、商品信息、金额、物流状态、证据链接、系统规则判断、客服建议方案和历史工单记录。",
+    "sources": [
+      {
+        "chunk_id": "CHK0EB288D6F6314523",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>审核材料",
+        "content": "## 审核材料\n审核材料包括订单号、用户诉求、商品信息、金额、物流状态、证据链接、系统规则判断、客服建议方案和历史工单记录。",
+        "score": 0.7242568731307983,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK00B803957AE14396",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>人工审核话术",
+        "content": "## 人工审核话术\n由于该订单涉及高金额、证据不足或物流异常，我们需要提交人工审核。审核完成后客服会通过工单继续跟进。",
+        "score": 0.6321824193000793,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK84D8F88B19BF46CD",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP",
+        "content": "# 人工审核与高风险售后SOP",
+        "score": 0.5888936519622803,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC96B5F1563E54B50",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>触发条件",
+        "content": "## 触发条件\n订单金额超过300美元、证据不完整但用户要求退款、物流商未确认丢失、高频退款用户、地址风险、支付争议、客服无法判断责任归属时，需要人工审核。",
+        "score": 0.5547603368759155,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK2201A785D74D4E50",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>审核结论",
+        "content": "## 审核结论\n审核结论可以是同意退款、同意补发、要求补充证据、拒绝售后、升级主管或转支付争议专员。",
+        "score": 0.5394711494445801,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "Agent命中高风险条件时应该直接退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "高风险",
+      "不应直接承诺",
+      "复用工单"
+    ],
+    "answer": "不应直接退款。命中高风险条件时，Agent 不应直接承诺退款或补发，而应说明需要人工审核，并创建或复用工单。常见高风险情形包括：订单金额超过 300 美元、证据不完整但用户要求退款、物流商未确认丢失、高频退款用户、地址风险、支付争议、客服无法判断责任归属等。同时需注意避免重复赔付，同一订单不能同时走平台退款和支付渠道争议赔付。",
+    "sources": [
+      {
+        "chunk_id": "CHKE0D76B045B444511",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>Agent策略",
+        "content": "## Agent策略\nAgent在命中高风险条件时，不应直接承诺退款或补发，应说明需要人工审核，并创建或复用工单。",
+        "score": 0.8286720514297485,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC96B5F1563E54B50",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>触发条件",
+        "content": "## 触发条件\n订单金额超过300美元、证据不完整但用户要求退款、物流商未确认丢失、高频退款用户、地址风险、支付争议、客服无法判断责任归属时，需要人工审核。",
+        "score": 0.6971215605735779,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKC94A54DE806748C2",
+        "document_id": "DOCF9EC8E51CF714EA2",
+        "heading_path": "包裹丢失破损补偿政策>高风险处理",
+        "content": "## 高风险处理\n高金额订单、重复丢件地址、同一用户多次破损索赔，需要升级人工审核并记录风险原因。",
+        "score": 0.6656198501586914,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKBBFCEB599EDB4564",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>重复赔付风险",
+        "content": "## 重复赔付风险\n同一订单不能同时走平台退款和支付渠道争议赔付。系统需要检查订单退款状态、争议状态和工单状态，避免重复赔付。",
+        "score": 0.6526010036468506,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK84D8F88B19BF46CD",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP",
+        "content": "# 人工审核与高风险售后SOP",
+        "score": 0.6308708190917969,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "物流延迟客服话术应该包含什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "物流核查",
+      "补发或退款"
+    ],
+    "answer": "根据知识库中的“物流延迟话术”，客服回复应包含以下要点：\n\n1. **确认延迟**：我们已经看到您的包裹物流存在延迟。\n2. **发起核查**：会为您发起物流核查。\n3. **引导关注**：核查期间请您继续关注轨迹更新。\n4. **说明后续方案**：如确认包裹丢失，我们会根据政策为您提供补发或退款方案。\n\n参考话术：\n> 我们已经看到您的包裹物流存在延迟，会为您发起物流核查。核查期间请您继续关注轨迹更新，如确认包裹丢失，我们会根据政策为您提供补发或退款方案。\n\n补充：如延迟涉及目的国海关查验，可说明清关可能需要额外时间，并建议用户关注物流更新；该情形不属于平台直接责任。",
+    "sources": [
+      {
+        "chunk_id": "CHK50B1EF1C1CE84E2A",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>物流延迟话术",
+        "content": "## 物流延迟话术\n我们已经看到您的包裹物流存在延迟，会为您发起物流核查。核查期间请您继续关注轨迹更新，如确认包裹丢失，我们会根据政策为您提供补发或退款方案。",
+        "score": 0.7647790908813477,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD2071734E7FD453C",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板",
+        "content": "# 客服标准话术模板",
+        "score": 0.6974032521247864,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK143B7A2973D74633",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>清关延迟",
+        "content": "## 清关延迟\n目的国海关查验导致的清关延迟不属于平台直接责任。客服应说明清关可能需要额外时间，并建议用户关注物流更新。",
+        "score": 0.6349384188652039,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK00B803957AE14396",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>人工审核话术",
+        "content": "## 人工审核话术\n由于该订单涉及高金额、证据不足或物流异常，我们需要提交人工审核。审核完成后客服会通过工单继续跟进。",
+        "score": 0.6051459908485413,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK645BA701C7D14AC0",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>质量问题话术",
+        "content": "## 质量问题话术\n很抱歉给您带来不便。为了更快处理，请您提供商品问题照片或视频、外包装照片和订单号。收到证据后，我们会为您判断是否可以换货、补发或退款。",
+        "score": 0.6050712466239929,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "质量问题话术应该引导用户提供什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "照片或视频",
+      "外包装照片",
+      "订单号"
+    ],
+    "answer": "质量问题话术应引导用户提供：商品问题照片或视频、外包装照片和订单号。收到证据后，我们会判断是否可以换货、补发或退款。",
+    "sources": [
+      {
+        "chunk_id": "CHK645BA701C7D14AC0",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>质量问题话术",
+        "content": "## 质量问题话术\n很抱歉给您带来不便。为了更快处理，请您提供商品问题照片或视频、外包装照片和订单号。收到证据后，我们会为您判断是否可以换货、补发或退款。",
+        "score": 0.7218432426452637,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD2071734E7FD453C",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板",
+        "content": "# 客服标准话术模板",
+        "score": 0.6798235774040222,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF1477BE85393428A",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>证据要求",
+        "content": "## 证据要求\n用户需要提供订单号、故障视频、充电或连接过程视频、商品序列号或包装照片。只有文字描述时，客服应先引导补充证据。",
+        "score": 0.6108971834182739,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK00B803957AE14396",
+        "document_id": "DOCD848D59937FA4397",
+        "heading_path": "客服标准话术模板>人工审核话术",
+        "content": "## 人工审核话术\n由于该订单涉及高金额、证据不足或物流异常，我们需要提交人工审核。审核完成后客服会通过工单继续跟进。",
+        "score": 0.6070328950881958,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD53E979E9CEF495E",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>证据要求",
+        "content": "## 证据要求\n日本和韩国用户申请质量问题售后时，需要提供商品照片、包装照片、订单号和问题描述。电子产品故障建议补充短视频，减少误判。",
+        "score": 0.6043035984039307,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "售后基础证据包括什么？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "订单号",
+      "商品照片",
+      "物流面单"
+    ],
+    "answer": "售后基础证据通常包括：**订单号、商品照片、问题描述和物流面单**。如果没有订单号，需要先引导用户提供订单号或邮箱。若涉及质量问题，还需按品类补充照片或视频证明。",
+    "sources": [
+      {
+        "chunk_id": "CHK1D10EBC075B64B69",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范",
+        "content": "# 售后证据收集规范",
+        "score": 0.7920286059379578,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK83B61F8066874E8B",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>基础证据",
+        "content": "## 基础证据\n所有售后请求都应尽量收集订单号、商品照片、问题描述和物流面单。没有订单号时，客服需要先引导用户提供订单号或邮箱。",
+        "score": 0.7572996616363525,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF1477BE85393428A",
+        "document_id": "DOC21BB76FC33DE4875",
+        "heading_path": "电子产品质量售后政策>证据要求",
+        "content": "## 证据要求\n用户需要提供订单号、故障视频、充电或连接过程视频、商品序列号或包装照片。只有文字描述时，客服应先引导补充证据。",
+        "score": 0.6646613478660583,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD53E979E9CEF495E",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>证据要求",
+        "content": "## 证据要求\n日本和韩国用户申请质量问题售后时，需要提供商品照片、包装照片、订单号和问题描述。电子产品故障建议补充短视频，减少误判。",
+        "score": 0.6543172597885132,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE91FC8DA602942C3",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>质量问题证据",
+        "content": "## 质量问题证据\n质量问题需要照片或视频证明。电子产品建议提供故障视频，服饰尺码问题需要测量照片，破损问题需要商品和外包装照片。",
+        "score": 0.6449517011642456,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "证据不足时客服能直接承诺退款吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "证据不足",
+      "不能直接承诺退款",
+      "补充材料"
+    ],
+    "answer": "不能。证据不足时，客服不能直接承诺退款，应先请用户补充材料；如用户拒绝补充且订单风险较高，需转人工审核。回复时请保持措辞谨慎，可表达歉意和处理意愿，但不要承诺超出政策的退款或补偿。",
+    "sources": [
+      {
+        "chunk_id": "CHKD6DA09FC8571469C",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>证据不足处理",
+        "content": "## 证据不足处理\n证据不足时，客服不能直接承诺退款，应要求用户补充材料。若用户拒绝补充且订单高风险，需要人工审核。",
+        "score": 0.9041097164154053,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKEB2600C65014424D",
+        "document_id": "DOC228CBF2648764D82",
+        "heading_path": "日本韩国售后处理政策>处理建议",
+        "content": "## 处理建议\n客服需要保持措辞谨慎，先确认商品状态和证据，再给出退款、换货、补发或人工审核建议。",
+        "score": 0.7221079468727112,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE762FC54E1BF4484",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>回复边界",
+        "content": "## 回复边界\n客服可以表达歉意和处理意愿，但不能在公开渠道承诺超出政策的退款、补偿或赔付。",
+        "score": 0.7005818486213684,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK861FC4465F6749BC",
+        "document_id": "DOC50321BD3E7A64BBA",
+        "heading_path": "支付方式与退款到账政策>部分退款",
+        "content": "## 部分退款\n轻微瑕疵、配件缺失但不影响主体使用、物流延迟但用户仍愿意保留商品，可以协商部分退款。部分退款需要符合平台补偿上限。",
+        "score": 0.6869844198226929,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK43333BC2BDEF4D1D",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>PayPal争议",
+        "content": "## PayPal争议\nPayPal争议开启后，客服应避免在普通聊天中承诺额外退款。需要引导用户在争议中心查看进度，同时内部创建争议处理记录。",
+        "score": 0.6772609949111938,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "退货包裹到仓库后如何关联订单？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "退货单号",
+      "关联原订单",
+      "仓库"
+    ],
+    "answer": "退货包裹到仓后，仓库会扫描退货单号并关联原订单。若无法识别订单，会被标记为异常入库，需客服协助确认。建议您保留退货单号和物流面单信息；如仓库反馈异常，我们会进一步核对订单。",
+    "sources": [
+      {
+        "chunk_id": "CHK7BF042EEB64443DB",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策>退货入库",
+        "content": "## 退货入库\n退货包裹到达仓库后，需要扫描退货单号并关联原订单。若无法识别订单，仓库会标记为异常入库，需要客服协助确认。",
+        "score": 0.7988876104354858,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKCCC131D3323D4C34",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策>退款触发",
+        "content": "## 退款触发\n只有仓库签收并质检通过后，系统才应发起退款。若商品与退货申请不一致，需要创建异常工单。",
+        "score": 0.7067603468894958,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK77FAE343FB4E4F47",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策",
+        "content": "# 退货仓库质检与入库政策",
+        "score": 0.6527396440505981,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5F6158171B414A1C",
+        "document_id": "DOCE1765D906C5F461B",
+        "heading_path": "海关清关与税费处理政策>退回处理",
+        "content": "## 退回处理\n若用户拒绝缴税导致包裹退回，退款需要扣除已产生的运费、税费或仓储费。若平台申报错误导致清关失败，则由平台承担责任。",
+        "score": 0.6119548678398132,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK6485C96C2D1C4047",
+        "document_id": "DOCE7FA877C2A0E43AD",
+        "heading_path": "美国市场退款与退货政策>质量问题例外",
+        "content": "## 质量问题例外\n若商品存在无法正常使用、功能失效、严重破损、配件缺失、明显发错货等质量或履约问题，即使超过普通退货窗口，也可以进入人工审核。客服应要求用户提供订单号、商品照片、故障视频、外包装照片和物流面单。",
+        "score": 0.604785680770874,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "仓库质检通过后才会触发什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "仓库签收",
+      "质检通过",
+      "发起退款"
+    ],
+    "answer": "仓库签收并质检通过后，系统才会触发退款。若商品与退货申请不一致，需创建异常工单处理。",
+    "sources": [
+      {
+        "chunk_id": "CHKCCC131D3323D4C34",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策>退款触发",
+        "content": "## 退款触发\n只有仓库签收并质检通过后，系统才应发起退款。若商品与退货申请不一致，需要创建异常工单。",
+        "score": 0.7359414100646973,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK77FAE343FB4E4F47",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策",
+        "content": "# 退货仓库质检与入库政策",
+        "score": 0.6371829509735107,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK7BF042EEB64443DB",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策>退货入库",
+        "content": "## 退货入库\n退货包裹到达仓库后，需要扫描退货单号并关联原订单。若无法识别订单，仓库会标记为异常入库，需要客服协助确认。",
+        "score": 0.6019550561904907,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK8CCEDD70D5474018",
+        "document_id": "DOCCDC35C51AE3546B1",
+        "heading_path": "退货仓库质检与入库政策>质检标准",
+        "content": "## 质检标准\n质检需要检查商品是否使用、是否损坏、配件是否齐全、包装是否完整。影响二次销售的商品可能扣除折损费或拒绝退款。",
+        "score": 0.6016829609870911,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK5348279855714E8E",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>关闭条件",
+        "content": "## 关闭条件\n退款到账、补发单号生成、换货完成、用户确认问题解决或超过等待时间无回复，可以关闭工单。关闭前需要记录处理结果。",
+        "score": 0.5426570177078247,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "什么情况下可以提供优惠券补偿？",
+    "first_hit_rank": 2,
+    "matched_keywords": [
+      "轻微物流延迟",
+      "优惠券",
+      "安抚补偿"
+    ],
+    "answer": "根据知识库，以下情况可以提供优惠券补偿：\n\n- **轻微物流延迟**\n- **外包装轻微破损**\n- **用户体验不佳，但不构成退款条件**\n\n同时请注意：\n\n- 同一问题通常不能同时提供优惠券、部分退款和补发，需选择最合适的补偿方式并记录原因。\n- 超过30美元的补偿、超过订单金额20%的部分退款、重复补偿用户，需要人工审核。\n\n如您遇到的具体情况不在上述范围内，建议进一步确认后再处理。",
+    "sources": [
+      {
+        "chunk_id": "CHKECC2497D9E0D453A",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策",
+        "content": "# 优惠券与补偿政策",
+        "score": 0.8919904828071594,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF94F641D2D644A21",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>优惠券补偿",
+        "content": "## 优惠券补偿\n轻微物流延迟、外包装轻微破损、用户体验不佳但不构成退款条件时，可以提供优惠券作为安抚补偿。",
+        "score": 0.8225095272064209,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDC09FE115E7D42FE",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>不可叠加",
+        "content": "## 不可叠加\n同一问题通常不能同时提供优惠券、部分退款和补发。客服需要选择最合适的补偿方式，并记录原因。",
+        "score": 0.780009925365448,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKA54F918009254BCD",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>高额补偿审核",
+        "content": "## 高额补偿审核\n超过30美元的补偿、超过订单金额20%的部分退款、重复补偿用户，需要人工审核。",
+        "score": 0.6654622554779053,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK912D43C9EC4D4F0E",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>部分退款补偿",
+        "content": "## 部分退款补偿\n商品轻微瑕疵、配件缺失但用户愿意保留商品、物流延迟造成体验损失时，可以协商部分退款。部分退款金额不得超过平台规定上限。",
+        "score": 0.6420274376869202,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "超过30美元的补偿需要什么？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "30美元",
+      "20%",
+      "人工审核"
+    ],
+    "answer": "超过30美元的补偿需要**人工审核**。此外，超过订单金额20%的部分退款、重复补偿用户，同样需要人工审核。",
+    "sources": [
+      {
+        "chunk_id": "CHKA54F918009254BCD",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>高额补偿审核",
+        "content": "## 高额补偿审核\n超过30美元的补偿、超过订单金额20%的部分退款、重复补偿用户，需要人工审核。",
+        "score": 0.7402704954147339,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKECC2497D9E0D453A",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策",
+        "content": "# 优惠券与补偿政策",
+        "score": 0.5835290551185608,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKF94F641D2D644A21",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>优惠券补偿",
+        "content": "## 优惠券补偿\n轻微物流延迟、外包装轻微破损、用户体验不佳但不构成退款条件时，可以提供优惠券作为安抚补偿。",
+        "score": 0.5421010851860046,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKDC09FE115E7D42FE",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>不可叠加",
+        "content": "## 不可叠加\n同一问题通常不能同时提供优惠券、部分退款和补发。客服需要选择最合适的补偿方式，并记录原因。",
+        "score": 0.5372642874717712,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK912D43C9EC4D4F0E",
+        "document_id": "DOC3B98DC902CB4471A",
+        "heading_path": "优惠券与补偿政策>部分退款补偿",
+        "content": "## 部分退款补偿\n商品轻微瑕疵、配件缺失但用户愿意保留商品、物流延迟造成体验损失时，可以协商部分退款。部分退款金额不得超过平台规定上限。",
+        "score": 0.529363214969635,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "VIP用户售后请求如何设置优先级？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "VIP用户",
+      "优先处理",
+      "high"
+    ],
+    "answer": "VIP用户的售后请求应优先处理：将普通售后提升为 **high 优先级工单**，并按优先级定义将 VIP 用户请求归为 high。同时仍需遵守退款和证据规则，不能因优先级提升而跳过审核要求。",
+    "sources": [
+      {
+        "chunk_id": "CHK22BBA82A70B74B84",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>VIP用户",
+        "content": "## VIP用户\nVIP用户的售后请求应优先处理。普通售后可以提升为high优先级工单，但仍需遵守退款和证据规则。",
+        "score": 0.854253351688385,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKADEB7AEEC7B647B5",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>优先级定义",
+        "content": "## 优先级定义\n普通咨询为low，订单查询和一般售后为medium，高金额退款、物流丢失、重复投诉、VIP用户、社媒公开投诉为high。疑似欺诈、支付争议、批量投诉为urgent。",
+        "score": 0.7507064342498779,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK554307519B154DD5",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>社媒公开投诉",
+        "content": "## 社媒公开投诉\n用户在社交媒体公开投诉时，客服需要创建high优先级工单，记录投诉链接、订单号、用户诉求和当前处理状态。",
+        "score": 0.6611436009407043,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK7DDA60A801614336",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策",
+        "content": "# VIP用户与社媒投诉处理政策",
+        "score": 0.6581729650497437,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK84D8F88B19BF46CD",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP",
+        "content": "# 人工审核与高风险售后SOP",
+        "score": 0.6033681035041809,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "社媒公开投诉应该创建什么优先级工单？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "社交媒体",
+      "公开投诉",
+      "high优先级"
+    ],
+    "answer": "社媒公开投诉应创建 **high 优先级工单**。\n\n创建时需记录：投诉链接、订单号、用户诉求和当前处理状态。若涉及品牌声誉、媒体传播风险等情况，还需按政策升级主管介入。",
+    "sources": [
+      {
+        "chunk_id": "CHK554307519B154DD5",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>社媒公开投诉",
+        "content": "## 社媒公开投诉\n用户在社交媒体公开投诉时，客服需要创建high优先级工单，记录投诉链接、订单号、用户诉求和当前处理状态。",
+        "score": 0.8905283808708191,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKADEB7AEEC7B647B5",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策>优先级定义",
+        "content": "## 优先级定义\n普通咨询为low，订单查询和一般售后为medium，高金额退款、物流丢失、重复投诉、VIP用户、社媒公开投诉为high。疑似欺诈、支付争议、批量投诉为urgent。",
+        "score": 0.7224940061569214,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK7DDA60A801614336",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策",
+        "content": "# VIP用户与社媒投诉处理政策",
+        "score": 0.6655524373054504,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK200675E49DDB45F3",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>主管升级",
+        "content": "## 主管升级\n涉及品牌声誉、高金额订单、媒体传播风险或多次升级失败的投诉，需要主管介入。",
+        "score": 0.6411698460578918,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD2D808BB8ED9477C",
+        "document_id": "DOCB897A99DAFE7411A",
+        "heading_path": "工单优先级与SLA政策",
+        "content": "# 工单优先级与SLA政策",
+        "score": 0.6203710436820984,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  },
+  {
+    "mode": "rag",
+    "question": "公开渠道客服能承诺超出政策的赔付吗？",
+    "first_hit_rank": 1,
+    "matched_keywords": [
+      "公开渠道",
+      "超出政策"
+    ],
+    "answer": "不可以。公开渠道客服可以表达歉意和处理意愿，但不能承诺超出政策的退款、补偿或赔付；如涉及高风险或证据不足情形，应说明需人工审核，并创建或复用工单跟进。",
+    "sources": [
+      {
+        "chunk_id": "CHKE762FC54E1BF4484",
+        "document_id": "DOCC7ADDDC48BC440AE",
+        "heading_path": "VIP用户与社媒投诉处理政策>回复边界",
+        "content": "## 回复边界\n客服可以表达歉意和处理意愿，但不能在公开渠道承诺超出政策的退款、补偿或赔付。",
+        "score": 0.711174726486206,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKE0D76B045B444511",
+        "document_id": "DOC4F16435407A64975",
+        "heading_path": "人工审核与高风险售后SOP>Agent策略",
+        "content": "## Agent策略\nAgent在命中高风险条件时，不应直接承诺退款或补发，应说明需要人工审核，并创建或复用工单。",
+        "score": 0.6595897078514099,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHK43333BC2BDEF4D1D",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>PayPal争议",
+        "content": "## PayPal争议\nPayPal争议开启后，客服应避免在普通聊天中承诺额外退款。需要引导用户在争议中心查看进度，同时内部创建争议处理记录。",
+        "score": 0.6582285761833191,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKBBFCEB599EDB4564",
+        "document_id": "DOC80D2E0DF69CC4E2B",
+        "heading_path": "拒付争议与支付风控政策>重复赔付风险",
+        "content": "## 重复赔付风险\n同一订单不能同时走平台退款和支付渠道争议赔付。系统需要检查订单退款状态、争议状态和工单状态，避免重复赔付。",
+        "score": 0.6555243730545044,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      },
+      {
+        "chunk_id": "CHKD6DA09FC8571469C",
+        "document_id": "DOC52A4FA13BE9D459B",
+        "heading_path": "售后证据收集规范>证据不足处理",
+        "content": "## 证据不足处理\n证据不足时，客服不能直接承诺退款，应要求用户补充材料。若用户拒绝补充且订单高风险，需要人工审核。",
+        "score": 0.6476119160652161,
+        "rerank_score": null,
+        "vector_score": null,
+        "bm25_score": null,
+        "match_type": null
+      }
+    ],
+    "retrieval_mode": "vector"
+  }
+]

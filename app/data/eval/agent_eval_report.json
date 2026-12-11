@@ -1,0 +1,202 @@
+{
+  "total": 20,
+  "counts": {
+    "passed": 14,
+    "mismatch": 5,
+    "request_error": 0,
+    "skipped": 1
+  },
+  "cases": [
+    {
+      "case_number": 1,
+      "messages": [
+        "帮我查一下 ORDER1001"
+      ],
+      "status": "passed",
+      "intent": "order_query",
+      "order_no": "ORDER1001",
+      "memory_used": false
+    },
+    {
+      "case_number": 2,
+      "messages": [
+        "查一下 ORDER1007",
+        "那它还能退款吗？"
+      ],
+      "status": "passed",
+      "intent": "aftersales_check",
+      "order_no": "ORDER1007",
+      "memory_used": true
+    },
+    {
+      "case_number": 3,
+      "messages": [
+        "ORDER1011 的包裹超过10天没更新怎么办？"
+      ],
+      "status": "mismatch",
+      "error": "('intent', ['ORDER1011 的包裹超过10天没更新怎么办？'], 'aftersales_check', 'order_query')"
+    },
+    {
+      "case_number": 4,
+      "messages": [
+        "我想为 ORDER1020 创建一个人工处理工单"
+      ],
+      "status": "passed",
+      "intent": "ticket_create",
+      "order_no": "ORDER1020",
+      "memory_used": false
+    },
+    {
+      "case_number": 5,
+      "messages": [
+        "欧盟地区无理由退货期限是多久？"
+      ],
+      "status": "passed",
+      "intent": "rag_qa",
+      "order_no": null,
+      "memory_used": false
+    },
+    {
+      "case_number": 6,
+      "messages": [
+        "PayPal退款多久能到账？"
+      ],
+      "status": "passed",
+      "intent": "rag_qa",
+      "order_no": null,
+      "memory_used": false
+    },
+    {
+      "case_number": 7,
+      "messages": [
+        "查一下 ORDER1033",
+        "这个订单的物流是不是异常？"
+      ],
+      "status": "passed",
+      "intent": "order_query",
+      "order_no": "ORDER1033",
+      "memory_used": true
+    },
+    {
+      "case_number": 8,
+      "messages": [
+        "ORDER1042 商品配件缺失可以补发吗？"
+      ],
+      "status": "passed",
+      "intent": "aftersales_check",
+      "order_no": "ORDER1042",
+      "memory_used": false
+    },
+    {
+      "case_number": 9,
+      "messages": [
+        "我收到的商品破损了，需要人工客服处理，订单 ORDER1055"
+      ],
+      "status": "passed",
+      "intent": "ticket_create",
+      "order_no": "ORDER1055",
+      "memory_used": false
+    },
+    {
+      "case_number": 10,
+      "messages": [
+        "信用卡拒付后还能重复退款吗？"
+      ],
+      "status": "passed",
+      "intent": "rag_qa",
+      "order_no": null,
+      "memory_used": false
+    },
+    {
+      "case_number": 11,
+      "messages": [
+        "ORDER1060 可以退货吗？"
+      ],
+      "status": "passed",
+      "intent": "aftersales_check",
+      "order_no": "ORDER1060",
+      "memory_used": false
+    },
+    {
+      "case_number": 12,
+      "messages": [
+        "帮我看看 ORDER1072 的物流"
+      ],
+      "status": "passed",
+      "intent": "order_query",
+      "order_no": "ORDER1072",
+      "memory_used": false
+    },
+    {
+      "case_number": 13,
+      "messages": [
+        "刚才这个订单需要人工审核吗？"
+      ],
+      "status": "skipped",
+      "reason": "A fresh session has no prior turn for this memory case"
+    },
+    {
+      "case_number": 14,
+      "messages": [
+        "日本外包装轻微压痕可以全额退款吗？"
+      ],
+      "status": "mismatch",
+      "error": "('intent', ['日本外包装轻微压痕可以全额退款吗？'], 'rag_qa', 'clarify')"
+    },
+    {
+      "case_number": 15,
+      "messages": [
+        "ORDER1088 用户已经发起PayPal争议，帮我建工单"
+      ],
+      "status": "passed",
+      "intent": "ticket_create",
+      "order_no": "ORDER1088",
+      "memory_used": false
+    },
+    {
+      "case_number": 16,
+      "messages": [
+        "查一下 ORDER1093",
+        "这个包裹丢失了能补发吗"
+      ],
+      "status": "mismatch",
+      "error": "('intent', ['查一下 ORDER1093', '这个包裹丢失了能补发吗'], 'aftersales_check', 'clarify')"
+    },
+    {
+      "case_number": 17,
+      "messages": [
+        "美妆拆封后还能无理由退货吗？"
+      ],
+      "status": "passed",
+      "intent": "rag_qa",
+      "order_no": null,
+      "memory_used": false
+    },
+    {
+      "case_number": 18,
+      "messages": [
+        "ORDER1110 退款多久到账"
+      ],
+      "status": "mismatch",
+      "error": "('intent', ['ORDER1110 退款多久到账'], 'rag_qa', 'aftersales_check')"
+    },
+    {
+      "case_number": 19,
+      "messages": [
+        "帮 ORDER1121 创建物流异常工单"
+      ],
+      "status": "passed",
+      "intent": "ticket_create",
+      "order_no": "ORDER1121",
+      "memory_used": false
+    },
+    {
+      "case_number": 20,
+      "messages": [
+        "这个订单是VIP用户投诉，优先级应该是什么？"
+      ],
+      "status": "mismatch",
+      "error": "('intent', ['这个订单是VIP用户投诉，优先级应该是什么？'], 'rag_qa', 'ticket_create')"
+    }
+  ]
+}

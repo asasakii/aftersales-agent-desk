@@ -2,6 +2,8 @@ from fastapi import APIRouter, Depends, Request
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.agents.graph import build_agent_graph
+from app.agents.state import AgentContext
+from app.core.config import settings
 from app.core.database import get_db
 from app.core.response import ApiResponse, success_response
 
@@ -16,6 +18,7 @@ from app.schemas.chat import (
     SendMessageRequest,
 )
 from app.services.chat_service import ChatService
+from app.services.fulfillment_availability_service import FulfillmentAvailabilityService
 from app.core.exceptions import AppException
 from app.schemas.chat import ChatMessageResponse
 #响应类 `EventSourceResponse(event_generator())` 接收一个异步生成器，并把它交出的 event 和 data 编码为 SSE
@@ -23,6 +26,22 @@ from sse_starlette import EventSourceResponse
 from collections.abc import AsyncIterator
 
 router = APIRouter(prefix="/chat", tags=["chat"])
+
+
+# 从应用状态复用已配置的上游客户端，为本轮图运行准备只读履约服务。
+def _build_agent_context(http_request: Request) -> AgentContext:
+    app_state = http_request.app.state
+    oms_client = getattr(app_state, "oms_client", None)
+    inventory_client = getattr(app_state, "inventory_client", None)
+    warehouse_id = settings.inventory_warehouse_id
+    if oms_client is None or inventory_client is None or warehouse_id is None:
+        return {}
+
+    return {
+        "fulfillment_service": FulfillmentAvailabilityService(
+            oms_client, inventory_client, warehouse_id=warehouse_id
+        )
+    }
 
 #保存一条运行日志 把这次运行的结果写进 MySQL 的业务日志
 async def _save_agent_run(
@@ -92,7 +111,7 @@ async def send_message(
 
     try:
         question, reply, result = await service.send_message(
-            request, checkpointer=saver
+            request, checkpointer=saver, agent_context=_build_agent_context(http_request)
         )
     except ValueError as exc:
         raise AppException(
@@ -109,6 +128,9 @@ async def send_message(
         intent_classifier=result.get("intent_classifier"),
         order_no=result.get("order_no"),
         ticket_no=result.get("ticket_no"),
+        requires_human_review=bool(
+            (result.get("aftersales_result") or {}).get("requires_human_review")
+        ),
         sources=result.get("sources") or [],
         actions=result.get("actions") or [],
     )
@@ -161,7 +183,9 @@ async def send_agent_message_stream(
 ):
     service = ChatService(db)
     saver = getattr(http_request.app.state, "agent_checkpointer", None)
-    events = service.stream_agent_message(request, checkpointer=saver)
+    events = service.stream_agent_message(
+        request, checkpointer=saver, agent_context=_build_agent_context(http_request)
+    )
     return EventSourceResponse(
         _chat_sse_events(events, {"intent", "sources", "token", "done", "final"})
     )

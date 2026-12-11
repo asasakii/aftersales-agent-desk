@@ -1,13 +1,28 @@
 """	做一步工作的函数，比如查询订单、判断售后资格、创建工单。"""
 import re #`re.compile(r"ORDER\d+")` 会创建一个可重复使用的正则对象
+from functools import partial
 
+from app.agents.fulfillment_input import (
+    LINE_ID_PATTERN,
+    NEGATED_RESEND_PATTERN,
+    SKU_PATTERN,
+    parse_resend_request,
+)
+from app.agents.fulfillment_model import (
+    RESEND_INVENTORY_TOOL_NAME,
+    answer_from_resend_tool,
+    classify_resend_intent,
+    request_resend_tool,
+)
+from langgraph.runtime import Runtime
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from app.agents.state import AgentState
+from app.agents.state import AgentContext, AgentState, ResendInventoryRequest
 from app.schemas.order import OrderResponse
 from app.services.order_service import OrderService
 
 from app.services.aftersales_rule_service import AftersalesRuleService
+from app.services.fulfillment_availability_service import FulfillmentAvailabilityService
 from app.schemas.ticket import CreateTicketRequest
 from app.services.ticket_service import TicketService
 from app.services.rag_service import RagService
@@ -62,29 +77,54 @@ INTENT_PROMPT = (
     "ticket_create 是请求转人工、投诉或开工单；"
     "clarify 是信息不足。"
 )
+# 将库存核实状态映射成客服措辞，清楚区分缺货、结果未知及待人工审核。
+RESEND_AVAILABILITY_REPLIES = {
+    "needs_clarification": "请提供要补发的一个 SKU 或订单行编号，以及明确的补发件数。",
+    "invalid_quantity": "请提供大于零的补发件数。",
+    "order_items_unavailable": "暂时无法确认这笔订单的商品明细。",
+    "oms_unavailable": "订单明细暂时无法查询。",
+    "item_not_found": "这笔订单里找不到对应商品，请核对 SKU 或订单行编号。",
+    "quantity_exceeds_order": "申请数量超过这条订单行的原购买数量，请核对件数。",
+    "inventory_unknown": "暂时查不到该商品在指定仓库的库存记录。",
+    "inventory_unavailable": "库存系统暂时无法查询，当前可用量有待确认。",
+    "available": "当前仓库有足够的可用库存，补发仍需人工审核。",
+    "insufficient_stock": "当前仓库的可用库存不足以满足申请数量。",
+}
 
 class AgentNodes:
-    def __init__(self, db: AsyncSession):
+    # 为查单和人工工单保留本轮请求的数据库会话。
+    def __init__(self, db: AsyncSession) -> None:
         self.order_service = OrderService(db)
         self.ticket_service = TicketService(db)
         self.db = db
         
-    #整条消息是不是在单独提供订单号？
+    # 判断整条消息是否只是在补充订单号，供多轮追问和订单号提取复用。
     def _order_no_only(self, text: str) -> str | None:
+        # 先识别商品字段，避免去除空格后把「SKU USB-2」拼成一个订单号。
+        if SKU_PATTERN.search(text) or LINE_ID_PATTERN.search(text):
+            return None
+
+        # 沿用原来的格式处理，兼容裸订单号及「订单号」「ORDER_NO」前缀。
         normalized = re.sub(r"\s+", "", text.upper())
-        normalized = re.sub(
-            r"^(?:订单号|ORDER_NO)[:：]?", "", normalized, count=1
-        )
+        normalized = re.sub(r"^(?:订单号|ORDER_NO)[:：]?", "", normalized, count=1)
+
+        # 只有整条处理后的文本都符合原订单号规则，才视为单独补充订单号。
         match = ORDER_NO_PATTERN.fullmatch(normalized)
         return match.group(0) if match else None
-    
-    #把已有的两种提取方式放在一起
+
+    # 从单独的订单号或包含业务诉求的句子里提取订单号。
     def _extract_order_no(self, text: str) -> str | None:
+        # 优先处理客户只发订单号的情况。
         order_no = self._order_no_only(text)
         if order_no is not None:
             return order_no
 
-        match = ORDER_NO_PATTERN.search(text.upper())
+        # 只在查找用的副本里遮掉商品标识，用空格保留相邻文本的边界。
+        order_text = SKU_PATTERN.sub(" ", text)
+        order_text = LINE_ID_PATTERN.sub(" ", order_text)
+
+        # 沿用已有订单号格式，在剩余文本里查找可用订单号。
+        match = ORDER_NO_PATTERN.search(order_text.upper())
         return match.group(0) if match else None
     
     #通过消息记录去找order_no订单号
@@ -194,6 +234,9 @@ class AgentNodes:
             "memory_used": memory_used,
             "memory_reason": memory_reason,
             "actions": [],
+            # 查询和工单草稿只对本轮有效，避免沿用检查点中的旧任务。
+            "resend_inventory_request": None,
+            "aftersales_ticket_request": None,
         }
 
     #客户意图识别
@@ -471,14 +514,18 @@ class AgentNodes:
         }
     """
     
-    #售后节点
-    async def aftersales_node(self, state: AgentState) -> AgentState:
-        return await self._run_with_log(
-            "aftersales_node", state, self._aftersales_node
-        )
+    # 执行售后资格和补发意图判断，结果交给图的条件路由。
+    async def aftersales_node(
+        self, state: AgentState, runtime: Runtime[AgentContext]
+    ) -> AgentState:
+        service = (runtime.context or {}).get("fulfillment_service")
+        handler = partial(self._aftersales_node, fulfillment_enabled=service is not None)
+        return await self._run_with_log("aftersales_node", state, handler)
 
-    #售后节点
-    async def _aftersales_node(self, state: AgentState) -> AgentState:
+    # 先按原规则核对订单，再由模型判断本轮是否明确提出补发。
+    async def _aftersales_node(
+        self, state: AgentState, *, fulfillment_enabled: bool = False
+    ) -> AgentState:
         order_no = state.get("order_no")
         if order_no is None:
             return {
@@ -514,8 +561,25 @@ class AgentNodes:
         }]
         reasons = "；".join(result["reasons"])
         answer = f"订单 {order_no} 的售后判断结果：{reasons}。"
-        ticket_no = None
-        #判断是否需要转人工
+        # 模型负责判断诉求。后端只使用从客户原话中提取到的完整参数。
+        resend_request: ResendInventoryRequest | None = None
+        if fulfillment_enabled and result["resendable"]:
+            message = state["user_message"]
+            wants_resend = await classify_resend_intent(message)
+            if wants_resend and not NEGATED_RESEND_PATTERN.search(message):
+                parsed = parse_resend_request(message)
+                if parsed is None or parsed.needs_clarification or parsed.quantity is None:
+                    answer += f" {RESEND_AVAILABILITY_REPLIES['needs_clarification']}"
+                else:
+                    resend_request = {
+                        "order_no": order_no,
+                        "sku": parsed.sku,
+                        "line_id": parsed.line_id,
+                        "quantity": parsed.quantity,
+                    }
+
+        # 人工审核由原规则决定，先保存一份工单草稿供收尾节点提交。
+        ticket_request = None
         if result["requires_human_review"]:
             request = CreateTicketRequest(
                 user_id=order.user_id,
@@ -526,18 +590,104 @@ class AgentNodes:
                 description=reasons,
                 source="agent",
             )
-            ticket, status = await self.ticket_service.get_or_create_open_ticket_with_status(request)
-            actions.append(self._ticket_action(ticket, status))
-            ticket_no = ticket.ticket_no
-            answer += f" 已为您创建或关联工单 {ticket_no}，后续由人工处理。"
+            ticket_request = request.model_dump(mode="json")
 
         order_data = OrderResponse.model_validate(order, from_attributes=True)
         return {
             "order": order_data.model_dump(mode="json", exclude={"id", "created_at"}),
             "aftersales_result": result,
-            "ticket_no": ticket_no,
+            "ticket_no": None,
+            "resend_inventory_request": resend_request,
+            "aftersales_ticket_request": ticket_request,
             "answer": answer,
             "actions": actions,
+        }
+
+
+    # 在独立履约节点中让模型发出只读工具请求。
+    async def fulfillment_availability_node(
+        self, state: AgentState, runtime: Runtime[AgentContext]
+    ) -> AgentState:
+        service = (runtime.context or {}).get("fulfillment_service")
+        handler = partial(self._check_resend_availability, service=service)
+        return await self._run_with_log("fulfillment_availability_node", state, handler)
+
+    # 确认模型的工具请求与本轮订单一致后，执行已登记的只读工具。
+    async def _check_resend_availability(
+        self,
+        state: AgentState,
+        *,
+        service: FulfillmentAvailabilityService | None,
+    ) -> AgentState:
+        request = state.get("resend_inventory_request")
+        if request is None or service is None:
+            return {"resend_inventory_request": None}
+
+        order_no = request["order_no"]
+        tool_call = await request_resend_tool(order_no)
+        if tool_call is None:
+            return {
+                "answer": f"{state['answer']} 暂时无法核实补发库存。",
+                "resend_inventory_request": None,
+            }
+
+        # 数量、SKU、订单行和仓库范围由后端决定，模型只触发本轮已允许的查询。
+        availability = await service.check(
+            order_no=order_no,
+            quantity=request["quantity"],
+            sku=request["sku"],
+            line_id=request["line_id"],
+        )
+
+        # 工具调用日志在实际执行后追加，并保留本轮已校验的订单号。
+        actions = list(state.get("actions") or [])
+        actions.append({
+            "tool": RESEND_INVENTORY_TOOL_NAME,
+            "status": availability.status,
+            "summary": "checked resend inventory availability",
+            "metadata": {
+                "order_no": order_no,
+                "tool_call_id": tool_call.tool_calls[0]["id"],
+            },
+        })
+
+        # 将真实工具结果作为 ToolMessage 交回模型，再把核实结论追加到回复。
+        approved_reply = RESEND_AVAILABILITY_REPLIES[availability.status]
+        reply = await answer_from_resend_tool(
+            order_no, tool_call, availability.status, approved_reply
+        )
+        return {
+            "answer": f"{state['answer']} {reply}",
+            "actions": actions,
+            "resend_inventory_request": None,
+        }
+
+    # 汇合库存核实和跳过库存两条路径，并记录工单收尾节点日志。
+    async def complete_aftersales_node(self, state: AgentState) -> AgentState:
+        return await self._run_with_log(
+            "complete_aftersales_node", state, self._complete_aftersales_node
+        )
+
+    # 依据原售后规则的草稿创建或复用人工工单。
+    async def _complete_aftersales_node(self, state: AgentState) -> AgentState:
+        ticket_request = state.get("aftersales_ticket_request")
+        if ticket_request is None:
+            return {}
+
+        request = CreateTicketRequest.model_validate(ticket_request)
+        ticket, status = await self.ticket_service.get_or_create_open_ticket_with_status(
+            request
+        )
+        actions = list(state.get("actions") or [])
+        actions.append(self._ticket_action(ticket, status))
+        return {
+            "ticket_no": ticket.ticket_no,
+            "answer": (
+                f"{state['answer']} 已为您创建或关联工单 {ticket.ticket_no}，"
+                "后续由人工处理。"
+            ),
+            "actions": actions,
+            "aftersales_ticket_request": None,
         }
 
 

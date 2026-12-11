@@ -5,7 +5,7 @@ from pathlib import Path
 
 from typing import Self
 
-from pydantic import AnyHttpUrl, Field, model_validator
+from pydantic import AnyHttpUrl, Field, SecretStr, model_validator
 
 ENV_FILE = Path(__file__).resolve().parents[2] / ".env"
 class Settings(BaseSettings):
@@ -14,7 +14,9 @@ class Settings(BaseSettings):
 
     #数据库连接地址
     database_url: str = Field(min_length=1) #Field 规定最小字段长度为1
-
+    # 本地开发共用根目录 .env。OMS 和库存分别使用自己的数据库连接。
+    oms_database_url: SecretStr | None = Field(default=None, min_length=1)
+    inventory_database_url: SecretStr | None = Field(default=None, min_length=1)
     model_config = SettingsConfigDict(env_file=ENV_FILE,env_file_encoding="utf-8") #SettingsConfigDict 是 pydantic-settings 提供的带类型提示的字典类型
     #等价于model_config = {"env_file"=ENV_FILE,"env_file_encoding"="utf=8"}
 
