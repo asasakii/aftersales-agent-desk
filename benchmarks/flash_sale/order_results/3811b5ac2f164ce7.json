@@ -1,0 +1,43 @@
+{
+  "tag": "3811b5ac2f164ce7",
+  "rate": 2000,
+  "planned": 10000,
+  "accounts": 9000,
+  "stock": 50,
+  "window_ms": 5000.0,
+  "limit": 1024,
+  "started": 10000,
+  "unique_sent": 9000,
+  "skipped": 0,
+  "peak": 255,
+  "by_status": {
+    "202 queued": 55,
+    "409 quota_exhausted": 9945
+  },
+  "errors": 0,
+  "completed_in_window": 9997,
+  "throughput": 1999.51,
+  "sent_in_window": 10000,
+  "elapsed_ms": 5001.23,
+  "p95_ms": 98.82,
+  "p99_ms": 125.77,
+  "queued_p95_ms": 100.38,
+  "launch_p99_ms": 1.48,
+  "queue_peak": 40,
+  "ack_observed_ms": 427.6,
+  "queued_unique": 50,
+  "stream": 50,
+  "mysql_reserved": 50,
+  "balance": [
+    50,
+    50,
+    0
+  ],
+  "redis_remaining": 0,
+  "pending": 0,
+  "lag": 0,
+  "reconciled": true,
+  "orders": 50,
+  "oms_items_verified": 50,
+  "mode": "orders"
+}

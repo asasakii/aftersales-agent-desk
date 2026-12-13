@@ -1,6 +1,10 @@
 import httpx
 
-from app.schemas.inventory import InventoryStock
+from app.schemas.inventory import (
+    InventoryStock,
+    ReserveInventoryRequest,
+    ReserveInventoryResponse,
+)
 
 
 # 封装库存系统的只读查询接口，按 SKU 和仓库返回校验过的库存数据。
@@ -32,3 +36,30 @@ class InventoryClient:
 
         # 返回已确认归属的库存记录，业务层可据此比较可用量和申请数量。
         return stock
+        
+        
+    # 提交预占请求，核对库存服务实际记录的业务结果。
+    async def reserve(self, request: ReserveInventoryRequest) -> ReserveInventoryResponse:
+        response = await self._client.post(
+            "reservations", json=request.model_dump(mode="json")
+        )
+
+        # 库存不足和库存不存在也是已落库的终态，解析其响应正文。
+        expected_status = {
+            200: "reserved",
+            409: "insufficient_stock",
+            404: "stock_not_found",
+        }.get(response.status_code)
+        if expected_status is None:
+            response.raise_for_status()
+            raise ValueError("Unexpected inventory reservation HTTP status")
+
+        # 只有响应形状、状态和请求标识都匹配时，才视为已得到终态。
+        result = ReserveInventoryResponse.model_validate_json(response.content)
+        if (
+            result.status != expected_status
+            or result.model_dump(exclude={"status"}) != request.model_dump()
+        ):
+            raise ValueError("Inventory reservation response does not match the request")
+
+        return result

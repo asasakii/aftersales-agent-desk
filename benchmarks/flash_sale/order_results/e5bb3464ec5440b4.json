@@ -1,0 +1,50 @@
+{
+  "tag": "e5bb3464ec5440b4",
+  "rate": 20,
+  "planned": 20,
+  "accounts": 18,
+  "stock": 1,
+  "window_ms": 1000.0,
+  "limit": 32,
+  "started": 20,
+  "unique_sent": 18,
+  "skipped": 0,
+  "peak": 1,
+  "by_status": {
+    "202 queued": 2,
+    "409 quota_exhausted": 18
+  },
+  "errors": 0,
+  "completed_in_window": 20,
+  "throughput": 20.0,
+  "sent_in_window": 20,
+  "elapsed_ms": 1000.0,
+  "p95_ms": 4.3,
+  "p99_ms": 4.99,
+  "queued_p95_ms": 4.99,
+  "launch_p99_ms": 1.25,
+  "queue_peak": 1,
+  "ack_observed_ms": 48.5,
+  "queued_unique": 1,
+  "stream": 1,
+  "mysql_reserved": 1,
+  "balance": [
+    1,
+    1,
+    0
+  ],
+  "redis_remaining": 0,
+  "pending": 0,
+  "lag": 0,
+  "reconciled": true,
+  "orders": 1,
+  "oms_items_verified": 1,
+  "mode": "smoke",
+  "followup": {
+    "replay": true,
+    "release": true,
+    "restore": true,
+    "cancel": true,
+    "reentry": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "tag": "ab653d6e53e64a6e",
+  "rate": 1500,
+  "planned": 10000,
+  "accounts": 9000,
+  "stock": 500,
+  "window_ms": 6666.666666666667,
+  "limit": 512,
+  "started": 10000,
+  "unique_sent": 9000,
+  "skipped": 0,
+  "peak": 100,
+  "by_status": {
+    "202 queued": 556,
+    "409 quota_exhausted": 9444
+  },
+  "errors": 0,
+  "completed_in_window": 9997,
+  "throughput": 1499.82,
+  "sent_in_window": 9999,
+  "elapsed_ms": 6667.45,
+  "p95_ms": 2.09,
+  "p99_ms": 40.58,
+  "queued_p95_ms": 72.78,
+  "launch_p99_ms": 1.93,
+  "queue_peak": 377,
+  "ack_observed_ms": 1573.1,
+  "queued_unique": 500,
+  "stream": 500,
+  "mysql_reserved": 500,
+  "balance": [
+    500,
+    500,
+    0
+  ],
+  "redis_remaining": 0,
+  "pending": 0,
+  "lag": 0,
+  "reconciled": true
+}

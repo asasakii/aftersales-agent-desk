@@ -1,3 +1,8 @@
+from datetime import datetime
+from uuid import UUID
+
+from sqlalchemy import Index, Uuid
+from sqlalchemy.dialects.mysql import DATETIME
 from sqlalchemy import CheckConstraint, ForeignKey, String, UniqueConstraint
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column, relationship
 
@@ -58,4 +63,65 @@ class OmsOrderItem(OmsBase, TimestampMixin):
     order: Mapped[OmsOrder] = relationship(
         back_populates="items",
         lazy="raise",
+    )
+
+
+# 秒杀专属信息独立存表，历史订单无需补造购买编号或支付状态。
+class OmsSaleOrder(OmsBase, TimestampMixin):
+    __tablename__ = "oms_sale_orders"
+
+    __table_args__ = (
+        # 限制订单状态，避免写入错误的业务状态。
+        CheckConstraint(
+            "status IN ('pending_payment','cancelled','stock_confirmed')",
+            name="ck_oms_sale_status",
+        ),
+
+        # 后台任务按订单状态筛选，再按请求编号分页。
+        Index(
+            "ix_oms_sale_open",
+            "status",
+            "request_id",
+        ),
+    )
+
+    # 购买请求编号作为主键。
+    # 同一个请求即使被消费者处理多次，也只能关联一张订单。
+    request_id: Mapped[UUID] = mapped_column(
+        Uuid(),
+        primary_key=True,
+    )
+
+    # 关联已有的 OMS 订单头。
+    # unique=True 保证一个订单头只能绑定一次秒杀购买。
+    order_id: Mapped[int] = mapped_column(
+        ForeignKey(
+            "oms_orders.id",
+            ondelete="RESTRICT",
+        ),
+        unique=True,
+    )
+
+    # 保存租户、活动、仓库等购买来源。
+    # 消息重投时需要核对这些字段。
+    tenant_id: Mapped[str] = mapped_column(String(64))
+
+    campaign_id: Mapped[str] = mapped_column(String(64))
+
+    warehouse_id: Mapped[str] = mapped_column(String(64))
+
+    # 记录原始 Redis Stream 消息编号。
+    admission_stream_id: Mapped[str] = mapped_column(
+        String(41)
+    )
+
+    # 使用库存预占的原始截止时间。
+    # 重试建单不能重新获得 15 分钟的预占期限。
+    expires_at: Mapped[datetime] = mapped_column(
+        DATETIME(fsp=6)
+    )
+
+    # 保存当前秒杀订单业务状态。
+    status: Mapped[str] = mapped_column(
+        String(24)
     )

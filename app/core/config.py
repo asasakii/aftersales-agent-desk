@@ -17,7 +17,13 @@ class Settings(BaseSettings):
     # 本地开发共用根目录 .env。OMS 和库存分别使用自己的数据库连接。
     oms_database_url: SecretStr | None = Field(default=None, min_length=1)
     inventory_database_url: SecretStr | None = Field(default=None, min_length=1)
-    model_config = SettingsConfigDict(env_file=ENV_FILE,env_file_encoding="utf-8") #SettingsConfigDict 是 pydantic-settings 提供的带类型提示的字典类型
+    # 项目根目录的 .env 也包含独立进程的配置，由各进程读取各自字段。
+    model_config = SettingsConfigDict(
+        env_file=ENV_FILE,
+        env_file_encoding="utf-8",
+        extra="ignore",
+    )
+  #SettingsConfigDict 是 pydantic-settings 提供的带类型提示的字典类型
     #等价于model_config = {"env_file"=ENV_FILE,"env_file_encoding"="utf=8"}
 
 ####################################

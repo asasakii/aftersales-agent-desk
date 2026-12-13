@@ -1,0 +1,211 @@
+name: aftersales-agent-desk
+
+# 三个应用复用镜像、网络和健康检查配置。
+x-app: &app
+  image: aftersales-agent-desk:local
+  pull_policy: never
+  restart: unless-stopped
+  networks:
+    - backend
+
+  # 在各自的容器里调用真实的数据库健康检查。
+  healthcheck:
+    test:
+      - CMD
+      - python
+      - -c
+      - "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health/db', timeout=2).close()"
+    interval: 5s
+    timeout: 3s
+    retries: 12
+    start_period: 10s
+
+services:
+  oms:
+    <<: *app
+    command: ["python", "-m", "uvicorn", "app.oms_main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      # OMS 容器只取得 OMS 数据库的连接地址。
+      OMS_DATABASE_URL: ${DOCKER_OMS_DATABASE_URL:?请先生成 .env.docker}
+    ports:
+      - "127.0.0.1:18082:8000"
+
+  inventory:
+    <<: *app
+    command: ["python", "-m", "uvicorn", "app.inventory_main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      # 库存容器只取得库存数据库的连接地址。
+      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env.docker}
+    ports:
+      - "127.0.0.1:18083:8000"
+
+  inventory-redis:
+    image: redis:8.4.10-alpine
+    restart: unless-stopped
+
+    # 通过 AOF 把写入记录到数据卷，供后续做重启和恢复实验。
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec"]
+    volumes:
+      - inventory-redis-data:/data
+
+    # 本地 PyCharm 通过 Mac 的 16379 访问容器的 6379。
+    ports:
+      - "127.0.0.1:16379:6379"
+    networks:
+      - inventory-redis-net
+
+    # 在 Redis 容器内发送 PING，检查服务是否可用。
+    healthcheck:
+      test: ["CMD", "redis-cli", "PING"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  # 实际执行库存业务的后台进程
+  inventory-expiry:
+    image: aftersales-agent-desk:local
+    pull_policy: never
+    restart: unless-stopped
+    stop_signal: SIGINT
+    command: ["python", "-m", "app.scripts.expire_inventory_reservations"]
+    environment:
+      # 超时释放直接写库存库，只注入库存数据库连接。
+      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env.docker}
+    networks:
+      - backend
+    depends_on:
+      inventory:
+        condition: service_healthy
+
+  inventory-stream-worker:
+    image: aftersales-agent-desk:local
+    pull_policy: never
+    restart: unless-stopped
+    stop_signal: SIGINT
+    profiles: ["inventory-stream"]
+    command:
+      - python
+      - -m
+      - app.scripts.consume_inventory_stream
+      - --tenant-id
+      - "${INVENTORY_STREAM_TENANT_ID:-DEMO}"
+      - --campaign-id
+      - "${INVENTORY_STREAM_CAMPAIGN_ID:-DEC-FLASH}"
+      - --warehouse-id
+      - "${INVENTORY_STREAM_WAREHOUSE_ID:-WH-DE-01}"
+      - --sku
+      - "${INVENTORY_STREAM_SKU:-ACCESSORY-BLACK}"
+    environment:
+      # 消费者通过容器内地址访问 Redis 和库存 API。
+      INVENTORY_REDIS_URL: "redis://inventory-redis:6379/0"
+      INVENTORY_BASE_URL: "http://inventory:8000/inventory/"
+    networks:
+      - backend
+      - inventory-redis-net
+    depends_on:
+      inventory:
+        condition: service_healthy
+      inventory-redis:
+        condition: service_healthy
+
+  # 独立的库存活动名额回补进程。
+  # 从 MySQL Outbox 表领取待处理事件，
+  # 并使用 Redis Lua 恢复对应的活动名额。
+  inventory-quota-restore:
+
+    # 与库存 API、超时扫描器复用同一个项目镜像。
+    image: aftersales-agent-desk:local
+
+    # 本地开发环境使用刚刚构建的镜像。
+    pull_policy: never
+
+    # 进程异常退出时自动重启。
+    restart: unless-stopped
+
+    # 停止容器时发送 SIGINT，
+    # 允许 asyncio 程序执行退出清理。
+    stop_signal: SIGINT
+
+    # 启动独立的回补任务处理程序。
+    command: ["python", "-m", "app.scripts.restore_inventory_quota"]
+
+    environment:
+      # 读取库存数据库中的预占记录和回补事件。
+      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env.docker}
+
+      # 访问 Docker 内部的库存 Redis。
+      INVENTORY_REDIS_URL: "redis://inventory-redis:6379/0"
+
+    networks:
+      # 访问 MySQL 所在网络。
+      - backend
+
+      # 访问库存 Redis 所在网络。
+      - inventory-redis-net
+
+    depends_on:
+      # 库存 API 健康意味着其库存库连接已经可用。
+      inventory:
+        condition: service_healthy
+
+      # 等待 Redis 健康检查通过后再启动。
+      inventory-redis:
+        condition: service_healthy
+
+  agent:
+    <<: *app
+
+    # 只构建一次共享镜像，另外两个服务使用同一个镜像标签。
+    build:
+      context: .
+    command: ["python", "-m", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
+
+    environment:
+      APP_NAME: ${APP_NAME:-Cross-Border Customer Service}
+      DEBUG: "false"
+      DATABASE_URL: ${DOCKER_AGENT_DATABASE_URL:?请先生成 .env.docker}
+
+      # DeepSeek 和 DashScope 配置只传给客服容器。
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://api.deepseek.com}
+      CHAT_MODEL: ${CHAT_MODEL:-deepseek-flash}
+      LLM_API_KEY: ${LLM_API_KEY:?请在原 .env 配置 LLM_API_KEY}
+      LLM_TEMPERATURE: ${LLM_TEMPERATURE:-0.7}
+      DASHSCOPE_API_KEY: ${DASHSCOPE_API_KEY:-}
+
+      # 容器之间通过服务名发现彼此，使用容器内部端口。
+      FULFILLMENT_ENABLED: "true"
+      OMS_BASE_URL: "http://oms:8000/oms/"
+      INVENTORY_BASE_URL: "http://inventory:8000/inventory/"
+      INVENTORY_WAREHOUSE_ID: ${INVENTORY_WAREHOUSE_ID:-WH-DE-01}
+
+      # 保留客服与现有 Milvus、Elasticsearch 容器的连接。
+      MILVUS_HOST: "milvus-standalone"
+      MILVUS_PORT: "19530"
+      ELASTICSEARCH_URL: "http://serviceagent-elasticsearch:9200"
+      ELASTICSEARCH_USERNAME: ${ELASTICSEARCH_USERNAME:-}
+      ELASTICSEARCH_PASSWORD: ${ELASTICSEARCH_PASSWORD:-}
+      RAG_RETRIEVAL_MODE: ${RAG_RETRIEVAL_MODE:-vector}
+
+      # 内部依赖走 Docker 网络直连。
+      NO_PROXY: "localhost,127.0.0.1,oms,inventory,milvus-standalone,serviceagent-elasticsearch,custom-service-mysql"
+      no_proxy: "localhost,127.0.0.1,oms,inventory,milvus-standalone,serviceagent-elasticsearch,custom-service-mysql"
+
+    # 两个上游能查各自的数据库后，再启动客服。
+    depends_on:
+      oms:
+        condition: service_healthy
+      inventory:
+        condition: service_healthy
+
+    ports:
+      - "127.0.0.1:18080:8000"
+
+networks:
+  backend:
+    # 网络由下一步提前创建，供旧容器和新应用共用。
+    external: true
+    name: aftersales-dev    
+  inventory-redis-net: {}
+
+volumes:
+  inventory-redis-data: {}

@@ -1,0 +1,108 @@
+# 与项目 compose.yaml 合并使用。
+# 交易进程只访问 Redis，不持有数据库密码。
+services:
+
+  trade:
+    image: aftersales-agent-desk:local
+
+    pull_policy: never
+
+    restart: unless-stopped
+
+    # 启动独立的交易 HTTP 服务。
+    command:
+      - python
+      - -m
+      - uvicorn
+      - app.trade_main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+
+    # 读取独立的秒杀活动配置。
+    env_file:
+      - .env.flash-sale
+
+    environment:
+      INVENTORY_REDIS_URL: "redis://inventory-redis:6379/0"
+
+    # 仅向本机开放交易 API。
+    ports:
+      - "127.0.0.1:18084:8000"
+
+    # 交易服务只需要访问库存 Redis。
+    networks:
+      - inventory-redis-net
+
+    depends_on:
+      inventory-redis:
+        condition: service_healthy
+
+      sale-worker:
+        condition: service_started
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health', timeout=3).close()"
+
+      interval: 5s
+      timeout: 4s
+      retries: 12
+
+
+  # 复用阶段 2 已有的 Stream 消费者。
+  # 本实例订阅本轮新创建的合成活动。
+  sale-worker:
+    image: aftersales-agent-desk:local
+
+    pull_policy: never
+
+    restart: unless-stopped
+
+    stop_signal: SIGINT
+
+    command:
+      - python
+      - -m
+      - app.scripts.consume_inventory_stream
+
+      - --tenant-id
+      - ${SALE_TENANT:?prepare sale first}
+
+      - --campaign-id
+      - ${SALE_CAMPAIGN:?prepare sale first}
+
+      - --warehouse-id
+      - ${SALE_WAREHOUSE:?prepare sale first}
+
+      - --sku
+      - ${SALE_SKU:?prepare sale first}
+
+    environment:
+      # 消费购买消息所使用的 Redis。
+      INVENTORY_REDIS_URL: "redis://inventory-redis:6379/0"
+
+      # 启用当前交易消费者的自动建单功能。
+      CREATE_SALE_ORDERS: "true"
+
+      # 使用已经存在的 OMS 数据库连接地址。
+      # 普通交易 HTTP 服务不持有该数据库凭据。
+      OMS_DATABASE_URL: ${DOCKER_OMS_DATABASE_URL:?missing OMS URL}
+
+      # 通过库存 API 完成预占和状态查询。
+      INVENTORY_BASE_URL: "http://inventory:8000/inventory/"
+
+    networks:
+      - backend
+      - inventory-redis-net
+
+    depends_on:
+      inventory:
+        condition: service_healthy
+
+      inventory-redis:
+        condition: service_healthy
