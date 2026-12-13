@@ -7,3 +7,10 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# 根目录的教学记录、开发计划与个人笔记仅保留在本机
+/TEACHLOG.md
+/AGENTS.md
+/knowledge_create_document_input_output.md
+/oms_inventory_integration_plan.md
+/process_summary.md
