@@ -59,4 +59,4 @@
 
 ## 项目来源
 
-知识库政策文档内容来自 [CustomServiceAgent 固定版本](https://github.com/Kabuda/CustomServiceAgent/tree/ce3a76deb20dd7facdb110a178ab11feb42c378f)。个人开发工作包括客服分流优化、补发库存工具调用、OMS 与库存服务、秒杀交易链路，以及相应的容器化部署、压测和订单对账。
+知识库政策文档内容来自 [CustomServiceAgent 固定版本](https://github.com/Kabuda/CustomServiceAgent/tree/ce3a76deb20dd7facdb110a178ab11feb42c378f)。个人开发工作包括客服后端、工单、RAG检索、知识库管理、客服分流优化、补发库存工具调用、OMS 与库存服务、秒杀交易链路，以及相应的容器化部署、压测和订单对账。
