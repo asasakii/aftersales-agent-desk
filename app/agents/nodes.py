@@ -15,6 +15,7 @@ from app.agents.fulfillment_model import (
     request_resend_tool,
 )
 from langgraph.runtime import Runtime
+from app.services.support_service import Ask, handle
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.agents.state import AgentContext, AgentState, ResendInventoryRequest
@@ -234,6 +235,8 @@ class AgentNodes:
             "memory_used": memory_used,
             "memory_reason": memory_reason,
             "actions": [],
+            "review": None,
+            "tool_stop": None,
             # 查询和工单草稿只对本轮有效，避免沿用检查点中的旧任务。
             "resend_inventory_request": None,
             "aftersales_ticket_request": None,
@@ -929,10 +932,45 @@ class AgentNodes:
             "build_context", state, self._build_context_node
         )
 
-    async def classify_intent(self, state: AgentState) -> AgentState:
-        return await self._run_with_log(
-            "classify_intent", state, self._classify_intent
-        )
+    # 受控会话先做确定性分流。带订单的请求统一经过归属检查，禁止进入旧的自动建单路径。
+    async def classify_intent(self, state: AgentState, runtime: Runtime[AgentContext]) -> AgentState:
+        context = runtime.context or {}
+        if not context.get("support_user"):
+            return await self._run_with_log("classify_intent", state, self._classify_intent)
+
+        # 无订单的通用政策继续复用原有 RAG，保留其生成回答与流式引用。
+        async def route(current):
+            choice = self._classify_intent_by_rule(current)
+            if (not current.get("order_no") and context.get("review_key") is None
+                    and not parse_resend_request(current["user_message"])
+                    and choice["intent"] == "rag_qa"):
+                return {**choice, "intent_classifier": "rule"}
+            return {"intent": "support", "order_no": current.get("order_no"),
+                    "intent_classifier": "rule", "intent_reason": "由受控客服工具核实。"}
+
+        return await self._run_with_log("classify_intent", state, route)
+
+    # 工具循环只接收本轮已认证的身份。保留父图的消息、检查点和节点日志格式。
+    async def support_node(self, state: AgentState, runtime: Runtime[AgentContext]) -> AgentState:
+        context = runtime.context
+
+        # 内部模型消息留在子图，父图只保存确定的事实摘要和审批结果。
+        async def run(current):
+            body = Ask(question=current["user_message"], order_no=current.get("order_no"),
+                       review_key=context.get("review_key"))
+            result = await handle(body, context.get("fulfillment_service"),
+                                  ("customer", context["support_user"]))
+            review = result.get("review")
+            return {
+                "answer": result["answer"], "sources": result["sources"],
+                "actions": [{"tool": name, "status": "success", "summary": "已取得工具结果"}
+                            for name in result["actions"]],
+                "review": review, "tool_stop": result["stop"],
+                "ticket_no": review.get("ticket_no") if review else None,
+                "aftersales_result": {"requires_human_review": bool(review and review["status"] == "pending")},
+            }
+
+        return await self._run_with_log("support_node", state, run)
 
     async def order_node(self, state: AgentState) -> AgentState:
         return await self._run_with_log("order_node", state, self._order_node)

@@ -26,7 +26,7 @@ services:
     command: ["python", "-m", "uvicorn", "app.oms_main:app", "--host", "0.0.0.0", "--port", "8000"]
     environment:
       # OMS 容器只取得 OMS 数据库的连接地址。
-      OMS_DATABASE_URL: ${DOCKER_OMS_DATABASE_URL:?请先生成 .env.docker}
+      OMS_DATABASE_URL: ${DOCKER_OMS_DATABASE_URL:?请先生成 .env}
     ports:
       - "127.0.0.1:18082:8000"
 
@@ -35,7 +35,7 @@ services:
     command: ["python", "-m", "uvicorn", "app.inventory_main:app", "--host", "0.0.0.0", "--port", "8000"]
     environment:
       # 库存容器只取得库存数据库的连接地址。
-      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env.docker}
+      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env}
     ports:
       - "127.0.0.1:18083:8000"
 
@@ -70,7 +70,7 @@ services:
     command: ["python", "-m", "app.scripts.expire_inventory_reservations"]
     environment:
       # 超时释放直接写库存库，只注入库存数据库连接。
-      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env.docker}
+      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env}
     networks:
       - backend
     depends_on:
@@ -131,7 +131,7 @@ services:
 
     environment:
       # 读取库存数据库中的预占记录和回补事件。
-      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env.docker}
+      INVENTORY_DATABASE_URL: ${DOCKER_INVENTORY_DATABASE_URL:?请先生成 .env}
 
       # 访问 Docker 内部的库存 Redis。
       INVENTORY_REDIS_URL: "redis://inventory-redis:6379/0"
@@ -160,10 +160,12 @@ services:
       context: .
     command: ["python", "-m", "uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
 
+    # 只将账号摘要传给客服。重启时不依赖额外的命令行 --env-file 参数。
     environment:
+      SUPPORT_ACCOUNTS: "${SUPPORT_ACCOUNTS:-[]}"
       APP_NAME: ${APP_NAME:-Cross-Border Customer Service}
       DEBUG: "false"
-      DATABASE_URL: ${DOCKER_AGENT_DATABASE_URL:?请先生成 .env.docker}
+      DATABASE_URL: ${DOCKER_AGENT_DATABASE_URL:?请先生成 .env}
 
       # DeepSeek 和 DashScope 配置只传给客服容器。
       LLM_BASE_URL: ${LLM_BASE_URL:-https://api.deepseek.com}

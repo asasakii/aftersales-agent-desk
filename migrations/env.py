@@ -2,6 +2,7 @@ import asyncio
 from logging.config import fileConfig
 from app.core.config import settings
 from app.models.base import Base
+from app.models.support_review import SupportReview
 ##############################################
 """ORM对象关系映射 模型类"""
 from app.models.order import Order  #SQLAlchemy 就在这时把 orders 登记到 Base 的表结构里

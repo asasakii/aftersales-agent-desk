@@ -6,6 +6,8 @@ from app.schemas.knowledge import RagSource
 #请求模型类 SendMessageRequest(session_id="CHAT-DEMO-001", content="你好") 表示向已有会话发消息
 class SendMessageRequest(BaseModel):
     session_id: str
+    # 只有用户明确提交申请时才提供 UUID。网络重试必须使用同一值。
+    review_key: str | None = Field(default=None, max_length=36)
     content: str = Field(min_length=1)
     #`Field(min_length=1)` 要求文本至少有一个字符。收到空字符串时，FastAPI 在调用路由函数之前返回 422
     
@@ -45,6 +47,8 @@ class ChatMessageResponse(BaseModel):
     intent_classifier: str | None = None
     order_no: str | None = None
     ticket_no: str | None = None
+    review: dict | None = None
+    tool_stop: str | None = None
     requires_human_review: bool = False
     sources: list[RagSource] = Field(default_factory=list)
     actions: list[AgentActionResponse] = Field(default_factory=list)

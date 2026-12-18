@@ -36,3 +36,4 @@ openai==3.50.0
 pymilvus==2.6.17
 dashscope==2.1.0
 redis==7.2.1
+mcp==1.30.0

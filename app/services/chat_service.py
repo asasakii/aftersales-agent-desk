@@ -190,6 +190,8 @@ class ChatService:
                     "intent": intent,
                     "intent_reason": result.get("intent_reason"),
                     "intent_classifier": result.get("intent_classifier"),
+                    "review": result.get("review"),
+                    "tool_stop": result.get("tool_stop"),
                     "actions": result.get("actions") or [],
                     "order_no": result.get("order_no"),
                     "ticket_no": result.get("ticket_no"),

@@ -17,11 +17,11 @@ async def main() -> None:
 
     # 读取当前活动配置以及仅保存在本机的测试登录令牌。
     settings = dotenv_values(
-        ROOT / ".env.flash-sale"
+        ROOT / ".env"
     )
 
     tokens = json.loads(
-        (ROOT / ".env.flash-sale.tokens").read_text()
+        settings["SALE_DEMO_TOKENS"]
     )
 
     campaign = settings["SALE_CAMPAIGN"]

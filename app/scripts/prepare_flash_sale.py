@@ -6,6 +6,7 @@ from hashlib import sha256
 from pathlib import Path
 from urllib.parse import urlsplit
 from uuid import uuid4
+from dotenv import dotenv_values
 
 from app.core.inventory_database import InventorySessionLocal, inventory_engine
 from app.core.inventory_redis import InventoryRedisSettings, open_inventory_redis
@@ -15,12 +16,6 @@ from app.services.inventory_admission_service import InventoryAdmissionScope, in
 ROOT = Path(__file__).resolve().parents[2]
 
 
-# 独占创建本机配置文件，避免覆盖现有活动。只有当前系统用户可读写。
-def save(path: Path, data: str) -> None:
-    with open(path, "x", encoding="utf-8", opener=lambda name, flags: os.open(name, flags, 0o600)) as f:
-        f.write(data)
-
-
 # 只为本机教学环境创建独立的一件库存、一个名额与两个随机测试账号。
 async def prepare() -> None:
     db = inventory_engine.url
@@ -28,10 +23,10 @@ async def prepare() -> None:
     local = {"localhost", "127.0.0.1", "::1"}
     if db.host not in local or db.database != "inventory" or urlsplit(redis_url).hostname not in local:
         raise ValueError("Local inventory MySQL and Redis required")
-    config = ROOT / ".env.flash-sale"
-    auth = ROOT / ".env.flash-sale.tokens"
-    if config.exists() or auth.exists():
-        raise FileExistsError("Sale files already exist. Reuse this run or archive both files first.")
+    config = ROOT / ".env"
+    # 避免重复初始化覆盖原活动或生成不匹配的凭据。
+    if any(key.startswith("SALE_") for key in dotenv_values(config)):
+        raise FileExistsError("Archive existing SALE_ settings before preparing another campaign.")
 
     # 每场活动使用新的编号和仓库，不复用现有示例商品的库存余额。
     run = uuid4().hex
@@ -51,14 +46,17 @@ async def prepare() -> None:
         if outcome != "initialized":
             raise RuntimeError(f"Could not initialize {scope.campaign_id}")
 
-    # 明文令牌仅供本机演练脚本读取，容器只得到摘要。两份文件均匹配 .env.*。
-    save(auth, json.dumps(tokens))
-    save(config, "\n".join([
-        f"SALE_TENANT={scope.tenant_id}", f"SALE_CAMPAIGN={scope.campaign_id}",
-        f"SALE_WAREHOUSE={scope.warehouse_id}", f"SALE_SKU={scope.sku}",
-        f"SALE_STARTS={starts}", f"SALE_ENDS={ends}", "SALE_ENABLED=true",
-        f"SALE_USERS='{json.dumps(digests)}'", "",
-    ]))
+    # 按行追加，避免重新序列化用户原来的注释。
+    with config.open("a", encoding="utf-8", opener=lambda name, flags: os.open(name, flags, 0o600)) as out:
+        config.chmod(0o600)
+        out.write("\n# 秒杀演练，明文令牌仅限本机\n")
+        out.write(f"SALE_DEMO_TOKENS='{json.dumps(tokens)}'\n")
+        out.write( "\n".join([
+            f"SALE_TENANT={scope.tenant_id}", f"SALE_CAMPAIGN={scope.campaign_id}",
+            f"SALE_WAREHOUSE={scope.warehouse_id}", f"SALE_SKU={scope.sku}",
+            f"SALE_STARTS={starts}", f"SALE_ENDS={ends}", "SALE_ENABLED=true",
+            f"SALE_USERS='{json.dumps(digests)}'", "",
+        ]))
     print("Prepared", scope.campaign_id, scope.warehouse_id)
 
 

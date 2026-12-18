@@ -20,11 +20,16 @@ services:
       - --port
       - "8000"
 
-    # 读取独立的秒杀活动配置。
-    env_file:
-      - .env.flash-sale
-
+    # 只注入活动参数和账号摘要，不传递数据库密码与客户端明文令牌。
     environment:
+      SALE_TENANT: "${SALE_TENANT:?prepare sale first}"
+      SALE_CAMPAIGN: "${SALE_CAMPAIGN:?prepare sale first}"
+      SALE_WAREHOUSE: "${SALE_WAREHOUSE:?prepare sale first}"
+      SALE_SKU: "${SALE_SKU:?prepare sale first}"
+      SALE_STARTS: "${SALE_STARTS:?prepare sale first}"
+      SALE_ENDS: "${SALE_ENDS:?prepare sale first}"
+      SALE_ENABLED: "${SALE_ENABLED:?prepare sale first}"
+      SALE_USERS: "${SALE_USERS:?prepare sale first}"
       INVENTORY_REDIS_URL: "redis://inventory-redis:6379/0"
 
     # 仅向本机开放交易 API。

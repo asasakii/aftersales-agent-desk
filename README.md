@@ -6,12 +6,31 @@
 
 ## 客服如何处理一条补发请求
 
-假设客户刚查过一笔订单，接着问「收到的配件坏了，能再寄一个吗？」
+客户先问「请查 ORDER900001 的物流」，随后追问「那这单能补发1件 SKU: ACCESSORY-BLACK 吗？」
 
-1. **理解追问**　Agent 从会话历史中找到关联订单，结合当前消息识别售后意图。LangGraph 根据判断结果进入对应的业务节点。
-2. **核实履约条件**　需要核实补发库存时，DeepSeek 通过工具调用查询 OMS 商品明细，再按 SKU 和仓库查询可用库存。
-3. **提交人工审核**　需要人工决定的补发请求会创建或复用工单。库存查询是只读操作，模型不会直接扣减库存或执行发货。
-4. **追踪处理过程**　客服端通过 SSE 接收流式回复。开发者可以用 `trace_id` 关联聊天记录、节点日志与检索来源。
+1. **恢复订单上下文**　受控模式下，聊天入口先核验令牌和会话归属。LangGraph 从检查点或近期客户消息找回订单号，服务端再次校验订单归属。
+2. **选择只读工具**　外层图保留通用政策问答和会话管理。复杂请求进入受约束的 ReAct 子图，DeepSeek 根据每次工具结果决定下一步。进程内 MCP 提供订单查询、售后规则、补发库存、工单进度和知识库检索。补发资格通过后才开放库存工具，后端再通过 OMS 和库存服务核实明细与可用量。
+3. **限制执行范围**　每轮最多调用五个工具，每个工具最多一次。模型一次只能选择一个工具，不能修改客户、订单、仓库和补发数量。服务端根据真实工具结果组织回复。
+4. **审批后建工单**　客户明确提交时携带 UUID 格式的 `review_key`。符合条件且库存充足时生成 15 分钟有效的待审申请。同一客户重试应复用原键。审核员批准时再次检查资格，在同一个 MySQL 事务里记录决定、创建工单并写日志。此操作不预占库存、不发货。
+
+### 受控模式的本地运行
+
+已有 MySQL、OMS 和库存服务时，在仓库根目录执行以下命令。首次运行才需要生成配置。请勿提交或分享根目录的 `.env`。本机脚本从中读取演练令牌，Compose 只向对应容器传递账号摘要和必要配置。
+
+```bash
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m alembic upgrade head
+.venv/bin/python -m app.scripts.demo_support prepare
+docker compose up -d --build --wait agent
+.venv/bin/python -m app.scripts.demo_support ask
+.venv/bin/python -m app.scripts.demo_support stream
+```
+
+演示脚本使用合成订单 ORDER900001 和仓库 WH-DE-01。用 `inspect ID` 查看审批，人工核实后选择 `approve ID` 或 `reject ID` 替换上面的 `ask`。同一份演示凭据会复用同一个申请键。
+
+- 多轮对话使用 `/api/v1/chat/sessions`、`/api/v1/chat/messages` 和 `/api/v1/chat/agent/messages/stream`。单轮演示使用 `/api/v1/support/messages` 和相应的 `/stream`。工具分支的 SSE 发送事件和最终结果。
+- 客户请求使用客户 Bearer 令牌。审核接口 `/api/v1/support/reviews/{id}` 与原订单、工单、知识库和管理 API 需要审核员令牌。后台页面可输入审核员令牌。
+- 未配置账号时旧接口沿用本地演示模式，不可暴露到公网。静态测试账号只适合本地联调。
 
 对于「退款一般多久到账」这类政策问题，系统从售后知识库检索依据。Markdown 文档按标题层级切分并保留来源，查询时融合 Milvus 向量检索与 Elasticsearch BM25 结果，去重后用于生成回答。
 

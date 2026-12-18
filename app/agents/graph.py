@@ -39,6 +39,8 @@ def build_agent_graph(
     
     workflow.add_node("build_context", nodes.build_context_node)
     workflow.add_node("classify_intent", nodes.classify_intent)
+    # 受控工具循环与原有业务节点共用同一个会话入口。
+    workflow.add_node("support_node", nodes.support_node)
     workflow.add_node("order_node", nodes.order_node)
     workflow.add_node("clarify_node", nodes.clarify_node)
     workflow.add_node("aftersales_node", nodes.aftersales_node)
@@ -56,6 +58,7 @@ def build_agent_graph(
         route_by_intent, # 函数判断分支，返回值是"intent"的具体内容
         #根据"intent"的具体内容决定接下来去哪个节点
         {
+        "support": "support_node",
         "order_query": "order_node",
         "aftersales_check": "aftersales_node", 
         "clarify": "clarify_node",
@@ -63,6 +66,8 @@ def build_agent_graph(
         "ticket_create": "ticket_node",
         },
     )
+    # 已由后端组装的库存和审批结论不能再交给模型自由改写。
+    workflow.add_edge("support_node", END)
     workflow.add_edge("ticket_node", "response_guard_node")
     workflow.add_conditional_edges(
         "aftersales_node",

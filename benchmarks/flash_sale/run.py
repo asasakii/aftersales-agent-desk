@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent
 IMAGE = "aftersales-agent-desk:local"
 PREFIX = "aftersales-agent-desk_"
 NET = PREFIX + "inventory-redis-net"
-BASE = ["docker","compose","--env-file",".env","--env-file",".env.docker","--profile","inventory-stream"]
+BASE = ["docker","compose","--env-file",".env","--profile","inventory-stream"]
 # 账号摘要清单超过容器启动参数长度限制，用 stdin 装入原应用的环境变量。
 # 保持实际认证、路由、Lua、消费者、日志与缓存逻辑不变。
 BOOT = """
@@ -77,7 +77,7 @@ async def bench(rate,total,stock,limit,mode="inventory"):
             base=BASE
             service="inventory-stream-worker"
             if with_orders:
-                base=BASE+["--env-file",".env.flash-sale","-f","compose.yaml","-f","compose.trade.yaml"]
+                base=BASE+["-f","compose.yaml","-f","compose.trade.yaml"]
                 service="sale-worker"
             command(base+["run","--rm","-d","--no-deps","--name",worker,service,
                     "python","-m","app.scripts.consume_inventory_stream","--tenant-id",scope.tenant_id,

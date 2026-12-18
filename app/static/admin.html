@@ -26,6 +26,9 @@
     <a href="#traces">请求追踪</a>
   </nav>
 
+  <label>审核员令牌 <input type="password" id="staff-token" autocomplete="off"></label>
+  <button id="staff-connect" type="button">重新加载工作台</button>
+
   <section id="tickets">
     <h2>工单工作台</h2>
     <fieldset id="ticket-controls">
@@ -106,6 +109,9 @@
         options.headers = { "Content-Type": "application/json" };
         options.body = JSON.stringify(body);
       }
+      // 只在本页使用令牌，不保存到浏览器本地存储或 URL。
+      const token = byId("staff-token").value.trim();
+      if (token) options.headers = { ...options.headers, Authorization: "Bearer " + token };
       const response = await fetch(`${API}${path}`, options);
       const payload = await response.json().catch(() => null);
       if (!response.ok || payload?.code !== 0) {
@@ -155,6 +161,7 @@
         }
       }
 
+      byId("staff-connect").addEventListener("click", () => load(0));
       filter.addEventListener("change", () => load(0));
       previous.addEventListener("click", () => load(Math.max(0, offset - PAGE_SIZE)));
       next.addEventListener("click", () => load(offset + PAGE_SIZE));

@@ -6,6 +6,9 @@ from app.services.fulfillment_availability_service import FulfillmentAvailabilit
 
 # 保存图运行期间可访问的服务对象，供节点从 Runtime 中读取。
 class AgentContext(TypedDict, total=False):
+    # 身份和申请键只属于当前 HTTP 请求，绝不从历史检查点恢复。
+    support_user: str
+    review_key: str | None
     fulfillment_service: FulfillmentAvailabilityService
 
 
@@ -18,6 +21,8 @@ class ResendInventoryRequest(TypedDict):
 
 #total=False 表示这些键可以暂时缺席
 class AgentState(TypedDict, total=False):
+    review: dict | None
+    tool_stop: str | None
     user_message: str
     intent: str
     order_no: str | None

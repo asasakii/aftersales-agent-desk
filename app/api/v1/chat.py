@@ -1,4 +1,6 @@
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends, Request, HTTPException
+from sqlalchemy import select
+from app.models.chat import ChatSession
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.agents.graph import build_agent_graph
@@ -43,6 +45,26 @@ def _build_agent_context(http_request: Request) -> AgentContext:
         )
     }
 
+# 在读取会话历史、检查点或开始发送 SSE 前校验所有权。
+async def _chat_context(http_request: Request, body: SendMessageRequest, db: AsyncSession):
+    context = _build_agent_context(http_request)
+    user = getattr(http_request.state, "support_user", None)
+    if user is None:
+        if body.review_key is not None:
+            raise HTTPException(403, "Support authentication required")
+        return context
+
+    session = await db.scalar(select(ChatSession).where(
+        ChatSession.session_id == body.session_id, ChatSession.user_id == user
+    ))
+    if not session or session.user_id != user or session.session_id != body.session_id:
+        raise HTTPException(404, "Session unavailable")
+    if len(body.content) > 1000:
+        raise HTTPException(422, "Message too long")
+    context.update(support_user=user, review_key=body.review_key)
+    return context
+
+
 #保存一条运行日志 把这次运行的结果写进 MySQL 的业务日志
 async def _save_agent_run(
     db: AsyncSession,
@@ -73,10 +95,17 @@ async def _save_agent_run(
 #创建聊天会话的 HTTP 入口
 @router.post("/sessions", response_model=ApiResponse[ChatSessionResponse])
 async def create_chat_session(
+    http_request: Request,
     request: CreateChatSessionRequest,
     db: AsyncSession = Depends(get_db),
 ):
     service = ChatService(db)
+    # 禁止以其他客户的名字建立新会话。
+    user = getattr(http_request.state, "support_user", None)
+    if user:
+        if request.user_id not in (None, user):
+            raise HTTPException(403)
+        request = request.model_copy(update={"user_id": user})
     session = await service.create_session(request)
 
     data = ChatSessionResponse(
@@ -111,7 +140,7 @@ async def send_message(
 
     try:
         question, reply, result = await service.send_message(
-            request, checkpointer=saver, agent_context=_build_agent_context(http_request)
+            request, checkpointer=saver, agent_context=await _chat_context(http_request, request, db)
         )
     except ValueError as exc:
         raise AppException(
@@ -128,6 +157,8 @@ async def send_message(
         intent_classifier=result.get("intent_classifier"),
         order_no=result.get("order_no"),
         ticket_no=result.get("ticket_no"),
+        review=result.get("review"),
+        tool_stop=result.get("tool_stop"),
         requires_human_review=bool(
             (result.get("aftersales_result") or {}).get("requires_human_review")
         ),
@@ -156,6 +187,8 @@ async def _chat_sse_events(
                 "event": event_type,
                 "data": json.dumps(payload, ensure_ascii=False),
             }
+    except HTTPException as exc:
+        yield {"event": "error", "data": json.dumps({"code": exc.status_code, "message": exc.detail})}
     except ValueError as exc:
         yield {
             "event": "error",
@@ -165,10 +198,14 @@ async def _chat_sse_events(
 
 @router.post("/messages/stream")
 async def send_message_stream(
+    http_request: Request,
     request: SendMessageRequest,
     db: AsyncSession = Depends(get_db),
 ):
     service = ChatService(db)
+    # 开启受控模式后两个流式地址共用带权限检查的 Agent 图。
+    if getattr(http_request.state, "support_user", None) or request.review_key is not None:
+        return await send_agent_message_stream(http_request, request, db)
     events = service.stream_message(request)
     return EventSourceResponse(
         _chat_sse_events(events, {"sources", "token", "done"})
@@ -184,7 +221,7 @@ async def send_agent_message_stream(
     service = ChatService(db)
     saver = getattr(http_request.app.state, "agent_checkpointer", None)
     events = service.stream_agent_message(
-        request, checkpointer=saver, agent_context=_build_agent_context(http_request)
+        request, checkpointer=saver, agent_context=await _chat_context(http_request, request, db)
     )
     return EventSourceResponse(
         _chat_sse_events(events, {"intent", "sources", "token", "done", "final"})
@@ -233,6 +270,10 @@ async def send_agent_message(
     request: SendMessageRequest,
     db: AsyncSession = Depends(get_db),
 ):
+    # 原调试入口允许指定任意 thread_id。受控模式只返回当前客户的公开响应字段。
+    if getattr(http_request.state, "support_user", None) or request.review_key is not None:
+        response = await send_message(http_request, request, db)
+        return success_response(response.data.model_dump())
     try:
         saver = getattr(http_request.app.state, "agent_checkpointer", None)
         graph = build_agent_graph(db, checkpointer=saver)
